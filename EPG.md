@@ -1,6 +1,6 @@
-# TV guide, 2026-12-28 22:35 UTC
+# TV guide, 2026-12-28 22:38 UTC
 
-**1274 of 2020 channels have a TV guide.** The rest have no schedule in any of the free guides checked, so they show a short channel description instead.
+**1278 of 2020 channels have a TV guide.** The rest have no schedule in any of the free guides checked, so they show a short channel description instead.
 
 | Group | With guide | Without |
 |---|---|---|
@@ -11,14 +11,14 @@
 | 05 Nigeria | 3 | 29 |
 | 06 South Africa | 5 | 8 |
 | 07 Kenya | 4 | 3 |
-| 08 France | 148 | 38 |
-| 09 Belgium | 14 | 5 |
+| 08 France | 150 | 36 |
+| 09 Belgium | 15 | 4 |
 | 10 Switzerland | 15 | 2 |
 | 11 Sports | 127 | 23 |
 | 12 Music | 86 | 138 |
 | 13 Entertainment | 179 | 95 |
 | 14 Movies | 133 | 22 |
-| 15 Series | 205 | 11 |
+| 15 Series | 206 | 10 |
 | 16 News | 6 | 3 |
 | 18 News (Spanish) | 2 | 1 |
 | 19 Business | 3 | 1 |
@@ -71,9 +71,9 @@
 
 **07 Kenya:** Morning Cloud TV (720p); PPP TV (1080p); MERU TV (720p) [Not 24/7]
 
-**08 France:** Africanews French (720p); TV Mulhouse; TV Alsace; TV Alsace International; Handicap TV; Air Connect TV; ADN TV+ (720p); Africa 24 English (1080p); Africa 24 Sport (1080p); BIP TV (720p); Brionnais TV (720p); DBM TV (1080p); Europe 1 TV (1080p); Evandis Gospel TV (1080p); FashionTV Paris L'Original (1080p); FashionTV Secrets (1080p); Generations TV (576p); Gong (1080p); MDL (720p); P2M TV (720p); Qwest TV Jazz & Beyond (1080p); SciFi (720p); Sud1ere (1080p); Trace Afrikora (1080p); Trace Ayiti (1080p); Trace Jama (1080p); Trace Kitoko (1080p); Trace Mboa (1080p); Trace Muzika (1080p); Trace Mziki (1080p); Trace Naija (1080p); Trace Vanilla Islands (1080p); TV3V (720p); TV7 Colmar (576p); zenith (1080p); Alpe d'Huez TV (720p) [Not 24/7]; Antenne Reunion (720p) [Not 24/7]; RT France (1080p) [Geo-blocked]
+**08 France:** Africanews French (720p); TV Mulhouse; TV Alsace; TV Alsace International; Handicap TV; Air Connect TV; ADN TV+ (720p); Africa 24 English (1080p); Africa 24 Sport (1080p); BIP TV (720p); Brionnais TV (720p); DBM TV (1080p); Evandis Gospel TV (1080p); FashionTV Paris L'Original (1080p); FashionTV Secrets (1080p); Generations TV (576p); Gong (1080p); MDL (720p); P2M TV (720p); Qwest TV Jazz & Beyond (1080p); SciFi (720p); Sud1ere (1080p); Trace Afrikora (1080p); Trace Ayiti (1080p); Trace Jama (1080p); Trace Kitoko (1080p); Trace Mboa (1080p); Trace Muzika (1080p); Trace Mziki (1080p); Trace Naija (1080p); Trace Vanilla Islands (1080p); TV3V (720p); TV7 Colmar (576p); zenith (1080p); Alpe d'Huez TV (720p) [Not 24/7]; RT France (1080p) [Geo-blocked]
 
-**09 Belgium:** ATV (Belgium) (1080p); BAM-TV (1080p); FomixTV (1080p); Fun Vision (1080p); TV Lux (Belgium) (1080p)
+**09 Belgium:** ATV (Belgium) (1080p); BAM-TV (1080p); FomixTV (1080p); Fun Vision (1080p)
 
 **10 Switzerland:** GO-TV Canale 163 (720p); RADIO DISCOunt TV (1080p)
 
@@ -85,7 +85,7 @@
 
 **14 Movies:** 30A TV Classic Movies (720p); ABN Bible Movies Channel (720p); Action Hollywood Movies; Alfa Dramas (720p); ARTFLIX Movie Classics (720p); Aurora Media Films (720p); AVI Rewind (1080p); AXN Crime; EBS Cinema (720p); FMH Movies (1080p); Groovy TV (360p); IBM Soul TV (1080p); Kuriakos Cine (1080p); Lollywood HD TV; NOST (720p); Pluto TV Documentaries; Sony Movies (United States) (720p); Star Action (720p); Whiplash Cinema (480p); Boreal (720p) [Not 24/7]; TVCARiB Cinema (720p) [Not 24/7]; wedotv Movies UK (1080p) [Geo-blocked]
 
-**15 Series:** 3Cat Plats bruts (1080p); Telecyan (720p); The Chat Show Channel (1080p); The Loop (1080p); TNT Novelas (1080p); TVE Star HD (1080p); TVI Ficcao (720p); XPTV US (720p); Adult Swim Black Jesus (1080p) [Not 24/7] [Geo-blocked]; Adult Swim The Eric Andre Show (1080p) [Not 24/7] [Geo-blocked]; Adult Swim Your Pretty Face Is Going To Hell (1080p) [Geo-blocked]
+**15 Series:** 3Cat Plats bruts (1080p); Telecyan (720p); The Chat Show Channel (1080p); The Loop (1080p); TNT Novelas (1080p); TVE Star HD (1080p); XPTV US (720p); Adult Swim Black Jesus (1080p) [Not 24/7] [Geo-blocked]; Adult Swim The Eric Andre Show (1080p) [Not 24/7] [Geo-blocked]; Adult Swim Your Pretty Face Is Going To Hell (1080p) [Geo-blocked]
 
 **16 News:** Africanews English (720p); Global News; Ticker News
 
