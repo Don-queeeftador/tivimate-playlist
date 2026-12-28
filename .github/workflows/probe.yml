@@ -1,0 +1,19 @@
+name: Probe streams
+on:
+  push:
+    branches: [probe]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - run: python3 probe.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: probe
+          path: out
+          retention-days: 1
