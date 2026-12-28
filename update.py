@@ -18,7 +18,7 @@ def run(items,label):
     print(f'{label}: {sum(e["why"] is None for e in items)} of {len(items)} work ({time.time()-t:.0f}s)',flush=True)
 def main():
     if '--no-fetch' not in sys.argv: channels.fetch()
-    groups,bank=channels.collect(); every=[e for E in groups.values() for e in E]; sets=channels.same(groups); total=len(sets)
+    groups,bank=channels.collect(); every=[e for E in groups.values() for e in E]; sets=channels.same(groups); total=len(sets); print('left out by region:',dict(channels.LEFT),flush=True)
     run(every,'Test 1')
     dead=lambda:[e for s in sets if all(e['why'] for _,e in s) for _,e in s]   # channels with no working copy
     for n in(2,3):                                       # a channel must fail three separate tries before it goes
@@ -46,9 +46,9 @@ def main():
     for g,E in place.items(): good[g]=sorted(E,key=lambda e:(e['geo'] or e['pt'],e['geo'],e['rank'],e['at'] or 0,channels.key(e['name'])))
     n=sum(map(len,good.values())); prev=open(OUT,encoding='utf-8').read().count('#EXTINF') if os.path.exists(OUT) else 0
     print(f'{len(every)} links are {total} different channels'); print(f'{n} of {total} channels work; {fixed} fixed with a new link; last list had {prev}')
-    if n<max(int(os.environ.get('MIN_OK','500')),prev*0.4): sys.exit('Far fewer working channels than usual: likely a network problem here, so the old playlist stays.')
+    if n<max(int(os.environ.get('MIN_OK','500')),prev*0.25): sys.exit('Far fewer working channels than usual: likely a network problem here, so the old playlist stays.')
     open(OUT,'w',encoding='utf-8',newline='\n').write(channels.render(good))
-    R=[f'# Playlist check, {datetime.datetime.now(datetime.timezone.utc):%Y-%m-%d %H:%M} UTC','',f'**{n} of {total} channels work.** {total-n} were removed, {fixed} got a new link. Each channel is listed once; {len(every)-total} extra copies were left out.','','| Group | Work | Removed |','|---|---|---|']
+    R=[f'# Playlist check, {datetime.datetime.now(datetime.timezone.utc):%Y-%m-%d %H:%M} UTC','',f'**{n} of {total} channels work.** {total-n} were removed, {fixed} got a new link. Each channel is listed once; {len(every)-total} extra copies were left out.','','Left out by region: '+', '.join(f'{k} {v}' for k,v in channels.LEFT.most_common())+'. The list of regions is in `regions.py`.','','| Group | Work | Removed |','|---|---|---|']
     R+=[f'| {g.replace("|","/")} | {len(good.get(g,[]))} | {sum(x==g for x,_ in gone)} |' for g in sorted(groups)]
     R+=['','## Why channels were removed','']+[f'- {w}: {c}' for w,c in collections.Counter(e['why'] for _,e in gone).most_common()]
     R+=['','## Removed channels','','They are tested again every day and return on their own if they come back.','']

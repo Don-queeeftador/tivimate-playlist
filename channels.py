@@ -1,6 +1,7 @@
 """Collects the channel lists, cleans and sorts them. Used by update.py."""
 import re,csv,glob,collections,unicodedata,os,subprocess,urllib.request
 from urllib.parse import quote
+import regions
 S=os.environ.get('SRC_DIR','src')+'/'
 RAW='https://raw.githubusercontent.com/'
 def fetch():
@@ -12,7 +13,8 @@ def fetch():
         with urllib.request.urlopen(u,timeout=90) as r: d=r.read()
         assert d.lstrip(b'\xef\xbb\xbf').startswith(b'#EXTM3U'),u
         open(S+f,'wb').write(d)
-    with urllib.request.urlopen(RAW+'iptv-org/database/master/data/feeds.csv',timeout=90) as r: open(S+'feeds.csv','wb').write(r.read())
+    for n in('feeds.csv','regions.csv'):
+        with urllib.request.urlopen(RAW+'iptv-org/database/master/data/'+n,timeout=90) as r: open(S+n,'wb').write(r.read())
     if not os.path.isdir(S+'repo/iptv'):
         subprocess.run(['git','clone','-q','--depth','1','https://github.com/iptv-org/iptv.git',S+'repo/iptv'],check=True)
 def parse(p):
@@ -46,6 +48,7 @@ def english(e):
     """English is the main language, and the channel is made for an English-speaking audience."""
     l=languages(e); i,_,f=e['id'].partition('@'); c=i.rpartition('.')[2].lower()
     return l[:1]==['eng'] and (c in('us','uk','ca','au','nz','ie','sg') or f.upper() in('GB','UK','US','CA','AU','ENGLISH') or c=='in' and l==['eng']) and not NOTKIDS.search(e['name'])
+LEFT=collections.Counter()
 drop=collections.Counter(); dropped=[]
 def why(e):
     u=e['url']
@@ -102,6 +105,15 @@ def collect():
     for e in parse(S+'free_world.m3u8'):
         add(M.get(e['group'],'World | '+e['group']),e)
 
+    regions.load(S); LEFT.clear()
+    for g in list(groups):
+        stay=[]
+        for e in groups[g]:
+            why_not=regions.left_out(g,e,languages(e))
+            if why_not: LEFT[why_not]+=1
+            else: e['name']=e['name'].replace(' (Germany)',''); stay.append(e)    # Pluto TV's UK, French and Spanish channels carry that label
+        if stay: groups[g]=stay
+        else: del groups[g]
     order={id(e):i for i,e in enumerate(groups.get('08 France',[]))}
     for g,E in groups.items():
         E.sort(key=lambda e:(e['geo'] or e['pt'],e['geo'],e['rank'],order.get(id(e),0) if e['rank']==0 else 0,key(e['name']),-q(e['name'])))

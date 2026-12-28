@@ -1,6 +1,6 @@
 # TiviMate playlist
 
-Free public TV channels in one list, tested every day. Channels that stop working are removed, and return if they come back. Each channel is listed once, using the best copy that works. The Anime, Animation and Kids groups are English only.
+Free public TV channels in one list, tested every day. Channels that stop working are removed, and return if they come back. Each channel is listed once, using the best copy that works. The Anime, Animation and Kids groups are English only. Channels from some parts of the world are left out; `regions.py` has that list.
 
 **Link for TiviMate:** `https://raw.githubusercontent.com/Don-queeeftador/tivimate-playlist/main/TiviMate_Playlist.m3u`
 
