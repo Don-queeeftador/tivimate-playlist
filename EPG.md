@@ -1,4 +1,4 @@
-# TV guide, 2026-12-28 23:25 UTC
+# TV guide, 2026-12-28 23:28 UTC
 
 **1296 of 2029 channels have a TV guide.** The rest have no schedule in any of the free guides checked, so they show a short channel description instead.
 
