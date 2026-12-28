@@ -1,6 +1,6 @@
-# TV guide, 2026-12-28 23:51 UTC
+# TV guide, 2026-12-28 23:54 UTC
 
-**1309 of 2045 channels have a TV guide.** The rest have no schedule in any of the free guides checked, so they show a short channel description instead.
+**1307 of 2040 channels have a TV guide.** The rest have no schedule in any of the free guides checked, so they show a short channel description instead.
 
 | Group | With guide | Without |
 |---|---|---|
@@ -15,11 +15,11 @@
 | 09 Belgium | 15 | 4 |
 | 10 Switzerland | 15 | 2 |
 | 11 Sports | 129 | 23 |
-| 12 Music | 88 | 123 |
+| 12 Music | 83 | 123 |
 | 12 Music - Trace and Caribbean | 14 | 22 |
 | 13 Entertainment | 182 | 91 |
 | 14 Movies | 135 | 22 |
-| 15 Series | 204 | 11 |
+| 15 Series | 205 | 10 |
 | 16 News | 2 | 3 |
 | 16 News - US | 30 | 0 |
 | 18 News (Spanish) | 2 | 1 |
@@ -28,7 +28,7 @@
 | 21 Documentaries | 0 | 1 |
 | 22 Anime | 8 | 0 |
 | 23 Animation | 16 | 7 |
-| 24 Kids | 55 | 8 |
+| 24 Kids | 56 | 7 |
 | World / Andorra | 0 | 1 |
 | World / Australia | 9 | 0 |
 | World / Canada | 8 | 1 |
@@ -42,7 +42,7 @@
 | World / Greece | 24 | 17 |
 | World / Iceland | 1 | 1 |
 | World / Ireland | 5 | 9 |
-| World / Italy | 42 | 211 |
+| World / Italy | 43 | 210 |
 | World / Italy (Free streaming) | 75 | 40 |
 | World / Luxembourg | 2 | 0 |
 | World / Malta | 2 | 0 |
@@ -89,7 +89,7 @@
 
 **14 Movies:** 30A TV Classic Movies (720p); ABN Bible Movies Channel (720p); Action Hollywood Movies; Alfa Dramas (720p); ARTFLIX Movie Classics (720p); Aurora Media Films (720p); AVI Rewind (1080p); AXN Crime; EBS Cinema (720p); FMH Movies (1080p); Groovy TV (360p); IBM Soul TV (1080p); Kuriakos Cine (1080p); Lollywood HD TV; Mega Cine TV (1080p); NOST (720p); Pluto TV Documentaries; Sony Movies (United States) (720p); Star Action (720p); Whiplash Cinema (480p); Boreal (720p) [Not 24/7]; wedotv Movies UK (1080p) [Geo-blocked]
 
-**15 Series:** 3Cat Plats bruts (1080p); Donna TV (SD); Telecyan (720p); The Chat Show Channel (1080p); The Loop (1080p); TNT Novelas (1080p); TVE Star HD (1080p); XPTV US (720p); Adult Swim Black Jesus (1080p) [Not 24/7] [Geo-blocked]; Adult Swim The Eric Andre Show (1080p) [Not 24/7] [Geo-blocked]; Adult Swim Your Pretty Face Is Going To Hell (1080p) [Geo-blocked]
+**15 Series:** 3Cat Plats bruts (1080p); Telecyan (720p); The Chat Show Channel (1080p); The Loop (1080p); TNT Novelas (1080p); TVE Star HD (1080p); XPTV US (720p); Adult Swim Black Jesus (1080p) [Not 24/7] [Geo-blocked]; Adult Swim The Eric Andre Show (1080p) [Not 24/7] [Geo-blocked]; Adult Swim Your Pretty Face Is Going To Hell (1080p) [Geo-blocked]
 
 **16 News:** Africanews English (720p); Global News; Ticker News
 
@@ -103,7 +103,7 @@
 
 **23 Animation:** Cartoon Cartoons (720p); Adult Swim Aqua Teen Hunger Force (1080p) [Geo-blocked]; Adult Swim Primal (1080p) [Not 24/7] [Geo-blocked]; Adult Swim Rick and Morty (1080p) [Geo-blocked]; Adult Swim Robot Chicken (1080p) [Geo-blocked]; Adult Swim Samurai Jack (1080p) [Geo-blocked]; Adult Swim The Venture Bros (1080p) [Geo-blocked]
 
-**24 Kids:** 3ABN Kids (720p); Christian Youth Channel CYC (1080p); Giggle Mug (576p); PBS Kids Alaska (1080p); pocket.watch (1080p); Skwad Play (1080p); TVOKids (720p); JimJam Europe (720p) [Geo-blocked]
+**24 Kids:** 3ABN Kids (720p); Christian Youth Channel CYC (1080p); Giggle Mug (576p); PBS Kids Alaska (1080p); pocket.watch (1080p); Skwad Play (1080p); TVOKids (720p)
 
 **World | Andorra:** Andorra TV
 
@@ -127,7 +127,7 @@
 
 **World | Ireland:** 98FM; Classic Hits; Dublin's Q102; FM104; Newstalk; Radio Nova; Spin 103.8; Sunshine 106.8; Today FM
 
-**World | Italy:** 111 Tv; 12 Tv Parma; 4 You Tv; Alma TV; Alpauno; Alto Adige Tv; AM Terni Television; Antenna 2 Bergamo; Antenna Sicilia; Antenna Sud; Antenna Sud Extra; Aristanis SuperTv; Arte Network Orler; Aurora Arte; Azzurra Tv Vco; Bella e Monella TV; Bergamo Tv; BOM Channel; Cafe Tv 24; Calabria tv; Calabria Uno Tv; Canale 10; Canale 2; Canale 21; Canale 21 Extra; Canale 7; Canale 8 Campania; Casa Italia 53; Casa Sanremo Tv; Castrovillari Tv; Cittaceleste Tv; Company Tv; Cremona 1; Cusano Italia Tv; Delta Tv; Deluxe 139; Di.Tv 80; E'live Brescia Tv; Easy Tv Canale 190; Enjoy Television; Esperia Tv; Euro Tv; Extra Tv; Fano Tv; Fascino Tv; Globo Tv; GRP Televisione; Icaro Tv Rimini; Iunior Tv; La Nuova Tv; La Tenda Tv; La tr3 Marsala; Lab Tv; LaC News 24; LaC Tv Calabria; Lazio Tv; Le Cronache Lucane Tv; Lira Tv; Lombardia Tv; MAN-GA; Maria Vision; Medjugorje Italia Tv; Motori Tv; NTI Canale 271; Nuvola Tv; Onda Novara Tv; Onda Tv Sicilia; Onda Web Radio; Orler Tv; Padre Pio Tv; Parole di Vita; Partenope Tv; Peer Tv Alto Adige; Prima Tv Napoli; PrimaFREE; Primocanale; Radio 51 Tv; Radio Arancia TV; Radio Bianconera TV; Radio Birikina Tv; Radio Bruno Tv; Radio Delta 1 TV; Radio Digiesse TV; Radio Ibiza; Radio Immagine Tv; Radio Juke Box TV; Radio Kiss Kiss Italia TV; Radio Libertà; Radio Monte Kronio Tv (R.M.K.); Radio Napoli Emme; Radio Number One TV; Radio Padova TV; Radio Piter Pan Tv; Radio Punto Zero TV; Radio Radio Tv; Radio Radiosa Tv; Radio Ritmo 80 TV; Radio Studio TV; Radio Taormina TV; Radio Televisione Sarda; Radio Tivù Azzurra; Radio24-IlSole24OreTV; Rai Italia Europa e Africa; Rai Italia Nord America; Rai Italia Sud America; Rai Radio 2 Visual Radio; Rai World Premium; Ran Friul; Reggio Tv; Rete 55; Rete 7 Tv; Rete 8 Sport; Rete 8 Vga; Rete Biella Tv; Rete Mia; Rete Oro Tv; Rete Sole; Rete Tv Italia; Rossini Tv; RTC Telecalabria; RTL 102.5 + Plus; RTM Manduria; RTN Napoli; Rtp Tv; Rttr; Rtv 38 Toscana; Set Tv Cilento; Sicilia 24 Tv; Sienatv; Sophia Tv; Stiletv; Studio 100; Super J Tv; Super Six; T9; Tcf Tv; Teatro Tv; Tele Abruzzo Tv; Tele Acras; Tele Bari; Tele Belluno; Tele Boario; Tele Bruzzano; Tele Chiara; Tele Cupole; Tele Foggia; Tele Friuli; Tele Gela; Tele Golfo RTG; Tele Granducato; Tele Ischia; Tele Jonio; Tele Laser; Tele Liguria Sud; Tele Mantova; Tele Mia; Tele Mia Extra; Tele Mistretta; Tele Nord Genova; Tele One; Tele Pace Trento; Tele Piadena; Tele Radio Ercolano; Tele Radio Pace 1; Tele Radio Pace 2; Tele Radio Pace 3; Tele Radio Pace 4; Tele Ritmo; Tele Tricolore; Tele8 Tv; Telecity Lombardia; Telecity Piemonte; Telecity Valle D'Aosta; Telecolor; Telecolor Sicilia; Telecolore Salerno; Telegenova; Teleitalia 41; Teleleonessa; TeleMajg; Telenorba; Telerama; TeleRomaDue; Teleromagna; Teleuniverso; Televallo Trapani; TG Norba 24; TGS Telegiornale di Sicilia; TLT Molise; TRC Santeramo; TRL Tele Radio Leo; TRSP Tele Radio San Pietro; TSD Tv Arezzo(Tele San Domenico); Tuscia Sabina 2000Tv; TV 2000; Tv Luna Napoli; Tv Prato; Tv Qui Modena; Tv Yes; Tva Vicenza; TVL (TV Libera Pistoia); Tvrs Tv; Umbria Tv; Uno4 Tv; Vera Tv; Video Calabria; Video Mediterraneo; Video Regione Sicilia; Videonovara; Videotelecarnia; Vintage Radio Tv
+**World | Italy:** 111 Tv; 12 Tv Parma; 4 You Tv; Alpauno; Alto Adige Tv; AM Terni Television; Antenna 2 Bergamo; Antenna Sicilia; Antenna Sud; Antenna Sud Extra; Aristanis SuperTv; Arte Network Orler; Aurora Arte; Azzurra Tv Vco; Bella e Monella TV; Bergamo Tv; BOM Channel; Cafe Tv 24; Calabria tv; Calabria Uno Tv; Canale 10; Canale 2; Canale 21; Canale 21 Extra; Canale 7; Canale 8 Campania; Casa Italia 53; Casa Sanremo Tv; Castrovillari Tv; Cittaceleste Tv; Company Tv; Cremona 1; Cusano Italia Tv; Delta Tv; Deluxe 139; Di.Tv 80; E'live Brescia Tv; Easy Tv Canale 190; Enjoy Television; Esperia Tv; Euro Tv; Extra Tv; Fano Tv; Fascino Tv; Globo Tv; GRP Televisione; Icaro Tv Rimini; Iunior Tv; La Nuova Tv; La Tenda Tv; La tr3 Marsala; Lab Tv; LaC News 24; LaC Tv Calabria; Lazio Tv; Le Cronache Lucane Tv; Lira Tv; Lombardia Tv; MAN-GA; Maria Vision; Medjugorje Italia Tv; Motori Tv; NTI Canale 271; Nuvola Tv; Onda Novara Tv; Onda Tv Sicilia; Onda Web Radio; Orler Tv; Padre Pio Tv; Parole di Vita; Partenope Tv; Peer Tv Alto Adige; Prima Tv Napoli; PrimaFREE; Primocanale; Radio 51 Tv; Radio Arancia TV; Radio Bianconera TV; Radio Birikina Tv; Radio Bruno Tv; Radio Delta 1 TV; Radio Digiesse TV; Radio Ibiza; Radio Immagine Tv; Radio Juke Box TV; Radio Kiss Kiss Italia TV; Radio Libertà; Radio Monte Kronio Tv (R.M.K.); Radio Napoli Emme; Radio Number One TV; Radio Padova TV; Radio Piter Pan Tv; Radio Punto Zero TV; Radio Radio Tv; Radio Radiosa Tv; Radio Ritmo 80 TV; Radio Studio TV; Radio Taormina TV; Radio Televisione Sarda; Radio Tivù Azzurra; Radio24-IlSole24OreTV; Rai Italia Europa e Africa; Rai Italia Nord America; Rai Italia Sud America; Rai Radio 2 Visual Radio; Rai World Premium; Ran Friul; Reggio Tv; Rete 55; Rete 7 Tv; Rete 8 Sport; Rete 8 Vga; Rete Biella Tv; Rete Mia; Rete Oro Tv; Rete Sole; Rete Tv Italia; Rossini Tv; RTC Telecalabria; RTL 102.5 + Plus; RTM Manduria; RTN Napoli; Rtp Tv; Rttr; Rtv 38 Toscana; Set Tv Cilento; Sicilia 24 Tv; Sienatv; Sophia Tv; Stiletv; Studio 100; Super J Tv; Super Six; T9; Tcf Tv; Teatro Tv; Tele Abruzzo Tv; Tele Acras; Tele Bari; Tele Belluno; Tele Boario; Tele Bruzzano; Tele Chiara; Tele Cupole; Tele Foggia; Tele Friuli; Tele Gela; Tele Golfo RTG; Tele Granducato; Tele Ischia; Tele Jonio; Tele Laser; Tele Liguria Sud; Tele Mantova; Tele Mia; Tele Mia Extra; Tele Mistretta; Tele Nord Genova; Tele One; Tele Pace Trento; Tele Piadena; Tele Radio Ercolano; Tele Radio Pace 1; Tele Radio Pace 2; Tele Radio Pace 3; Tele Radio Pace 4; Tele Ritmo; Tele Tricolore; Tele8 Tv; Telecity Lombardia; Telecity Piemonte; Telecity Valle D'Aosta; Telecolor; Telecolor Sicilia; Telecolore Salerno; Telegenova; Teleitalia 41; Teleleonessa; TeleMajg; Telenorba; Telerama; TeleRomaDue; Teleromagna; Teleuniverso; Televallo Trapani; TG Norba 24; TGS Telegiornale di Sicilia; TLT Molise; TRC Santeramo; TRL Tele Radio Leo; TRSP Tele Radio San Pietro; TSD Tv Arezzo(Tele San Domenico); Tuscia Sabina 2000Tv; TV 2000; Tv Luna Napoli; Tv Prato; Tv Qui Modena; Tv Yes; Tva Vicenza; TVL (TV Libera Pistoia); Tvrs Tv; Umbria Tv; Uno4 Tv; Vera Tv; Video Calabria; Video Mediterraneo; Video Regione Sicilia; Videonovara; Videotelecarnia; Vintage Radio Tv
 
 **World | Italy (Free streaming):** #Riccanza – Pluto TV; BBC Drama; Car Chase – Pluto TV; Case Pazzesche – Pluto TV; Consulenze illegali – Pluto TV; Doctor Who – Pluto TV; East is East – Pluto TV; Ex on the beach – Pluto TV; Film Classici – Pluto TV; Film Drama – Pluto TV; Jersey Shore – Pluto TV; K-Pop – Pluto TV; Kids – Pluto TV; MacGyver – Pluto TV; Made – Pluto TV; Mai dire sì – Pluto TV; Monster Jam – Pluto TV; PFL MMA – Pluto TV; Pimp My Ride – Pluto TV; Reality – Pluto TV; Ridiculousness – Pluto TV; Robot Wars by MECH+ – Pluto TV; Sport2U; Star Trek: The Original Series – Pluto TV; Super! Brothers and Sisters – Pluto TV; Super! Gaming – Pluto TV; Super! Girl Power – Pluto TV; Super! Intervallo – Pluto TV; Super! Rugrats – Pluto TV; Super! Spyders – Pluto TV; Televisa Telenovelas; The Hills – Pluto TV; Ultimate Classic Wrestling – Pluto TV; Unbeaten Sports – Pluto TV; VH1+ Back to 90's – Pluto TV; VH1+ Canzoni Italiane – Pluto TV; VH1+ Girl Power! – Pluto TV; VH1+ Hip Hop & Rap – Pluto TV; VH1+ Music Legends – Pluto TV; VH1+ Rock! – Pluto TV
 
