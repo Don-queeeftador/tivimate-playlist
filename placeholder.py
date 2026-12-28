@@ -1,6 +1,6 @@
 """Spots links that play a stand-in picture instead of programmes, such as a holiday fireplace or a "subscription required" card.
 checker.py only sees that video arrives, so this looks at one frame with ffmpeg and compares it with the pictures below.
-A channel comes back by itself once its link shows something else. If ffmpeg is missing or a frame can't be read, the channel is kept."""
+A channel comes back by itself once its link shows something else. If ffmpeg is missing, nothing is left out."""
 import re,shutil,subprocess
 SUSPECT=re.compile(r"^(now|that'?s) ?(\d0'?s|rock|music|christmas|xmas)",re.I); HOSTS=re.compile(r'//cdn\.mycloudstream\.io/')
 W,H=32,18; CLOSE=10                                   # same picture: average difference of about 1; other channels: 30 or more
@@ -21,4 +21,6 @@ def match(d):
 def test(e,ua):
     """The reason to leave the link out, or None."""
     if not (SUSPECT.match(e['name']) or HOSTS.search(e['url'])) or not shutil.which('ffmpeg'): return None
-    d=frame(e,ua); return match(d) if d else None
+    d=frame(e,ua) or frame(e,ua)
+    if d: return match(d)
+    return 'picture could not be read' if SUSPECT.match(e['name']) else None     # all their links carry the same video, so don't trust one that can't be checked
