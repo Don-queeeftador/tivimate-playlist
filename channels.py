@@ -1,23 +1,30 @@
 """Collects the channel lists, cleans and sorts them. Used by update.py."""
-import re,csv,glob,gzip,json,collections,unicodedata,os,subprocess,urllib.request
+import re,csv,glob,gzip,json,collections,unicodedata,os,subprocess,time,urllib.request
 from urllib.parse import quote
 import regions,usnews
 S=os.environ.get('SRC_DIR','src')+'/'
 OFFICIAL={'PlutoTV':('plu','us gb ca fr'),'SamsungTVPlus':('stvp','us gb ca ie au nz fr be')}
 RAW='https://raw.githubusercontent.com/'
+def grab(u,tries=5):
+    for n in range(tries):                                        # a busy server shouldn't cost a whole nightly run
+        try:
+            with urllib.request.urlopen(u,timeout=90) as r: return r.read()
+        except OSError:
+            if n==tries-1: raise
+            time.sleep(15*2**n)
 def fetch():
     os.makedirs(S,exist_ok=True)
     want={'free_world.m3u8':RAW+'Free-TV/IPTV/master/playlist.m3u8','free_france.m3u8':RAW+'Free-TV/IPTV/master/playlists/playlist_france.m3u8'}
     for k in 'ci cm sn gh ng za ke fr be ch'.split(): want[f'ghp_{k}.m3u']=RAW+f'iptv-org/iptv/gh-pages/countries/{k}.m3u'
     for k in 'sports music entertainment movies series animation kids'.split(): want[f'ghp_{k}.m3u']=RAW+f'iptv-org/iptv/gh-pages/categories/{k}.m3u'
     for f,u in want.items():
-        with urllib.request.urlopen(u,timeout=90) as r: d=r.read()
+        d=grab(u)
         assert d.lstrip(b'\xef\xbb\xbf').startswith(b'#EXTM3U'),u
         open(S+f,'wb').write(d)
     for n in OFFICIAL:                                            # channel lists of the free, ad-supported services
-        with urllib.request.urlopen(RAW+f'matthuisman/i.mjh.nz/master/{n}/.channels.json.gz',timeout=90) as r: open(S+n+'.json.gz','wb').write(r.read())
+        open(S+n+'.json.gz','wb').write(grab(RAW+f'matthuisman/i.mjh.nz/master/{n}/.channels.json.gz'))
     for n in('feeds.csv','regions.csv'):
-        with urllib.request.urlopen(RAW+'iptv-org/database/master/data/'+n,timeout=90) as r: open(S+n,'wb').write(r.read())
+        open(S+n,'wb').write(grab(RAW+'iptv-org/database/master/data/'+n))
     if not os.path.isdir(S+'repo/iptv'):
         subprocess.run(['git','clone','-q','--depth','1','https://github.com/iptv-org/iptv.git',S+'repo/iptv'],check=True)
 def parse(p):
