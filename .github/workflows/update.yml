@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['*.py', '.github/workflows/update.yml']
+    paths: ['update.py', 'checker.py', 'channels.py', '.github/workflows/update.yml']
 permissions:
   contents: write
 concurrency: playlist
@@ -17,9 +17,8 @@ jobs:
       - uses: actions/checkout@v4
       - name: Test channels
         run: python3 update.py
+      - name: Build TV guide
+        run: python3 epg.py
+        continue-on-error: true
       - name: Publish
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add TiviMate_Playlist.m3u REPORT.md
-          git diff --cached --quiet || { git commit -q -m "Playlist check $(date -u +%F)"; git pull -q --rebase; git push; }
+        run: bash publish.sh "Playlist check"

@@ -1,7 +1,8 @@
 """Builds guide.xml.gz: one TV guide with only the channels in the playlist.
 Full run (nightly): national guides + streaming-service guides, matched by channel id or name.
+Channels no guide covers get a short description, clearly marked as having no schedule.
 Quick run (--quick, every few hours): refreshes only the streaming services, whose guides cover less time ahead."""
-import collections,datetime,gzip,html,json,os,re,sys,time,unicodedata,urllib.request
+import collections,csv,datetime,gzip,html,io,json,os,re,sys,time,unicodedata,urllib.request
 from concurrent.futures import ThreadPoolExecutor
 PL='TiviMate_Playlist.m3u'; OUT='guide.xml.gz'; MAP='mapping.json'; REP='EPG.md'
 MJH='https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/'; SHARE='https://epgshare01.online/epgshare01/'
@@ -16,6 +17,9 @@ NEAR={'us':['ca','uk'],'uk':['ie','us'],'ie':['uk'],'ca':['us','uk'],'au':['uk',
  'ba':['hr','rs'],'me':['rs','ba'],'mk':['rs','al'],'xk':['al'],'si':['hr'],'rs':['ba','hr'],'hr':['ba','rs'],'md':['ro'],'by':['ua'],'sk':['cz'],'cz':['sk'],'qa':['ae','sa'],'ae':['sa'],'sa':['ae'],'eg':['ae','sa'],'lb':['ae','sa'],'iq':['ae','sa'],'kw':['ae','sa'],'jo':['ae','sa'],'ma':['ae','fr'],'tn':['ae','fr'],'dz':['ae','fr'],
  'mx':['us','cl','co'],'ar':['uy','cl'],'uy':['ar'],'cl':['ar','pe'],'co':['mx','pe'],'pe':['cl','co'],'ve':['co'],'ec':['co','pe'],'do':['pr','us'],'pr':['us','do'],'cr':['pa','mx'],'es':['pt'],'pt':['es','br'],'br':['pt'],'dk':['se','no'],'se':['dk','no','fi'],'no':['se','dk'],'fi':['se'],'ee':['lv','lt'],'lv':['lt','ee'],'lt':['lv'],'my':['sg','id'],'sg':['my'],'tw':['hk'],'cn':['hk'],'pk':['in','uk'],'bd':['in'],'lk':['in'],'np':['in']}
 SAME={'gb':'uk'}
+# regional versions: words at the end of a name, and the countries whose guide has that version
+REGION={'romania':['ro'],'hungary':['hu'],'adria':['hr','rs','ba'],'poland':['pl'],'czechia':['cz'],'czech republic':['cz'],'slovakia':['sk'],'bulgaria':['bg'],'germany':['de'],'france':['fr'],'uk':['uk'],'usa':['us'],'us':['us'],'spain':['es'],'italy':['it'],'portugal':['pt'],'turkey':['tr'],'greece':['gr'],'netherlands':['nl'],'russia':['ru'],'ukraine':['ua'],'india':['in'],'asia':['sg','my','id','hk'],
+ 'latin america':['mx','cl','co','ar','pe','sv'],'latin america south':['ar','cl','uy'],'latin america north':['mx','co'],'latin america colombia':['co'],'latin america mexico':['mx'],'colombia':['co'],'mexico':['mx'],'argentina':['ar'],'chile':['cl'],'peru':['pe'],'brazil':['br'],'africa':['za','ng','ke'],'middle east':['ae','qa'],'mena':['ae','qa'],'arabia':['ae','sa'],'panregional':['mx','cl','co'],'europe':['uk','de']}
 def grab(u,tries=3):
     for n in range(tries):
         try:
@@ -26,7 +30,7 @@ def grab(u,tries=3):
 def flat(s):
     s=unicodedata.normalize('NFKD',s); return ''.join(c for c in s if not unicodedata.combining(c)).casefold()
 def nkey(s):
-    s=flat(html.unescape(s)); s=re.sub(r'\s+- backup \d+','',s); s=re.sub(r'\[[^\]]*\]|\([^)]*\)','',s); s=s.replace('&',' and ').replace('+',' plus ')
+    s=flat(html.unescape(s)); s=re.sub(r'\s+- backup \d+','',s); s=re.sub(r'\[[^\]]*\]|\([^)]*\)','',s); s=re.sub(r'\s+[–-]\s+pluto tv$','',s.strip()); s=s.replace('&',' and ').replace('+',' plus ')
     s=re.sub(r'\b(hd|fhd|uhd|4k|8k|sd|hevc|1080p|720p|576p|raw|backup)\b','',s); return re.sub(r'[\W_]+','',s)
 def ikey(s):
     s=s.partition('@')[0]; b,_,c=s.rpartition('.')
@@ -41,6 +45,14 @@ def loose(k):
     if len(k)>=4: o+=[k+'tv',k+'channel','tv'+k,'the'+k]
     if k.startswith('the') and len(k)>=7: o.append(k[3:])
     return o
+def regional(name,tid):
+    """(countries, keys) if the name ends with a region, e.g. 'AXN Latin America South'."""
+    n=flat(re.sub(r'\s*(\[[^\]]*\]|\(\d+[pi]\)|- backup \d+)','',name)).strip()
+    m=re.match(r'^(.*?)\s*\((.+)\)$',n)
+    for a,b in ([(m[1],m[2])] if m else [])+[(n[:-len(w)].strip(),w) for w in sorted(REGION,key=len,reverse=True) if n.endswith(' '+w)]:
+        if b in REGION and len(nkey(a))>=2: return REGION[b],[nkey(a)]
+    m=re.match(r'^(.{2,}?)LatinAmerica',tid)
+    return (REGION['latin america'],[ikey(m[1]+'.xx')]) if m else ([],[])
 def service(u):
     m=re.search(r'jmp2\.uk/plu-([0-9a-f]{24})|pluto\.tv/.*?/channel/([0-9a-f]{24})',u)
     if m: return 'PlutoTV',m[1] or m[2]
@@ -86,6 +98,22 @@ def programmes(t,want,lo,hi):
     return out
 def cut(s,n):
     s=re.sub(r'\s+',' ',html.unescape(s)).strip(); s=s if len(s)<=n else s[:n].rsplit(' ',1)[0]+'…'; return html.escape(s,quote=False)
+def describe(rest,lo,hi):
+    """Channels with no schedule: say what the channel is, in long blocks, and say there is no schedule."""
+    db='https://raw.githubusercontent.com/iptv-org/database/master/data/'; rows=lambda n:csv.DictReader(io.StringIO(grab(db+n).decode()))
+    C={r['id'].casefold():r for r in rows('channels.csv')}; land={r['code']:r['name'] for r in rows('countries.csv')}; kind={r['id']:r['name'] for r in rows('categories.csv')}; the={'United Kingdom','United States','Netherlands','United Arab Emirates'}
+    out={}; t=lo.replace(minute=0,second=0,microsecond=0); t-=datetime.timedelta(hours=t.hour%6); T=[t+datetime.timedelta(hours=6*n) for n in range(int((hi-t).total_seconds()//21600)+1)]
+    for r in rest:
+        c=C.get(r['id'].casefold(),{}); ks=[kind[k].replace('Movies','Movie') for k in (c.get('categories') or '').split(';') if k in kind and k!='general']; g=re.sub(r'^\d+ ','',r['group'])
+        if not ks and r['group'][:2]>='11' and r['group'][0].isdigit(): ks=[re.sub(r' \(.*','',g)]
+        w=land.get(c.get('country','')) or land.get({'uk':'GB'}.get(r['gc'],(r['gc'] or '').upper())) or ''; w='the '+w if w in the else w
+        ti=f"{' / '.join(ks[:2]) or 'TV'} channel"+(f' from {w}' if w else ''); d=['No programme schedule is available for this channel.']
+        if c.get('network'): d.append('Network: '+c['network'].split(';')[0].rstrip('.')+'.')
+        elif c.get('owners'): d.append('Owner: '+c['owners'].split(';')[0].rstrip('.')+'.')
+        if c.get('website'): d.append('Website: '+re.sub(r'^https?://(www\.)?|/$','',c['website']))
+        x=f"<title>{html.escape(ti,quote=False)}</title><desc>{html.escape(' '.join(d),quote=False)}</desc>"
+        out[r['id']]=[f'start="{a:%Y%m%d%H%M%S} +0000" stop="{a+datetime.timedelta(hours=6):%Y%m%d%H%M%S} +0000">{x}</programme>' for a in T]
+    return out
 def main():
     quick='--quick' in sys.argv; t0=time.time(); now=datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None); lo,hi=now-datetime.timedelta(hours=3),now+datetime.timedelta(hours=60)
     L,R=playlist(); files={}; ids={}                                  # files: name -> (country, url, kind)
@@ -102,7 +130,10 @@ def main():
         for n,c in (('US_SPORTS1','us'),('ALJAZEERA1','qa'),('BEIN1','qa'),('DISTROTV1','us'),('WHALETVPLUS1','us'),('RAKUTEN1','uk'),('ASIANTELEVISION1','in'),('TBNPLUS1','us'),('SPORTKLUB1','rs'),('DELUXEMUSIC1','de')):
             n=f'epg_ripper_{n}.xml.gz'
             if n in names: files[n]=(c,SHARE+n,'svc')
-    data={}; failed=[]
+        for c in 'RU CN TW IN PH HK ID MY JP BR AU DE'.split():
+            if c.lower() in need: files['epgpw/'+c]=(c.lower(),f'https://epg.pw/xmltv/epg_{c}.xml.gz','zpw')
+        for n,u in (('kanya_ke','https://epg.kanya.io/ke/guide.xml.gz'),('atlas','https://broadcastatlas.com/guide.xml.gz')): files['made/'+n]=('*',u,'zid')
+    failed=[]
     def load(f):
         try: open('/tmp/epg_'+re.sub(r'\W','_',f),'wb').write(grab(files[f][1])); return f,None
         except Exception as x: return f,str(x)
@@ -112,11 +143,12 @@ def main():
     read=lambda f:text(open('/tmp/epg_'+re.sub(r'\W','_',f),'rb').read())
     if not quick:
         byid=collections.defaultdict(dict); byname=collections.defaultdict(dict); direct={}; dump=[]; filled=set()
-        for f,(c,u,k) in sorted(files.items(),key=lambda x:(x[1][2]!='nat',x[0])):       # national guides win over services
+        for f,(c,u,k) in sorted(files.items(),key=lambda x:({'nat':0,'svc':1,'zid':2,'zpw':3}[x[1][2]],x[0])):       # national guides win over services
             t=read(f); has=collections.Counter(re.findall(r'<programme\b[^>]*?\bchannel="([^"]*)"',t))
             for i,b in CH.findall(t):
                 if not has[i]: continue
                 ns=[html.unescape(x).strip() for x in DN.findall(b)]; dump.append(f'{f}\t{c}\t{i}\t{" | ".join(ns)}'); v=(f,i)
+                if k=='zid': byid['*'].setdefault(html.unescape(i).split('@')[0].casefold(),v); continue
                 if k=='svc' and '/' in f: direct.setdefault((f.split('/')[0],i),v)
                 else: byid[c].setdefault(ikey(html.unescape(i)),v)
                 for n in ns[:3]:
@@ -140,6 +172,13 @@ def main():
                             if len(k)<4 or strict and len(k)<6: continue
                             for a in loose(k): v=v or byid[c].get(a) or byname[c].get(a)
                     if v: w='similar name'; break
+            if not v:
+                cs,ks=regional(r['name'],r['id'])
+                for c in cs:
+                    for k in ks:
+                        for a in [k,*loose(k)]: v=v or byid[c].get(a) or byname[c].get(a)
+                w='regional version'
+            if not v: v=byid['*'].get(r['id'].casefold()); w='ready-made guide'
             if v: pick[r['id']]=v; how[w]+=1; r['how']=w
             else: miss.append(r)
         open('/tmp/sources.tsv','w',encoding='utf-8').write('\n'.join(dump))
@@ -157,10 +196,12 @@ def main():
     prog={k:v for k,v in prog.items() if v}; name={}
     for r in R: name.setdefault(r['id'],re.sub(r'\s*(\([^)]*\d+[pi]\)|\[[^\]]*\]|- backup \d+)','',r['name']).strip())
     have=sum(r['id'] in prog for r in R)
+    try: info=describe([r for r in {r['id']:r for r in R}.values() if r['id'] not in prog],lo,hi)
+    except Exception as x: info={}; print('no channel info:',type(x).__name__,x)
     if have<300: sys.exit(f'Only {have} channels got a guide, so the old guide stays')
     X=['<?xml version="1.0" encoding="UTF-8"?>','<tv generator-info-name="tivimate-playlist">']
-    X+=[f'<channel id="{html.escape(k)}"><display-name>{html.escape(name.get(k,k),quote=False)}</display-name></channel>' for k in sorted(prog)]
-    X+=[f'<programme channel="{html.escape(k)}" {p}' for k in sorted(prog) for p in prog[k]]+['</tv>']
+    X+=[f'<channel id="{html.escape(k)}"><display-name>{html.escape(name.get(k,k),quote=False)}</display-name></channel>' for k in sorted([*prog,*info])]
+    X+=[f'<programme channel="{html.escape(k)}" {p}' for d in (prog,info) for k in sorted(d) for p in d[k]]+['</tv>']
     open(OUT,'wb').write(gzip.compress('\n'.join(X).encode(),9,mtime=0)); json.dump({k:pick[k] for k in sorted(prog)},open(MAP,'w'))
     for r in R: L[r['i']]=re.sub(r'tvg-id="[^"]*"',lambda m:f'tvg-id="{r["id"]}"',L[r['i']],count=1)
     s='\n'.join(L)
@@ -168,7 +209,7 @@ def main():
     print(f'{have} of {len(R)} channels have a guide, {len(X)} lines, {os.path.getsize(OUT)/1e6:.1f} MB, {time.time()-t0:.0f}s; failed: {failed}')
     if not quick:
         G=collections.Counter(r['group'] for r in R); H=collections.Counter(r['group'] for r in R if r['id'] in prog)
-        M=[f'# TV guide, {now:%Y-%m-%d %H:%M} UTC','',f'**{have} of {len(R)} channels have a TV guide.** The rest have no schedule in any of the free guides checked.','','| Group | With guide | Without |','|---|---|---|']+[f'| {g.replace("|","/")} | {H[g]} | {G[g]-H[g]} |' for g in sorted(G)]
+        M=[f'# TV guide, {now:%Y-%m-%d %H:%M} UTC','',f'**{have} of {len(R)} channels have a TV guide.** The rest have no schedule in any of the free guides checked, so they show a short channel description instead.','','| Group | With guide | Without |','|---|---|---|']+[f'| {g.replace("|","/")} | {H[g]} | {G[g]-H[g]} |' for g in sorted(G)]
         M+=['','## Channels without a guide','']
         for g in sorted(G):
             b=[r['name'] for r in R if r['group']==g and r['id'] not in prog]

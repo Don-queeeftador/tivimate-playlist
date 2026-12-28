@@ -7,4 +7,12 @@ Free public TV channels in one list, tested every day. Channels that stop workin
 - `REPORT.md`: what worked and what was removed in the last check
 - To run a check now: **Actions** > **Test channels and update playlist** > **Run workflow**
 
+## TV guide
+
+The playlist links to its own guide, so TiviMate can load it without extra setup. It is rebuilt every night and refreshed every six hours. `EPG.md` shows which channels have a schedule. If TiviMate asks for a guide link, use:
+
+`https://raw.githubusercontent.com/Don-queeeftador/tivimate-playlist/epg/guide.xml.gz`
+
+Guide data: [i.mjh.nz](https://github.com/matthuisman/i.mjh.nz), epgshare01.online, epg.pw, broadcastatlas.com, epg.kanya.io. Channel details: [iptv-org/database](https://github.com/iptv-org/database).
+
 Channel links come from [iptv-org/iptv](https://github.com/iptv-org/iptv) and [Free-TV/IPTV](https://github.com/Free-TV/IPTV).

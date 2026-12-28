@@ -89,7 +89,8 @@ def collect():
     return groups,bank
 SAFE="%/:=&?~#+!$,;'@()*[]|{}"
 def render(groups):
-    L=['#EXTM3U x-tvg-url="'+','.join(f'https://epgshare01.online/epgshare01/epg_ripper_{x}.xml.gz' for x in('FR1','NG1','KE1','ZA1'))+'"']
+    guide='https://raw.githubusercontent.com/Don-queeeftador/tivimate-playlist/epg/guide.xml.gz'
+    L=[f'#EXTM3U url-tvg="{guide}" x-tvg-url="{guide}"']
     for g in sorted(groups):
         cnt=collections.Counter()
         for e in groups[g]:
