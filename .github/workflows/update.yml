@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['update.py', 'checker.py', 'channels.py', 'regions.py', 'collect.py', '.github/workflows/update.yml']
+    paths: ['update.py', 'checker.py', 'channels.py', 'regions.py', 'collect.py', 'placeholder.py', '.github/workflows/update.yml']
 permissions:
   contents: read
 concurrency: playlist
@@ -22,6 +22,9 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main          # always the newest version, even if this run had to wait
+      - name: Get ffmpeg, to look at the picture of a few channels
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+        continue-on-error: true
       - name: Test channels
         run: python3 update.py
       - name: Build TV guide

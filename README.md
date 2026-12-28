@@ -1,6 +1,6 @@
 # TiviMate playlist
 
-Free public TV channels in one list, tested every day. Channels that stop working are removed, and return if they come back. Each channel is listed once, using the best copy that works. The Anime, Animation and Kids groups are English only. Channels from some parts of the world are left out; `regions.py` has that list.
+Free public TV channels in one list, tested every day. Channels that stop working are removed, and return if they come back. Each channel is listed once, using the best copy that works. The Anime, Animation and Kids groups are English only. Channels from some parts of the world are left out; `regions.py` has that list. Channels that show a stand-in picture instead of programmes, such as a holiday fireplace, are hidden until it ends (`placeholder.py`).
 
 **Link for TiviMate:** `https://raw.githubusercontent.com/Don-queeeftador/tivimate-playlist/main/TiviMate_Playlist.m3u`
 
@@ -17,4 +17,4 @@ Channels that no ready-made guide covers are looked up each night with [iptv-org
 
 Guide data: [i.mjh.nz](https://github.com/matthuisman/i.mjh.nz), epgshare01.online, epg.pw, broadcastatlas.com, epg.kanya.io. Channel details: [iptv-org/database](https://github.com/iptv-org/database).
 
-Channel links come from [iptv-org/iptv](https://github.com/iptv-org/iptv) and [Free-TV/IPTV](https://github.com/Free-TV/IPTV). Free sports channels also come straight from Pluto TV's and Samsung TV Plus's own channel lists, through [i.mjh.nz](https://github.com/matthuisman/i.mjh.nz).
+Channel links come from [iptv-org/iptv](https://github.com/iptv-org/iptv) and [Free-TV/IPTV](https://github.com/Free-TV/IPTV). Free sports and music channels also come straight from Pluto TV's and Samsung TV Plus's own channel lists, through [i.mjh.nz](https://github.com/matthuisman/i.mjh.nz).

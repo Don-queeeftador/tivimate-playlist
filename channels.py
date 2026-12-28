@@ -55,15 +55,19 @@ LEFT=collections.Counter()
 SPORT=re.compile(r'sport|hockey|soccer|football|rugby|baseball|cricket|basketball|tennis|golf|racing|motor|boxing|\bmma\b|wrestl|combat',re.I)
 NOTSPORT=re.compile(r'poker|\bwpt\b|pocket\.watch|meateater|podcast|joe media|discovery turbo|power ?nation|gear\b|pluto tv cars|wired2fish|fishing|outdoor|horse|surfer|monster jam|slvr socal|roku',re.I)
 ALSO={'Golazo Network':'CBS Sports Golazo Network','beIN Sports XTRA ñ':'beIN SPORTS XTRA en Espanol','FloHockey 24/7':'FloHockey','Rally.TV FAST+':'Rally TV','Strongman Champion League':'Strongman Champions League','Trace Sport Stars':'Trace Sports Stars','MLB Channel':'MLB','PFL MMA':'PFL','ViX Deportes 24/7':'ViX Deportes','FIFA +':'FIFA+'}
-def free_sports():
-    """Sports channels that Pluto TV and Samsung TV Plus give away in English- and French-speaking countries."""
+MUSIC=re.compile(r'^(music|musique)',re.I)
+TRACE=re.compile(r'^trace\b',re.I); ISLANDS=re.compile(r'\.(mq|gp|gf|ht|tt|jm|sx|cw|lc|bb|dm|gd|bs)(@|$)',re.I); TOGETHER='12 Music - Trace and Caribbean'
+PAID=re.compile(r'//channels\.trace\.plus/')            # Trace+ sells these, so a free link to the same channel wins
+def official():
+    """(group, channel) for the sports and music channels that Pluto TV and Samsung TV Plus give away in English- and French-speaking countries."""
     for n,(slug,places) in OFFICIAL.items():
         d=json.load(gzip.open(S+n+'.json.gz'))['regions']
         for p in places.split():
             for i,c in d.get(p,{}).get('channels',{}).items():
                 name=re.sub(r'\s+',' ',c['name'].replace('’',"'")).strip()
-                if SPORT.search(str(c.get('group'))) and not c.get('license_url') and not NOTSPORT.search(name):
-                    yield dict(name=ALSO.get(name,name),id='',logo=c.get('logo') or '',group='',ua='',ref='',url=f'https://jmp2.uk/{slug}-{i}.m3u8')
+                kind='11 Sports' if SPORT.search(str(c.get('group'))) and not NOTSPORT.search(name) else '12 Music' if n=='PlutoTV' and MUSIC.match(str(c.get('group'))) else None
+                if kind and not c.get('license_url'):
+                    yield kind,dict(name=ALSO.get(name,name),id='',logo=c.get('logo') or '',group='',ua='',ref='',url=f'https://jmp2.uk/{slug}-{i}.m3u8')
 drop=collections.Counter(); dropped=[]
 def why(e):
     u=e['url']
@@ -114,13 +118,19 @@ def collect():
             if english(e): e['name']=re.sub(r' \((?:Germany|Sweden)\)','',e['name']); n=clean(e['name'])[0]; add('22 Anime' if ANIME.search(n) else '23 Animation' if k=='animation' and TOONS.search(n) else '24 Kids',e)
     for k,g in G:
         for e in parse(S+f'ghp_{k}.m3u'): add('22 Anime' if ANIME.search(clean(e['name'])[0]) and english(e) else g,e)
-    for e in free_sports(): add('11 Sports',e)
+    for g,e in official(): add(g,e)
+    for L in list(bank.values()):                              # free links to Trace channels, from every service that carries them
+        for e in L:
+            if TRACE.match(e['name']) and not PAID.search(e['url']) and e['url'] not in seen: add('12 Music',e)
     M={'Nigeria':'05 Nigeria','Kenya':'07 Kenya','France':'08 France','Belgium':'09 Belgium','Switzerland':'10 Switzerland','Music (EN)':'12 Music',
      'News':'16 News','News (AR)':'17 News (Arabic)','News (ES)':'18 News (Spanish)','Business':'19 Business','Weather':'20 Weather','Documentaries (EN)':'21 Documentaries','Documentaries (AR)':'21 Documentaries',
      'VOD Movies (EN)':'14 Movies','VOD Italy':'World | Italy (Free streaming)','日本 / Japan':'World | Japan','Korea':'World | South Korea','Trinidad':'World | Trinidad and Tobago'}
     for e in parse(S+'free_world.m3u8'):
         add(M.get(e['group'],'World | '+e['group']),e)
 
+    for g in list(groups):                                     # Trace and Caribbean music, all in one place
+        go=[e for e in groups[g] if TRACE.match(e['name']) or g=='12 Music' and ISLANDS.search(e['id'])]
+        if go: groups.setdefault(TOGETHER,[]).extend(go); groups[g]=[e for e in groups[g] if e not in go]
     regions.load(S); LEFT.clear()
     for g in list(groups):
         stay=[]
@@ -146,12 +156,15 @@ def same(groups):
         n=e['name']; plain=re.sub(r'\s*\((\d+[pi]|SD)\)','',n).strip()
         while FEED.search(plain): plain=FEED.sub('',plain)
         plain=re.sub(r'\s*\((?:Sweden|Germany|United States|Canada)\)?','',plain) if 'pluto' in e['url'] or 'jmp2.uk' in e['url'] else plain
-        k=re.sub(r'[\W_]+','',key(plain).replace('+','plus').replace('&','and')); b=e['id'].partition('@')[0].casefold(); l=(languages(e) or ['?'])[0]
+        k=re.sub(r'[\W_]+','',key(plain).replace('+','plus').replace('&','and')).replace('sportsstars','sportstars').replace('sportstarsaustralia','sportstars').replace('traceurbanaustralia','traceurban').replace('tracebrasil','tracebrazuca'); b=e['id'].partition('@')[0].casefold(); l=(languages(e) or ['?'])[0]
         cc=b.rpartition('.')[2] if '.' in b else ('us' if g[:2]>'10' and g[0]!='W' else g)
         ks=[('name',k,cc)]
         if (g.startswith('World | ') or g=='11 Sports') and k: ks.append(('place',k,g))
         if '@' in e['id'] and l!='?': ks.append(('id',b,l))
         if ('pluto' in e['url'] or 'jmp2.uk' in e['url']) and k: ks.append(('service',k,l if l!='?' else 'eng'))
+        m=re.match(r'(?:now|thats)(\d0s\d0s|\d0s|rock)$',k)
+        if TRACE.match(e['name']): ks.append(('trace',k))
+        if m: ks.append(('decade',m[1]))                       # one company runs these under both names
         for x in ks:
             if x in first: up[top(i)]=top(first[x])
             else: first[x]=i

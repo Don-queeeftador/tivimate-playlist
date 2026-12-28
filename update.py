@@ -2,7 +2,7 @@
 import collections,datetime,os,random,re,sys,threading,time
 from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import urlparse
-import channels,checker
+import channels,checker,placeholder
 OUT='TiviMate_Playlist.m3u'
 WORKERS=int(os.environ.get('WORKERS','120')); PER_HOST=int(os.environ.get('PER_HOST','6')); PAUSE=int(os.environ.get('PAUSE','120'))
 hosts=collections.defaultdict(lambda:threading.Semaphore(PER_HOST)); lock=threading.Lock()
@@ -10,7 +10,7 @@ def run(items,label):
     items=list(items); random.shuffle(items); done=[0]; t=time.time()   # shuffled so one server isn't hit all at once
     def one(e):
         with lock: s=hosts[urlparse(e['url']).hostname]
-        with s: e['why']=checker.test(e)
+        with s: e['why']=checker.test(e) or placeholder.test(e,checker.UA)
         with lock:
             done[0]+=1
             if done[0]%500==0: print(f'  {label}: {done[0]}/{len(items)}',flush=True)
@@ -40,7 +40,7 @@ def main():
     for s in sets:
         ok=[e for _,e in s if not e['why']]
         if not ok: g,e=min(s,key=lambda x:x[1]['ord']); gone.append((g,e)); continue
-        b=min(ok,key=lambda e:(e['geo'] or e['pt'],-channels.q(e['name']),e['ord'])); f,first=min(s,key=lambda x:x[1]['ord']); keep.add(id(b)); place.setdefault(f,[]).append(b); b['at']=first['ord'] if first['rank']==0 else None
+        b=min(ok,key=lambda e:(e['geo'] or e['pt'],channels.PAID.search(e['url']) is not None,-channels.q(e['name']),e['ord'])); f,first=min(s,key=lambda x:x[1]['ord']); keep.add(id(b)); place.setdefault(f,[]).append(b); b['at']=first['ord'] if first['rank']==0 else None
         if first['rank']==0: b['rank']=0
     good={}
     for g,E in place.items(): good[g]=sorted(E,key=lambda e:(e['geo'] or e['pt'],e['geo'],e['rank'],e['at'] or 0,channels.key(e['name'])))
