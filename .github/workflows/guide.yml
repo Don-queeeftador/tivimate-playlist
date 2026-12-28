@@ -1,0 +1,21 @@
+name: Refresh TV guide
+on:
+  schedule:
+    - cron: '23 2,14,20 * * *'   # between the nightly full updates
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['epg.py', 'publish.sh', '.github/workflows/guide.yml']
+permissions:
+  contents: write
+concurrency: playlist
+jobs:
+  guide:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build TV guide
+        run: python3 epg.py ${{ github.event_name == 'schedule' && '--quick' || '' }}
+      - name: Publish
+        run: bash publish.sh "TV guide update"

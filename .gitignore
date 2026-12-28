@@ -1,2 +1,5 @@
 src/
 __pycache__/
+guide.xml.gz
+mapping.json
+sources.tsv.gz
