@@ -18,15 +18,16 @@ def run(items,label):
     print(f'{label}: {sum(e["why"] is None for e in items)} of {len(items)} work ({time.time()-t:.0f}s)',flush=True)
 def main():
     if '--no-fetch' not in sys.argv: channels.fetch()
-    groups,bank=channels.collect(); every=[e for E in groups.values() for e in E]; total=len(every)
+    groups,bank=channels.collect(); every=[e for E in groups.values() for e in E]; sets=channels.same(groups); total=len(sets)
     run(every,'Test 1')
+    dead=lambda:[e for s in sets if all(e['why'] for _,e in s) for _,e in s]   # channels with no working copy
     for n in(2,3):                                       # a channel must fail three separate tries before it goes
-        bad=[e for e in every if e['why']]
+        bad=dead()
         if bad: time.sleep(PAUSE); run(bad,f'Retry {n}')
     # look for another link for each dead channel, and test that too
     used={e['url'] for e in every}; cand=[]
-    for e in every:
-        if e['why'] and e['id']:
+    for e in dead():
+        if e['id']:
             i=e['id'].lower(); c=[b for b in bank.get(i.partition('@')[0],[]) if b['url'] not in used and ('@' not in i or b['id'].lower()==i)]
             for b in c[:4]:
                 used.add(b['url']); n,geo,pt=channels.clean(b['name']); cand.append(dict(b,name=e['name'],logo=e['logo'],geo=geo,pt=pt,rank=e['rank'],why=None,old=e))
@@ -35,17 +36,24 @@ def main():
     for c in cand:
         o=c.pop('old')
         if c['why'] is None and o['why']: o.update(url=c['url'],ua=c['ua'],ref=c['ref'],why=None); fixed+=1
-    good={g:[e for e in E if not e['why']] for g,E in groups.items()}; good={g:E for g,E in good.items() if E}
+    keep=set(); place={}; gone=[]                          # one copy of each channel: the best one that works, in the first group that lists it
+    for s in sets:
+        ok=[e for _,e in s if not e['why']]
+        if not ok: g,e=min(s,key=lambda x:x[1]['ord']); gone.append((g,e)); continue
+        b=min(ok,key=lambda e:(e['geo'] or e['pt'],-channels.q(e['name']),e['ord'])); f,first=min(s,key=lambda x:x[1]['ord']); keep.add(id(b)); place.setdefault(f,[]).append(b); b['at']=first['ord'] if first['rank']==0 else None
+        if first['rank']==0: b['rank']=0
+    good={}
+    for g,E in place.items(): good[g]=sorted(E,key=lambda e:(e['geo'] or e['pt'],e['geo'],e['rank'],e['at'] or 0,channels.key(e['name'])))
     n=sum(map(len,good.values())); prev=open(OUT,encoding='utf-8').read().count('#EXTINF') if os.path.exists(OUT) else 0
-    print(f'{n} of {total} channels work; {fixed} fixed with a new link; last list had {prev}')
+    print(f'{len(every)} links are {total} different channels'); print(f'{n} of {total} channels work; {fixed} fixed with a new link; last list had {prev}')
     if n<max(int(os.environ.get('MIN_OK','500')),prev*0.4): sys.exit('Far fewer working channels than usual: likely a network problem here, so the old playlist stays.')
     open(OUT,'w',encoding='utf-8',newline='\n').write(channels.render(good))
-    R=[f'# Playlist check, {datetime.datetime.now(datetime.timezone.utc):%Y-%m-%d %H:%M} UTC','',f'**{n} of {total} channels work.** {total-n} were removed, {fixed} got a new link.','','| Group | Work | Removed |','|---|---|---|']
-    R+=[f'| {g.replace("|","/")} | {len(good.get(g,[]))} | {len(groups[g])-len(good.get(g,[]))} |' for g in sorted(groups)]
-    R+=['','## Why channels were removed','']+[f'- {w}: {c}' for w,c in collections.Counter(e['why'] for e in every if e['why']).most_common()]
+    R=[f'# Playlist check, {datetime.datetime.now(datetime.timezone.utc):%Y-%m-%d %H:%M} UTC','',f'**{n} of {total} channels work.** {total-n} were removed, {fixed} got a new link. Each channel is listed once; {len(every)-total} extra copies were left out.','','| Group | Work | Removed |','|---|---|---|']
+    R+=[f'| {g.replace("|","/")} | {len(good.get(g,[]))} | {sum(x==g for x,_ in gone)} |' for g in sorted(groups)]
+    R+=['','## Why channels were removed','']+[f'- {w}: {c}' for w,c in collections.Counter(e['why'] for _,e in gone).most_common()]
     R+=['','## Removed channels','','They are tested again every day and return on their own if they come back.','']
     for g in sorted(groups):
-        b=[e for e in groups[g] if e['why']]
+        b=[e for x,e in gone if x==g]
         if b: R+=[f'**{g}:** '+'; '.join(f"{e['name']} ({e['why']})" for e in b),'']
     open('REPORT.md','w',encoding='utf-8').write('\n'.join(R)+'\n')
 if __name__=='__main__': main()

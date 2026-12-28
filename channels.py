@@ -1,5 +1,5 @@
 """Collects the channel lists, cleans and sorts them. Used by update.py."""
-import re,glob,collections,unicodedata,os,subprocess,urllib.request
+import re,csv,glob,collections,unicodedata,os,subprocess,urllib.request
 from urllib.parse import quote
 S=os.environ.get('SRC_DIR','src')+'/'
 RAW='https://raw.githubusercontent.com/'
@@ -7,11 +7,12 @@ def fetch():
     os.makedirs(S,exist_ok=True)
     want={'free_world.m3u8':RAW+'Free-TV/IPTV/master/playlist.m3u8','free_france.m3u8':RAW+'Free-TV/IPTV/master/playlists/playlist_france.m3u8'}
     for k in 'ci cm sn gh ng za ke fr be ch'.split(): want[f'ghp_{k}.m3u']=RAW+f'iptv-org/iptv/gh-pages/countries/{k}.m3u'
-    for k in 'sports music entertainment movies series'.split(): want[f'ghp_{k}.m3u']=RAW+f'iptv-org/iptv/gh-pages/categories/{k}.m3u'
+    for k in 'sports music entertainment movies series animation kids'.split(): want[f'ghp_{k}.m3u']=RAW+f'iptv-org/iptv/gh-pages/categories/{k}.m3u'
     for f,u in want.items():
         with urllib.request.urlopen(u,timeout=90) as r: d=r.read()
         assert d.lstrip(b'\xef\xbb\xbf').startswith(b'#EXTM3U'),u
         open(S+f,'wb').write(d)
+    with urllib.request.urlopen(RAW+'iptv-org/database/master/data/feeds.csv',timeout=90) as r: open(S+'feeds.csv','wb').write(r.read())
     if not os.path.isdir(S+'repo/iptv'):
         subprocess.run(['git','clone','-q','--depth','1','https://github.com/iptv-org/iptv.git',S+'repo/iptv'],check=True)
 def parse(p):
@@ -30,6 +31,21 @@ def parse(p):
     return out
 PAGE=re.compile(r'^https?://(?!cdndirector)([\w.-]*\.)?(youtube\.com|youtu\.be|twitch\.tv|dailymotion\.com|ok\.ru|citizentv\.co\.ke|standardmedia\.co\.ke|lcp\.fr|publicsenat\.fr|vk\.com|smotrim\.ru/iframe|\S+\.html?$)(/|$)',re.I)
 SHADY=re.compile(r'rundle\.tv/proxy|\.cfd[/:]|\.cfd%2F',re.I)
+ANIME=re.compile(r"\banime|animax|aniplus|naruto|one piece|yu-?gi-?oh|dragon ball|crunchyroll|hidive|retro ?crush|\bmangas?\b|japanim|detective conan|inazuma|shin-?chan|sailor moon|\bbleach\b|hunter x|gundam|captain tsubasa|digimon|beyblade|bakugan|pok[eé]mon|toonami",re.I)
+TOONS=re.compile(r'south park|adult swim|animat|cartoon|toon|avatar|sonic tv|mr bean animated|dreamworks',re.I)
+NOTKIDS=re.compile(r'tortues|mcn6|indie beat|pinball|placid|free stuff|god stands|knowledge network|abc entertains|starz',re.I)
+SPEAK={}
+def languages(e):
+    """Spoken languages of a channel, main one first, from the iptv-org database."""
+    if not SPEAK:
+        for r in csv.DictReader(open(S+'feeds.csv',encoding='utf-8')):
+            i,l=r['channel'].casefold(),r['languages'].split(';'); SPEAK[i+'@'+r['id'].casefold()]=l
+            if r['is_main'].upper()=='TRUE': SPEAK[i]=l
+    i=e['id'].casefold(); return SPEAK.get(i) or SPEAK.get(i.partition('@')[0]) or []
+def english(e):
+    """English is the main language, and the channel is made for an English-speaking audience."""
+    l=languages(e); i,_,f=e['id'].partition('@'); c=i.rpartition('.')[2].lower()
+    return l[:1]==['eng'] and (c in('us','uk','ca','au','nz','ie','sg') or f.upper() in('GB','UK','US','CA','AU','ENGLISH') or c=='in' and l==['eng']) and not NOTKIDS.search(e['name'])
 drop=collections.Counter(); dropped=[]
 def why(e):
     u=e['url']
@@ -68,15 +84,18 @@ def collect():
         if w: drop[w]+=1; dropped.append((g,e['name'],w,e['url'])); return
         if e['url'] in seen: drop['duplicate']+=1; return
         seen.add(e['url']); n,geo,pt=clean(e['name'])
-        groups.setdefault(g,[]).append(dict(e,name=n,geo=geo,pt=pt,rank=rank))
+        groups.setdefault(g,[]).append(dict(e,name=n,geo=geo,pt=pt,rank=rank,ord=len(seen)))
     C=[('ci','01 Ivory Coast'),('cm','02 Cameroon'),('sn','03 Senegal'),('gh','04 Ghana'),('ng','05 Nigeria'),('za','06 South Africa'),('ke','07 Kenya'),('fr','08 France'),('be','09 Belgium'),('ch','10 Switzerland')]
     G=[('sports','11 Sports'),('music','12 Music'),('entertainment','13 Entertainment'),('series','15 Series'),('movies','14 Movies')]
     for k,g in C:
         if k=='fr':
             for e in parse(S+'free_france.m3u8'): add(g,e,0)   # main national channels stay on top
         for e in parse(S+f'ghp_{k}.m3u'): add(g,e)
+    for k in('animation','kids'):                              # English-language only
+        for e in parse(S+f'ghp_{k}.m3u'):
+            if english(e): e['name']=re.sub(r' \((?:Germany|Sweden)\)','',e['name']); n=clean(e['name'])[0]; add('22 Anime' if ANIME.search(n) else '23 Animation' if k=='animation' and TOONS.search(n) else '24 Kids',e)
     for k,g in G:
-        for e in parse(S+f'ghp_{k}.m3u'): add(g,e)
+        for e in parse(S+f'ghp_{k}.m3u'): add('22 Anime' if ANIME.search(clean(e['name'])[0]) and english(e) else g,e)
     M={'Nigeria':'05 Nigeria','Kenya':'07 Kenya','France':'08 France','Belgium':'09 Belgium','Switzerland':'10 Switzerland','Music (EN)':'12 Music',
      'News':'16 News','News (AR)':'17 News (Arabic)','News (ES)':'18 News (Spanish)','Business':'19 Business','Weather':'20 Weather','Documentaries (EN)':'21 Documentaries','Documentaries (AR)':'21 Documentaries',
      'VOD Movies (EN)':'14 Movies','VOD Italy':'World | Italy (Free streaming)','日本 / Japan':'World | Japan','Korea':'World | South Korea','Trinidad':'World | Trinidad and Tobago'}
@@ -87,6 +106,30 @@ def collect():
     for g,E in groups.items():
         E.sort(key=lambda e:(e['geo'] or e['pt'],e['geo'],e['rank'],order.get(id(e),0) if e['rank']==0 else 0,key(e['name']),-q(e['name'])))
     return groups,bank
+FEED=re.compile(r'\s+(west|east|pacific|mountain|alaska|hawaii|eastern/central|central|hd|sd|fhd|uhd|4k)$',re.I)
+def same(groups):
+    """Groups entries that are the same channel: other links, SD/HD copies, East/West feeds, or listed in two places."""
+    E=[(g,e) for g,L in groups.items() for e in L]; up=list(range(len(E)))
+    def top(i):
+        while up[i]!=i: up[i]=up[up[i]]; i=up[i]
+        return i
+    first={}
+    for i,(g,e) in enumerate(E):
+        n=e['name']; plain=re.sub(r'\s*\((\d+[pi]|SD)\)','',n).strip()
+        while FEED.search(plain): plain=FEED.sub('',plain)
+        plain=re.sub(r'\s*\((?:Sweden|Germany|United States|Canada)\)?','',plain) if 'pluto' in e['url'] or 'jmp2.uk' in e['url'] else plain
+        k=re.sub(r'[\W_]+','',key(plain).replace('+','plus').replace('&','and')); b=e['id'].partition('@')[0].casefold(); l=(languages(e) or ['?'])[0]
+        cc=b.rpartition('.')[2] if '.' in b else ('us' if g[:2]>'10' and g[0]!='W' else g)
+        ks=[('name',k,cc)]
+        if g.startswith('World | ') and k: ks.append(('place',k,g))
+        if '@' in e['id'] and l!='?': ks.append(('id',b,l))
+        if ('pluto' in e['url'] or 'jmp2.uk' in e['url']) and k: ks.append(('service',k,l if l!='?' else 'eng'))
+        for x in ks:
+            if x in first: up[top(i)]=top(first[x])
+            else: first[x]=i
+    C=collections.defaultdict(list)
+    for i,x in enumerate(E): C[top(i)].append(x)
+    return list(C.values())
 SAFE="%/:=&?~#+!$,;'@()*[]|{}"
 def render(groups):
     guide='https://raw.githubusercontent.com/Don-queeeftador/tivimate-playlist/epg/guide.xml.gz'
@@ -95,7 +138,8 @@ def render(groups):
         cnt=collections.Counter()
         for e in groups[g]:
             b=key(e['name']); cnt[b]+=1; n=e['name'].replace('"',"'")
-            if cnt[b]>1: n+=f' - backup {cnt[b]-1}'
+            c=e['id'].partition('@')[0].rpartition('.')[2].upper()
+            if cnt[b]>1 and len(c)==2: n+=f' ({c})'            # different channels that share a name
             if e['pt']: n+=' [Not 24/7]'
             if e['geo']: n+=' [Geo-blocked]'
             u=quote(e['url'],safe=SAFE); h=[]
