@@ -18,7 +18,7 @@ WHERE={c:r for r,l in OUT.items() for c in l.split()}; TALK={l:r for r,s in SPOK
 WORLD={'Albania':'AL','Armenia':'AM','Azerbaijan':'AZ','Bosnia and Herzegovina':'BA','Bulgaria':'BG','Belarus':'BY','Czech Republic':'CZ','Estonia':'EE','Georgia':'GE','Croatia':'HR','Hungary':'HU','Lithuania':'LT','Latvia':'LV','Moldova':'MD','Montenegro':'ME','North Macedonia':'MK','Poland':'PL','Romania':'RO','Serbia':'RS','Russia':'RU','Slovenia':'SI','Slovakia':'SK','Ukraine':'UA','Kosovo':'XK',
  'Argentina':'AR','Brazil':'BR','Chile':'CL','Peru':'PE','Paraguay':'PY','Venezuela':'VE','Germany':'DE','Austria':'DE','China':'CN','Hong Kong':'HK','Indonesia':'ID','India':'IN','Japan':'JP','North Korea':'KP','South Korea':'KR','Kazakhstan':'KZ','Mongolia':'MN','Macau':'MO','Taiwan':'TW','Turkmenistan':'TM',
  'United Arab Emirates':'AE','Egypt':'EG','Israel':'IL','Iraq':'IQ','Iran':'IR','Lebanon':'LB','Qatar':'QA','Saudi Arabia':'SA','Turkey':'TR'}
-NAMED=[(re.compile(p,re.I),r) for p,r in ((r'latin ?america|\blat ?am\b|latinoam[eé]rica','South America'),(r'middle east|\barabia\b|\barabic\b','Middle East'),(r'\basia\b','Asia'),(r'\bCEE\b|\badria\b','Eastern Europe'))]
+NAMED=[(re.compile(p,re.I),r) for p,r in ((r'latin ?america|\blat ?am\b|latinoam[eé]rica','South America'),(r'middle east|\barabia\b|\barabic\b','Middle East'),(r'\basia\b','Asia'),(r'\bCEE\b|\badria\b|\b(ukraine|poland|romania|hungary|russia|czechia|bulgaria)\b','Eastern Europe'),(r'\b(brazil|brasil|argentina|colombia|chile|peru|venezuela)\b','South America'))]
 AREA={}; REGION={}
 def load(folder):
     for r in csv.DictReader(open(folder+'feeds.csv',encoding='utf-8')):

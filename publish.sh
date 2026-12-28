@@ -9,5 +9,17 @@ if [ -f guide.xml.gz ] && [ -f mapping.json ]; then
   c=$(git commit-tree "$(echo "$l" | git mktree)" -m "TV guide $(date -u '+%F %H:%M')")
   git push -q -f origin "$c:refs/heads/epg"
 fi
-for f in TiviMate_Playlist.m3u REPORT.md EPG.md; do if [ -f $f ]; then git add $f; fi; done
-git diff --cached --quiet || { git commit -q -m "$1 $(date -u +%F)"; git pull -q --rebase; git push -q; }
+# Put the results on top of the newest main, so a change made while the test was running is never lost or in conflict.
+for try in 1 2 3; do
+  rm -rf /tmp/out; mkdir -p /tmp/out
+  for f in TiviMate_Playlist.m3u REPORT.md EPG.md; do if [ -f $f ]; then cp $f /tmp/out/; fi; done
+  git fetch -q origin main
+  git checkout -q -f -B main FETCH_HEAD
+  cp /tmp/out/* .
+  git add TiviMate_Playlist.m3u REPORT.md EPG.md
+  if git diff --cached --quiet; then exit 0; fi
+  git commit -q -m "$1 $(date -u +%F)"
+  if git push -q origin main; then exit 0; fi
+  sleep 10
+done
+exit 1
