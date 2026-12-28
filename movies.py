@@ -15,6 +15,7 @@ P='22 Free Movies | '
 NAMES={'C':P+'Comedy','N':P+'Crime and Noir','H':P+'Horror and Sci-Fi','W':P+'Westerns','D':P+'Drama and Classics','S':P+'Silent Era','F':P+'World Cinema','X':P+'Documentaries'}
 SKIP=re.compile(r'debbie does|deep throat|syphilis|concentration camp|\bshorts\b|compilation|collection|\bsilents\b|trailer|episode|newsreel|home movie|in color!|\bAI enh|\bpart\s*-?\s*\d|\bvol\b|cartoon|\bserial\b|chapter|\breel \d|double feature|commentary|footage|apollo \d|press conference|activities|training|paywall|influenza|madness of china|\bmission\b|journeys of apollo',re.I)
 POOR=re.compile(r'coloriz|colou?red|\bAI\b|subtit|legendado|espa[nñ]ol|spanish|intert[ií]tulos|dubbed|doblad|italiano|sub ita|deutsch|portugu|remix|edit\b|cam\b|widescreen crop',re.I)
+RIP=re.compile(r'criterion|blu.?-?ray|\bdts\b|x.?26[45]|h.?265|hevc|remux|2160p|\brip\b|bd.?rip|web.?dl|\[P&M\]|yify|\byts\b',re.I)   # copies of commercial discs
 def grab(u):
     with urllib.request.urlopen(urllib.request.Request(u,headers=AGENT),timeout=90) as r: return r.read()
 def nt(t):
@@ -41,7 +42,7 @@ def tidy(t):
     t=re.sub(r'\s+by [A-Z][\w.]+(?: [A-Z][\w.\-]+){1,3}$','',t); t=t.replace('_',' ')
     t=re.sub(r'\s+',' ',t).strip(' "\'“”.,-–|:~(')
     m=re.match(r'^(.*), (The|A|An)$',t); t=f'{m[2]} {m[1]}' if m else t
-    m=re.match(r'^Why We Fight\b[\W\d]*b?[\W]*(?:The )?(.+)$',t,re.I)
+    m=re.match(r'^Why We Fight\b(?:\W*\d[ab]?\b)?\W*(?:The )?(.+)$',t,re.I)
     if m: t='Why We Fight: '+re.sub(r'^Nazi Strike','Nazis Strike',re.sub(r'^Battle Of',r'Battle of',m[1].replace(' And ',' and ')))
     if t.isupper() or t.islower(): t=re.sub(r"(?<=['’])S\b",'s',t.title())
     return t
@@ -81,7 +82,7 @@ def build(st,nex):
             d=dict(re.findall(r'([\w-]+)="([^"]*)"',a)); cand.append((d['x-source'].split('/')[-1],d['tvg-name'],d.get('x-year'),int(re.match(r'#EXTINF:(-?\d+)',a)[1]),b.strip(),d['group-title']))
     seen=set(); why=collections.Counter()
     for i,t,y,s,u,g in cand:
-        if i in seen or not 2400<=s<=5*3600 or SKIP.search(t): continue
+        if i in seen or not 2400<=s<=5*3600 or SKIP.search(t) or RIP.search(f'{i} {t} {unquote(u)}'): continue
         seen.add(i); r=I.get(i) or {}; im=r.get('imdb') if str(r.get('imdb') or '').startswith('tt') else None; y=yr(t,y); f=byimdb.get(im) if im else None
         if not f: f=next((x for x in bynt.get(nt(t),[]) if y and x['year'] and abs(x['year']-y)<=1 and not(im and x['imdb'] and im!=x['imdb'])),None)
         if f:
@@ -111,7 +112,7 @@ def lookup(item,want=None):
     m=json.loads(grab('https://archive.org/metadata/'+quote(item))); best=None
     for x in m.get('files',[]):
         n=x['name']
-        if not n.lower().endswith(('.mp4','.m4v')): continue
+        if not n.lower().endswith(('.mp4','.m4v')) or RIP.search(f'{item} {n}'): continue
         l=str(x.get('length') or 0); s=sum(float(p)*60**k for k,p in enumerate(reversed(l.split(':')))) if re.match(r'^[\d:.]+$',l) else 0
         if not 2400<=s<=5*3600: continue
         size=int(x.get('size') or 0); sc=min(size,1_500_000_000)-max(0,size-3_000_000_000)
@@ -121,7 +122,7 @@ def search(f):
     """Archive search for a listed film with no known copy."""
     q=f'title:("{f["title"].replace(chr(34),"")}") AND mediatype:movies AND year:[{f["year"]-1} TO {f["year"]+1}]'
     d=json.loads(grab('https://archive.org/advancedsearch.php?'+urlencode({'q':q,'fl[]':'identifier,title','rows':12,'output':'json','sort[]':'downloads desc'})))
-    return [x['identifier'] for x in d['response']['docs'] if nt(str(x['title']))==nt(f['title']) and not POOR.search(str(x['title'])) and not SKIP.search(str(x['title']))][:4]
+    return [x['identifier'] for x in d['response']['docs'] if nt(str(x['title']))==nt(f['title']) and not POOR.search(str(x['title'])) and not SKIP.search(str(x['title'])) and not RIP.search(x['identifier']+' '+str(x['title']))][:4]
 slots=threading.Semaphore(8)
 def pick(f):
     """First copy that really plays."""
