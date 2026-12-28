@@ -18,9 +18,19 @@ def frame(e,ua,secs=40):
 def match(d):
     for name,p in PICTURES.items():
         if sum(abs(a-b) for a,b in zip(d,p))/len(p)<CLOSE: return name
+def all_or_none(links):
+    """One company runs the SUSPECT channels and swaps them all at once. Some links open with an advert, which hides the picture
+    from a single look, so when a third or more of the links show the stand-in, all of them are left out."""
+    L=[e for e in links if SUSPECT.match(e['name']) and (not e['why'] or e.get('standin'))]; seen=[e for e in L if e.get('standin')]
+    if L and len(seen)*3>=len(L):
+        for e in L: e['why']=seen[0]['standin']
+    return len(seen),len(L)
 def test(e,ua):
     """The reason to leave the link out, or None."""
     if not (SUSPECT.match(e['name']) or HOSTS.search(e['url'])) or not shutil.which('ffmpeg'): return None
     d=frame(e,ua) or frame(e,ua)
-    if d: return match(d)
+    if d:
+        m=match(d)
+        if m: e['standin']=m
+        return m
     return 'picture could not be read' if SUSPECT.match(e['name']) else None     # all their links carry the same video, so don't trust one that can't be checked

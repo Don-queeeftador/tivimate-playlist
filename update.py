@@ -36,6 +36,7 @@ def main():
     for c in cand:
         o=c.pop('old')
         if c['why'] is None and o['why']: o.update(url=c['url'],ua=c['ua'],ref=c['ref'],why=None); fixed+=1
+    print('stand-in picture: %d of %d links'%placeholder.all_or_none(every),flush=True)
     keep=set(); place={}; gone=[]                          # one copy of each channel: the best one that works, in the first group that lists it
     for s in sets:
         ok=[e for _,e in s if not e['why']]
