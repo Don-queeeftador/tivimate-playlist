@@ -58,6 +58,7 @@ ALSO={'Golazo Network':'CBS Sports Golazo Network','beIN Sports XTRA ñ':'beIN S
 MUSIC=re.compile(r'^(music|musique)',re.I)
 TRACE=re.compile(r'^trace\b',re.I); ISLANDS=re.compile(r'\.(mq|gp|gf|ht|tt|jm|sx|cw|lc|bb|dm|gd|bs)(@|$)',re.I); TOGETHER='12 Music - Trace and Caribbean'
 PAID=re.compile(r'//channels\.trace\.plus/')            # Trace+ sells these, so a free link to the same channel wins
+KEPT=set('AFRICA_EN_hd AFRICA_FR_hd AYITI_hd CARIBBEAN_hd GOSPEL_FR_hd GOSPEL_ROA_hd JAMA_hd KITOKO_hd MBOA_hd MUZIKA_hd MZIKI_hd NAIJA_hd TERANGA_hd TOCA_hd TRACE_CHRISTMAS_hd TRACE_IVOIRE_hd URBAN_INTER_hd VANILLA_hd'.split())   # the ones already in the list; no others get added
 def official():
     """(group, channel) for the sports and music channels that Pluto TV and Samsung TV Plus give away in English- and French-speaking countries."""
     for n,(slug,places) in OFFICIAL.items():
@@ -65,7 +66,7 @@ def official():
         for p in places.split():
             for i,c in d.get(p,{}).get('channels',{}).items():
                 name=re.sub(r'\s+',' ',c['name'].replace('’',"'")).strip()
-                kind='11 Sports' if SPORT.search(str(c.get('group'))) and not NOTSPORT.search(name) else '12 Music' if n=='PlutoTV' and MUSIC.match(str(c.get('group'))) else None
+                kind='11 Sports' if SPORT.search(str(c.get('group'))) and not NOTSPORT.search(name) else '12 Music' if TRACE.match(name) or n=='PlutoTV' and MUSIC.match(str(c.get('group'))) else None
                 if kind and not c.get('license_url'):
                     yield kind,dict(name=ALSO.get(name,name),id='',logo=c.get('logo') or '',group='',ua='',ref='',url=f'https://jmp2.uk/{slug}-{i}.m3u8')
 drop=collections.Counter(); dropped=[]
@@ -74,6 +75,7 @@ def why(e):
     if not re.match(r'^(https?|rtmp|rtsp)://',u): return 'no usable stream link'
     if PAGE.match(u): return 'YouTube/Twitch/Dailymotion web page'
     if SHADY.search(u): return 'proxied re-stream'
+    if PAID.search(u) and u.split('/')[-2] not in KEPT: return 'paid Trace+ link'
 def clean(n):
     geo='Ⓖ' in n or 'geo-blocked' in n.lower(); pt='not 24/7' in n.lower(); sd='Ⓢ' in n
     n=re.sub(r'\s*\[[^\]]*(?:24/7|Geo-blocked)[^\]]*\]','',n,flags=re.I); n=re.sub('[\u24b6-\u24e9]','',n)
