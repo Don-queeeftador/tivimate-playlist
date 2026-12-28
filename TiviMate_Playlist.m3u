@@ -107,6 +107,8 @@ https://cdn3.wowza.com/5/RGtVZkFxL3FOQkxX/LWU/ngrp:lwu.stream_all/playlist.m3u8
 https://cdnstack.internetmultimediaonline.org/lwsat/lwsat.stream/index.m3u8
 #EXTINF:-1 tvg-id="NewsCentral.ng" tvg-logo="https://i.imgur.com/qvCgI8N.png" group-title="05 Nigeria",News Central (720p)
 https://wf.newscentral.ng:8443/hls/stream.m3u8
+#EXTINF:-1 tvg-id="OSBCTV.ng" tvg-logo="https://i.imgur.com/lj9WEq8.png" group-title="05 Nigeria",OSBC TV (480p)
+https://cloud.odysee.live/content/0edfb4b7fb52d2d5ae30e052ce6b61d376fcd662/master.m3u8|Referer=https://odysee.com/
 #EXTINF:-1 tvg-id="QausainTV.ng" tvg-logo="https://i.ibb.co/N70QyQ7/Qausain-TV-logo.png" group-title="05 Nigeria",Qausain TV (720p)
 https://acasmedia3.acangroup.org/qausaintv/qausaintv_output/playlist.m3u8
 #EXTINF:-1 tvg-id="RapidTV.ng" tvg-logo="https://i.imgur.com/FkMNcj1.jpeg" group-title="05 Nigeria",Rapid TV (480p)
@@ -243,6 +245,8 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/animaux/live.livx/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/arte_fr/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Automotolachaine.fr" tvg-logo="https://i.imgur.com/ebf2uc7.png" group-title="08 France",Automoto la chaine (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/automoto/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="beINSports2.qa" tvg-logo="https://i.imgur.com/vUJZSvs.png" group-title="08 France",beIN Sports 2 France
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422
 #EXTINF:-1 tvg-id="BFMBusiness.fr" tvg-logo="https://i.imgur.com/psqIHn4.png" group-title="08 France",BFM Business (1080p)
 https://live-cdn-stream-euw1.bfmb.bct.nextradiotv.com/master.m3u8
 #EXTINF:-1 tvg-id="BFMLyon.fr" tvg-logo="https://i.imgur.com/0uiiZRo.png" group-title="08 France",BFM Lyon (1080p)
@@ -615,8 +619,6 @@ https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/d14f1e64/index.m3u8
 https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/2f00284b/index.m3u8
 #EXTINF:-1 tvg-id="Tipik.be" tvg-logo="https://i.imgur.com/LKLjnrp.png" group-title="09 Belgium",Tipik (1080p)
 http://41.205.93.154/TIPIK/index.m3u8
-#EXTINF:-1 tvg-id="TVLux.be" tvg-logo="https://i.imgur.com/ljbdWkC.png" group-title="09 Belgium",TV Lux (Belgium) (1080p)
-https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/764748cd/index.m3u8
 #EXTINF:-1 tvg-id="Matele.be" tvg-logo="https://i.imgur.com/rw72POr.png" group-title="09 Belgium",Matele (1080p) [Not 24/7]
 https://live.matele.be/hls/live.m3u8
 #EXTINF:-1 tvg-id="Notele.be" tvg-logo="https://i.imgur.com/fGS55nR.png" group-title="09 Belgium",Notele (576p) [Not 24/7]
@@ -1035,8 +1037,6 @@ http://186.33.57.100:8000/play/a2hh/index.m3u8
 http://186.33.57.100:8000/play/a2lc/index.m3u8
 #EXTINF:-1 tvg-id="LacrosseTV.us" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_m_xSJFydxZ9QBU-85OuchjmzS0Bo0_Tukmk7to8hBfyl8=s512-c-k-c0x00ffffff-no-rj" group-title="11 Sports",Lacrosse TV (720p)
 https://a-cdn.klowdtv.com/live2/lsn_720p/playlist.m3u8
-#EXTINF:-1 tvg-id="LazioStyleChannel.it" tvg-logo="https://i.imgur.com/vDB8HFq.png" group-title="11 Sports",Lazio Style Channel HD (720p)
-https://distribution.sportitalialive.it/origin/laziostyle_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="MSports.pk" tvg-logo="https://msports.pk/wp-content/uploads/2026/02/m-sports-300.png" group-title="11 Sports",M Sports (1080p)
 https://cdn.rabta.stream/M-Sports/index.m3u8
 #EXTINF:-1 tvg-id="M4Sport.hu" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d6/M4_Sport_2025.svg/revision/latest?cb=20250725212653" group-title="11 Sports",M4 Sport (1080p)
@@ -1091,8 +1091,6 @@ http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8
 https://nhl-firetv.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="NHRATV.us" tvg-logo="https://i.imgur.com/jZgcm4k.png" group-title="11 Sports",NHRA TV (1080p)
 https://d265y4sk8257lt.cloudfront.net/nh.m3u8
-#EXTINF:-1 tvg-id="ONGolf.vn" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/ON%20Golf.png" group-title="11 Sports",ON Golf (1080p)
-https://vmttv.dpdns.org/tv360?id=vtvcab-23-golf-channel
 #EXTINF:-1 tvg-id="ONSports.vn" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/ON%20Sports.png" group-title="11 Sports",ON Sports HD (720p)
 http://antm.dynu.net:14285/rtp/232.84.1.208:9222
 #EXTINF:-1 tvg-id="ONSportsPlus.vn" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/On%20Sports%2B.png" group-title="11 Sports",ON Sports+ (720p)
@@ -1232,7 +1230,7 @@ http://88.212.15.50/live/test_sport_2/playlist.m3u8|User-Agent=Mozilla/5.0 (Wind
 #EXTINF:-1 tvg-id="Sportitalia.it" tvg-logo="https://i.imgur.com/0CJGGgd.png" group-title="11 Sports",Sportitalia (1080p)
 https://distribution.sportitalialive.it/sportitalia/sihd_abr2/playlist.m3u8
 #EXTINF:-1 tvg-id="SportitaliaSolocalcio.it" tvg-logo="https://i.imgur.com/hu56Ya5.png" group-title="11 Sports",Sportitalia Solocalcio (1080p)
-https://italiansport-solocalcio-samsung.amagi.tv/playlist.m3u8
+https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="Sportivnyy.ru" tvg-logo="https://i.imgur.com/ujS6mMo.png" group-title="11 Sports",Sportivnyy (1080p)
 https://live-3.otcnet.ru/sportivny/index.m3u8
 #EXTINF:-1 tvg-id="SportsFirstTV.us" tvg-logo="https://i.imgur.com/Vxnwrjm.png" group-title="11 Sports",Sports First TV (1080p)
@@ -1355,6 +1353,8 @@ https://streaming.thestream.cyou/live/7001.m3u8
 https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8
 #EXTINF:-1 tvg-id="HardKnocks.ca" tvg-logo="https://i.imgur.com/nt9B6jx.png" group-title="11 Sports",Hard Knocks (1080p) [Not 24/7]
 https://d3uyzhwvmemdyf.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/HardKnocks-PLEX/121.m3u8
+#EXTINF:-1 tvg-id="MRTVSports.mm" tvg-logo="https://i.imgur.com/cFTR4kC.png" group-title="11 Sports",MRTV Sports [Not 24/7]
+https://mrtvott.com/cache/MRTV-SPORT/master.m3u8
 #EXTINF:-1 tvg-id="NHLAntenaPlay.ro" tvg-logo="https://assets.antenaplay.ro/2024/10/25/SN0nevshXwKDcZ2Tw1jm.png" group-title="11 Sports",NHL AntenaPlay (576p) [Not 24/7]
 https://stream1.antenaplay.ro/promo/nhl-27-2812/chunklist.m3u8
 #EXTINF:-1 tvg-id="OmanSportsTV.om" tvg-logo="https://i.imgur.com/1omi7p8.png" group-title="11 Sports",Oman Sports TV (1080p) [Not 24/7]
@@ -2351,8 +2351,6 @@ http://83.103.149.75:8085/udp/239.30.0.9:4000
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/67.m3u8
 #EXTINF:-1 tvg-id="TRTMuzik.tr" tvg-logo="https://i.imgur.com/JgUzRH8.png" group-title="12 Music",TRT Muzik (720p)
 https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="Tunes6.in" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Tunes_6.png" group-title="12 Music",Tunes 6 (720p)
-https://stream.d6-pro.com/Tunes6music/live/video.m3u8
 #EXTINF:-1 tvg-id="TurboMixRadioTV.pe" tvg-logo="https://i.imgur.com/AsdBQa3.png" group-title="12 Music",Turbo Mix Radio TV (720p)
 https://live-evg11.tv360.bitel.com.pe/bitel/turbomixSRT/playlist.m3u8
 #EXTINF:-1 tvg-id="TVAS.ro" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/06/TV_AS.png/revision/latest/scale-to-width-down/1000?cb=20241117150631" group-title="12 Music",TV AS (Romania)
@@ -3000,7 +2998,7 @@ https://d56be438.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW
 #EXTINF:-1 tvg-id="Gametoon.nl" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/b/b6/Gametoon_HD_logo.png" group-title="13 Entertainment",Gametoon (720p)
 https://webtvstream.bhtelecom.ba/gametoon.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-id="GangaurTV.in" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Gangaur.png" group-title="13 Entertainment",Gangaur TV (1080p)
-https://cdn.pishow.tv/ott/live/1221/master.m3u8
+https://pbgangaur.wiseplayout.com/Gangaur/master.m3u8
 #EXTINF:-1 tvg-id="GeordieShore.de" tvg-logo="https://images.pluto.tv/channels/619263ee9541940007d20d60/colorLogoPNG.png" group-title="13 Entertainment",Geordie Shore (Germany)
 https://jmp2.uk/plu-619263ee9541940007d20d60.m3u8
 #EXTINF:-1 tvg-id="GeordieShore.de" tvg-logo="https://images.pluto.tv/channels/619263ee9541940007d20d60/colorLogoPNG.png" group-title="13 Entertainment",Geordie Shore (Germany) GB
@@ -3273,12 +3271,16 @@ https://jmp2.uk/plu-613260e4bdb71c00070d63fa.m3u8
 http://190.108.91.206:9050/play/a0bb/index.m3u8
 #EXTINF:-1 tvg-id="Moziklub.hu" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Moziklub.svg/1920px-Moziklub.svg.png" group-title="13 Entertainment",Moziklub
 http://88.212.7.14/live/moziklub_atk/index.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="MRTVEntertainment.mm" tvg-logo="https://i.imgur.com/c9q6oT0.png" group-title="13 Entertainment",MRTV Entertainment
+https://mrtvott.com/cache/MRTV-Ent-HD/master.m3u8
 #EXTINF:-1 tvg-id="MTV.de" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" group-title="13 Entertainment",MTV (Germany)
 https://ma.anixa.tv/clips/stream/mtv/playlist.php
 #EXTINF:-1 tvg-id="MTV.in" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d2/MTV_2021_%283D%29_%28Print%29.svg/revision/latest?cb=20220218200449" group-title="13 Entertainment",MTV (India) (396p)
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-id="MTV.in" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a5/MTV_India_2022.svg/revision/latest?cb=20250206154414" group-title="13 Entertainment",MTV (India) International (576p)
 https://yupp-music.keralive.workers.dev/out/v1/a797c00cba954265ba781f92a57e2cf5/index.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36&Referer=https://bhoomtv.org/
+#EXTINF:-1 tvg-id="MTV.it" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" group-title="13 Entertainment",MTV (Italy)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=177622
 #EXTINF:-1 tvg-id="MTV.uk" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" group-title="13 Entertainment",MTV (United Kingdom) (720p)
 http://85.237.89.70:9590/uk-s/MTV-Music/index.m3u8
 #EXTINF:-1 tvg-id="MTV.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" group-title="13 Entertainment",MTV (United States) (1080p)
@@ -3871,6 +3873,8 @@ https://vs20.live.opencaster.com/bznudxxdtppv/index.m3u8
 https://live.skystream.in/live/newmedia2924/index.m3u8
 #EXTINF:-1 tvg-id="NosIslaTV.aw" tvg-logo="https://i.imgur.com/sH7ZkPx.png" group-title="13 Entertainment",Nos Isla TV (1080p) [Not 24/7]
 https://cdn01.setar.aw/Canal23/canal23/playlist.m3u8
+#EXTINF:-1 tvg-id="PowranMedia.in" tvg-logo="https://i.ibb.co/XrBb1DNZ/1000153157.png" group-title="13 Entertainment",Powran Media (720p) [Not 24/7]
+https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8
 #EXTINF:-1 tvg-id="Primired.ar" tvg-logo="https://primired.vercel.app/imgs/primired-logo.png" group-title="13 Entertainment",Primired (1080p) [Not 24/7]
 https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-id="PronemsTV.do" tvg-logo="https://i.imgur.com/a9ORO1G.png" group-title="13 Entertainment",Pronems TV (1080p) [Not 24/7]
@@ -4052,7 +4056,7 @@ http://88.212.7.14/live/viasat_film/index.m3u8|User-Agent=Mozilla/5.0 (Windows N
 #EXTINF:-1 tvg-id="AXNLatinAmerica.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" group-title="14 Movies",AXN Latin America (1080p)
 http://138.121.15.230:9002/AXN/index.m3u8
 #EXTINF:-1 tvg-id="AXNLatinAmerica.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" group-title="14 Movies",AXN Latin America Andes (1080p)
-http://190.121.140.222:8081/AXN/index.m3u8
+http://181.78.8.199:8000/play/a0cu/index.m3u8
 #EXTINF:-1 tvg-id="AXNLatinAmerica.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" group-title="14 Movies",AXN Latin America South
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/10.m3u8
 #EXTINF:-1 tvg-id="AXNMovies.pt" tvg-logo="https://i.imgur.com/tJQckal.png" group-title="14 Movies",AXN Movies (720p)
@@ -4143,8 +4147,6 @@ https://streaming.onnethn.com/CINE_LATINO/playlist.m3u8
 https://cdn4.skygo.mn/live/disk1/CinemaTV/DASH-FTA/CinemaTV.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-id="CinemaratonPlus.ro" tvg-logo="https://assets.antenaplay.ro/2026/03/10/RMNdkVBCTNfsogsYqHaB.png" group-title="14 Movies",Cinemaraton Plus (1080i)
 https://hls02ns.antenaplay.ro/hls/cinemaraton-plus-hd/index.m3u8
-#EXTINF:-1 tvg-id="CinemaWorld.my" tvg-logo="https://i.imgur.com/D2qNVZ7.png" group-title="14 Movies",CinemaWorld Vietnam (720p)
-http://antm.dynu.net:14285/rtp/232.84.1.44:8244
 #EXTINF:-1 tvg-id="Cinemax.cz" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Cinemax_2016.svg/960px-Cinemax_2016.svg.png" group-title="14 Movies",Cinemax (Czech Republic)
 http://88.212.15.50/live/test_cinemax_hd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="Cinemax.us" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Cinemax_2016.svg/960px-Cinemax_2016.svg.png" group-title="14 Movies",Cinemax (United States) West (720p)
@@ -4153,8 +4155,6 @@ http://23.237.104.106:8080/USA_CINEMAX_WEST/index.m3u8
 http://88.212.15.50/live/test_cinemax2_hd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="CinemaxAsia.sg" tvg-logo="https://i.imgur.com/c8crJfA.png" group-title="14 Movies",Cinemax Asia HD (1080p)
 https://cri-streamer3.cdn.3bbtv.com:8443/3bb/live/107/107.mpd
-#EXTINF:-1 tvg-id="CinemaxAsia.sg" tvg-logo="https://i.imgur.com/c8crJfA.png" group-title="14 Movies",Cinemax Asia Vietnam (720p)
-http://antm.dynu.net:14285/rtp/232.84.1.20:8094
 #EXTINF:-1 tvg-id="CinemaxClassics.us" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/6/66/Cinemax_Classics_Logo.png/960px-Cinemax_Classics_Logo.png" group-title="14 Movies",Cinemax Classics (1080p)
 http://23.237.104.106:8080/USA_5STARMAX/index.m3u8
 #EXTINF:-1 tvg-id="CinemaxHits.us" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/f/fb/Cinemax_Hits_Logo.png/960px-Cinemax_Hits_Logo.png" group-title="14 Movies",Cinemax Hits (1080p)
@@ -4869,8 +4869,12 @@ https://jmp2.uk/plu-62bebc3459624e00078209c3.m3u8
 https://jmp2.uk/plu-62beb44e3afd120007915d1b.m3u8
 #EXTINF:-1 tvg-id="ViasatKino.ro" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/0f/Viasat_Kino_2025.svg/revision/latest?cb=20250506205346" group-title="14 Movies",Viasat Kino (Romania) (576i)
 http://91.235.165.117:8001/play/a055/index.m3u8
-#EXTINF:-1 tvg-id="ViasatKinoComedy.ua" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/73/Viasat_Kino_Comedy_2025.svg/revision/latest?cb=20250506212506" group-title="14 Movies",Viasat Kino Comedy
-http://138.201.201.47/playlist.php?id=viasat_comedy|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="ViasatKino.ua" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2b/Viasat_Kino_Logo_2025.svg" group-title="14 Movies",Viasat Kino (Ukraine)
+http://138.201.201.47/playlist.php?id=viasat_kino|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="ViasatKinoAction.ua" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a9/Viasat_Kino_Action_2025.svg/revision/latest?cb=20250506212526" group-title="14 Movies",Viasat Kino Action
+http://138.201.201.47/playlist.php?id=viasat_action|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="ViasatKinoWorld.ua" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/56/Viasat_Kino_World_2025.svg/revision/latest?cb=20250506211132" group-title="14 Movies",Viasat Kino World
+http://138.201.201.47/playlist.php?id=viasat_world|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-id="vijuTV1000.ru" tvg-logo="https://i.imgur.com/ZMsyjSr.png" group-title="14 Movies",viju TV1000 (576p)
 http://185.121.1.163:8083/TV1000/index.m3u8
 #EXTINF:-1 tvg-id="vijuTV1000russkoe.ru" tvg-logo="https://i.imgur.com/Meak2y4.png" group-title="14 Movies",viju TV1000 russkoe (576p)
@@ -4897,6 +4901,8 @@ https://stmv6.voxtvhd.com.br/cineaccion/cineaccion/playlist.m3u8|Referer=https:/
 https://stmv6.voxtvhd.com.br/cineclasico/cineclasico/playlist.m3u8|Referer=https://xtrematv.com/?p=1460
 #EXTINF:-1 tvg-id="XtremaTerror.ar" tvg-logo="https://i.imgur.com/FcaTUym.png" group-title="14 Movies",Xtrema Terror
 https://stmv6.voxtvhd.com.br/cineterror/cineterror/playlist.m3u8|Referer=https://xtrematv.com/?p=1456
+#EXTINF:-1 tvg-id="ZBCinema.in" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ZBCINEMA.png" group-title="14 Movies",ZB Cinema (1080p)
+https://server.zillarbarta.com/ZBCINEMA/index.m3u8
 #EXTINF:-1 tvg-id="ZeeAction.in" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0022K5ZV.png?lock=720x540" group-title="14 Movies",Zee Action (576p)
 http://103.175.73.12:8080/live/270/270_0.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 #EXTINF:-1 tvg-id="ZeeCinema.in" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_CINEMA/images/LOGO_HD/LOGO_HD_image.png" group-title="14 Movies",Zee Cinema HD (1080p)
@@ -5199,8 +5205,6 @@ https://jmp2.uk/plu-693ae6bf0ddf7d2a40b7fd35.m3u8
 https://jmp2.uk/plu-693ae62a43fe00a023e76e0d.m3u8
 #EXTINF:-1 tvg-id="HouseofLies.se" tvg-logo="https://images.pluto.tv/channels/693ae62a43fe00a023e76e0d/colorLogoPNG_1769415649672.png" group-title="15 Series",House of Lies NO
 https://jmp2.uk/plu-693ae65fab5959c036fa6c1e.m3u8
-#EXTINF:-1 tvg-id="HTVCMovies.vn" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/HTVC%20Phim%20HD.png" group-title="15 Series",HTVC Movies (720p)
-https://dethich.pw/htvcphim/index.m3u8
 #EXTINF:-1 tvg-id="iCarly.us" tvg-logo="https://images.pluto.tv/channels/620ff46e0a576e0007dc2f89/colorLogoPNG.png" group-title="15 Series",iCarly
 https://jmp2.uk/plu-620ff46e0a576e0007dc2f89.m3u8
 #EXTINF:-1 tvg-id="iCarly.us" tvg-logo="https://images.pluto.tv/channels/620ff46e0a576e0007dc2f89/colorLogoPNG.png" group-title="15 Series",iCarly LatAm
@@ -5511,8 +5515,6 @@ https://jmp2.uk/plu-63a1c959d9dd51000825d659.m3u8
 https://cdn-dvr.ntv.ru/Shef/index.m3u8
 #EXTINF:-1 tvg-id="SkjonnhetsfellenDanmark.se" tvg-logo="https://images.pluto.tv/channels/643810f2e8a4aa0008ccf575/colorLogoPNG.png" group-title="15 Series",Skjonnhetsfellen Danmark
 https://jmp2.uk/plu-643810f2e8a4aa0008ccf575.m3u8
-#EXTINF:-1 tvg-id="Skorayapomoshch.ru" tvg-logo="https://cdn2-static.ntv.ru/home/promo/24740/skoraya_pom_llive.jpg" group-title="15 Series",Skoraya pomoshch (1080p)
-https://cdn-dvr.ntv.ru/Skoraja_pomosh/index.m3u8
 #EXTINF:-1 tvg-id="Smotrim100Lyubov.ru" tvg-logo="https://i.imgur.com/4EFh0nu.png" group-title="15 Series",Smotrim 100% Lyubov (1080p)
 https://stream.smotrim.ru/hls2/fasttv01/playlist_2.m3u8
 #EXTINF:-1 tvg-id="Smotrim100Muzhskoe.ru" tvg-logo="https://i.imgur.com/UY3fjYU.png" group-title="15 Series",Smotrim 100% Muzhskoe (1080p)
@@ -5859,8 +5861,6 @@ https://archive.org/download/misbehaving_husbands/misbehaving_husbands.mp4
 https://archive.org/download/my-dear-secretary-1948/My%20Dear%20Secretary%20%281948%29.ia.mp4
 #EXTINF:-1 tvg-id="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/My_Favorite_Brunette_%281947%29_by_Elliott_Nugent.webm/500px-My_Favorite_Brunette_%281947%29_by_Elliott_Nugent.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo" tvg-type="movie" group-title="22 Free Movies | Comedy",My Favorite Brunette (1947)
 https://archive.org/download/my_favorite_brunette/my_favorite_brunette.mp4
-#EXTINF:-1 tvg-id="" tvg-logo="https://archive.org/services/img/my-man-godfrey-1936-criterion-bluray.-1080p.-dts" tvg-type="movie" group-title="22 Free Movies | Comedy",My Man Godfrey (1936)
-https://archive.org/download/my-man-godfrey-1936-criterion-bluray.-1080p.-dts/My%20Man%20Godfrey%20%281936%29%20Criterion%20Bluray.1080p.DTS.mp4
 #EXTINF:-1 tvg-id="" tvg-logo="https://archive.org/services/img/navy-blues_1929_202505" tvg-type="movie" group-title="22 Free Movies | Comedy",Navy Blues (1929)
 https://archive.org/download/navy-blues_1929_202505/navy-blues_1929.ia.mp4
 #EXTINF:-1 tvg-id="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/The_Neighbor%27s_Wife_and_Mine_%281931%29_by_Heinosuke_Gosho.webm/500px-The_Neighbor%27s_Wife_and_Mine_%281931%29_by_Heinosuke_Gosho.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo" tvg-type="movie" group-title="22 Free Movies | Comedy",The Neighbor's Wife and Mine (1931)
@@ -5965,8 +5965,8 @@ https://archive.org/download/the-studio-murder-mystery-1929_202505/The%20Studio%
 https://archive.org/download/suddenly/suddenly.mp4
 #EXTINF:-1 tvg-id="" tvg-logo="https://archive.org/services/img/thunderbolt_1929" tvg-type="movie" group-title="22 Free Movies | Crime and Noir",Thunderbolt (1929)
 https://archive.org/download/thunderbolt_1929/thunderbolt_1929.ia.mp4
-#EXTINF:-1 tvg-id="" tvg-logo="https://archive.org/services/img/too.-late.for.-tears.-1949.-br-rip.-en-sub.x-264-mulvacoded" tvg-type="movie" group-title="22 Free Movies | Crime and Noir",Too Late for Tears (1949)
-https://archive.org/download/too.-late.for.-tears.-1949.-br-rip.-en-sub.x-264-mulvacoded/Too.Late.for.Tears.1949.BrRip.EN-SUB.x264-%5BMULVAcoded%5D.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://archive.org/services/img/too-late-for-tears-1949" tvg-type="movie" group-title="22 Free Movies | Crime and Noir",Too Late for Tears (1949)
+https://archive.org/download/too-late-for-tears-1949/Too%20Late%20for%20Tears%20%281949%29.mp4
 #EXTINF:-1 tvg-id="" tvg-logo="https://archive.org/services/img/the-voice-of-the-city-1929-no-watermark" tvg-type="movie" group-title="22 Free Movies | Crime and Noir",The Voice Of The City (1929)
 https://archive.org/download/the-voice-of-the-city-1929-no-watermark/The%20Voice%20of%20the%20City%20%281929%29%20%28Small%20Watermark%20Version%29.ia.mp4
 #EXTINF:-1 tvg-id="" tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Wives%20Under%20Suspicion%20poster3.jpg" tvg-type="movie" group-title="22 Free Movies | Crime and Noir",Wives Under Suspicion (1938)
@@ -6003,12 +6003,10 @@ https://archive.org/download/TargetForToday1944VideoAudioUpgrade/TargetForToday1
 https://archive.org/download/tunisian-victory-1944/Tunisian%20Victory%20%281944%29.mp4
 #EXTINF:-1 tvg-id="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Turksib_%281929%29_by_Viktor_Alexandrovich_Turin.webm/500px-Turksib_%281929%29_by_Viktor_Alexandrovich_Turin.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo" tvg-type="movie" group-title="22 Free Movies | Documentaries",Turksib (1929)
 https://archive.org/download/turksib_1929/turksib_1929.ia.mp4
-#EXTINF:-1 tvg-id="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Why_We_Fight_Battle_Of_China.webm/500px-Why_We_Fight_Battle_Of_China.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo" tvg-type="movie" group-title="22 Free Movies | Documentaries",Why We Fight: attle Of China (1943)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/f/fe/Why_We_Fight_Battle_Of_China.webm/Why_We_Fight_Battle_Of_China.webm.480p.vp9.webm
 #EXTINF:-1 tvg-id="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Why_We_Fight-_The_Battle_of_Britain.webm/500px-Why_We_Fight-_The_Battle_of_Britain.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo" tvg-type="movie" group-title="22 Free Movies | Documentaries",Why We Fight: Battle of Britain (1943)
 https://archive.org/download/BattleOfBritain/BattleOfBritain_512kb.mp4
 #EXTINF:-1 tvg-id="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Why_We_Fight.6.The_Battle_Of_China.webm/500px-Why_We_Fight.6.The_Battle_Of_China.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo" tvg-type="movie" group-title="22 Free Movies | Documentaries",Why We Fight: Battle of China (1944)
-https://upload.wikimedia.org/wikipedia/commons/transcoded/8/89/Why_We_Fight-_The_Battle_of_China.webm/Why_We_Fight-_The_Battle_of_China.webm.480p.vp9.webm
+https://upload.wikimedia.org/wikipedia/commons/transcoded/f/fe/Why_We_Fight_Battle_Of_China.webm/Why_We_Fight_Battle_Of_China.webm.480p.vp9.webm
 #EXTINF:-1 tvg-id="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Why_We_Fight_The_Battle_of_Russia.webm/500px-Why_We_Fight_The_Battle_of_Russia.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo" tvg-type="movie" group-title="22 Free Movies | Documentaries",Why We Fight: Battle of Russia (1944)
 https://upload.wikimedia.org/wikipedia/commons/transcoded/2/29/Why_We_Fight_The_Battle_of_Russia.webm/Why_We_Fight_The_Battle_of_Russia.webm.480p.vp9.webm
 #EXTINF:-1 tvg-id="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Why_We_Fight.3.Divide_And_Conquer.webm/500px-Why_We_Fight.3.Divide_And_Conquer.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo" tvg-type="movie" group-title="22 Free Movies | Documentaries",Why We Fight: Divide and Conquer (1943)
@@ -6386,7 +6384,7 @@ https://archive.org/download/20000LeaguesUndertheSea/20000_Leagues_Under_the_Sea
 #EXTINF:-1 tvg-id="" tvg-logo="https://archive.org/services/img/3-bad-men-1926_202508" tvg-type="movie" group-title="22 Free Movies | Silent Era",3 Bad Men (1926)
 https://archive.org/download/3-bad-men-1926_202508/3%20Bad%20Men%20%281926%29.mp4
 #EXTINF:-1 tvg-id="" tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/7th%20Heaven%20%281927%20poster%29.jpg" tvg-type="movie" group-title="22 Free Movies | Silent Era",7th Heaven (1927)
-https://archive.org/download/7th-heaven-1927-blu-ray-remux-1080/7th%20Heaven%201927%20Blu-ray%20Remux%201080p%20AVC%20FLAC%201%200%20KRaLiMaRKo.mp4
+https://archive.org/download/7th-heaven/7th%20Heaven.mp4
 #EXTINF:-1 tvg-id="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/The_ABC_of_Love_%281919%29.webm/500px-The_ABC_of_Love_%281919%29.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo" tvg-type="movie" group-title="22 Free Movies | Silent Era",The ABC of Love (1919)
 https://upload.wikimedia.org/wikipedia/commons/transcoded/a/ab/The_ABC_of_Love_%281919%29.webm/The_ABC_of_Love_%281919%29.webm.480p.vp9.webm
 #EXTINF:-1 tvg-id="" tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Poster%20-%20Across%20to%20Singapore%2001.jpg" tvg-type="movie" group-title="22 Free Movies | Silent Era",Across to Singapore (1928)
@@ -6478,7 +6476,7 @@ https://archive.org/download/CC_1914_11_14_TilliesPuncturedRomance/CC_1914_11_14
 #EXTINF:-1 tvg-id="" tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/The%20Cheat%20FilmPoster.jpeg" tvg-type="movie" group-title="22 Free Movies | Silent Era",The Cheat (1915)
 https://archive.org/download/TheCheat/The%20Cheat.mp4
 #EXTINF:-1 tvg-id="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Chicago_%281927%29_by_Frank_John_Urson.webm/500px-Chicago_%281927%29_by_Frank_John_Urson.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo" tvg-type="movie" group-title="22 Free Movies | Silent Era",Chicago (1927)
-https://archive.org/download/chicago-1927-1080p-blu-ray-remux-avc-flac-2-0-toa/Chicago%201927%201080p.mp4
+https://upload.wikimedia.org/wikipedia/commons/transcoded/5/5e/Chicago_%281927%29_by_Frank_John_Urson.webm/Chicago_%281927%29_by_Frank_John_Urson.webm.480p.vp9.webm
 #EXTINF:-1 tvg-id="" tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/The%20Circus%20%281928%29%20-%20Hap%20Hadley%20poster.jpg" tvg-type="movie" group-title="22 Free Movies | Silent Era",The Circus (1928)
 https://upload.wikimedia.org/wikipedia/commons/transcoded/0/06/The_Circus_%281928%29_by_Charlie_Chaplin_%28restored_version%29.webm/The_Circus_%281928%29_by_Charlie_Chaplin_%28restored_version%29.webm.480p.vp9.webm
 #EXTINF:-1 tvg-id="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/The_Clash_of_the_Wolves_%281925%29.webm/500px-The_Clash_of_the_Wolves_%281925%29.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo" tvg-type="movie" group-title="22 Free Movies | Silent Era",The Clash of the Wolves (1925)
@@ -6501,8 +6499,6 @@ https://archive.org/download/silent-the-covered-wagon/The%20Covered%20Wagon.mp4
 https://archive.org/download/silent-the-coward/The%20Coward.mp4
 #EXTINF:-1 tvg-id="" tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Crainquebille%20%281922%29%2C%20affiche.jpg" tvg-type="movie" group-title="22 Free Movies | Silent Era",Crainquebille (1922)
 https://archive.org/download/ptp_coster-bill-of-paris_jacques-feyder_dvd_xvid_avi_640x480_220379/Crainquebille-1922-Jacques%20Feyder.mp4
-#EXTINF:-1 tvg-id="" tvg-logo="https://archive.org/services/img/the.-crowd.-1928.-king.-vidor-drama.-720p.x-264-classics" tvg-type="movie" group-title="22 Free Movies | Silent Era",The Crowd (1928)
-https://archive.org/download/the.-crowd.-1928.-king.-vidor-drama.-720p.x-264-classics/The.Crowd.1928.%28King.Vidor-Drama%29.720p.x264-Classics.mp4
 #EXTINF:-1 tvg-id="" tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Daddy%20Long%20Legs%20Poster.jpg" tvg-type="movie" group-title="22 Free Movies | Silent Era",Daddy-Long-Legs (1919)
 https://archive.org/download/JohannaEnlists1918MaryPickfordWilliamDesmondTaylor/DaddyLongLegs.mp4
 #EXTINF:-1 tvg-id="" tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/CABINETOFDRCALIGARI-poster.jpg" tvg-type="movie" group-title="22 Free Movies | Silent Era",Das Kabinett des Doktor Caligari ( The Cabinet of Dr. Caligari ) (1919)
@@ -6679,8 +6675,6 @@ https://archive.org/download/JoylessStreet/JoylessStreet.mp4
 https://upload.wikimedia.org/wikipedia/commons/b/b5/Jubilo_%281919%29.webm
 #EXTINF:-1 tvg-id="" tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/The%20Kid%20%281921%29%20poster.jpg" tvg-type="movie" group-title="22 Free Movies | Silent Era",The Kid (1921)
 https://upload.wikimedia.org/wikipedia/commons/transcoded/e/ea/The_Kid_%281921%29.webm/The_Kid_%281921%29.webm.480p.vp9.webm
-#EXTINF:-1 tvg-id="" tvg-logo="https://archive.org/services/img/the-kid-brother-1927_202508" tvg-type="movie" group-title="22 Free Movies | Silent Era",The Kid Brother (1927)
-https://archive.org/download/the-kid-brother-1927_202508/The%20Kid%20Brother%201927%20Criterion%20BluRay%20Remux%201080p%20AVC%20FLAC%202%200-TDD.mp4
 #EXTINF:-1 tvg-id="" tvg-logo="https://archive.org/services/img/TheKidStakes" tvg-type="movie" group-title="22 Free Movies | Silent Era",The Kid Stakes (1927)
 https://archive.org/download/TheKidStakes/Kid_Stakes1927.mp4
 #EXTINF:-1 tvg-id="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/La_Belle_Nivernaise_%281924%29_by_Jean_Epstein.webm/500px-La_Belle_Nivernaise_%281924%29_by_Jean_Epstein.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo" tvg-type="movie" group-title="22 Free Movies | Silent Era",La Belle Nivernaise (1924)
@@ -6741,8 +6735,6 @@ https://archive.org/download/MaleAndFemale_201704/Male%20and%20Female.mp4
 https://archive.org/download/the-man-from-beyond-1922/The%20Man%20from%20Beyond%20%281922%29.mp4
 #EXTINF:-1 tvg-id="" tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Terje%20Vigen%20%281917%29%20poster.png" tvg-type="movie" group-title="22 Free Movies | Silent Era",A Man There Was (1917)
 https://archive.org/download/AManThereWas1917/A-Man-There-Was-1917.mp4
-#EXTINF:-1 tvg-id="" tvg-logo="https://archive.org/services/img/the-man-who-laughs-1928-1080p-blu-ray-x-265-ghost" tvg-type="movie" group-title="22 Free Movies | Silent Era",The Man Who Laughs (1928)
-https://archive.org/download/the-man-who-laughs-1928-1080p-blu-ray-x-265-ghost/The%20Man%20Who%20Laughs%20%281928%29%20%281080p%20BluRay%20x265%20Ghost%29.mp4
 #EXTINF:-1 tvg-id="" tvg-logo="https://archive.org/services/img/Manslaughter_1922" tvg-type="movie" group-title="22 Free Movies | Silent Era",Manslaughter (1922)
 https://archive.org/download/Manslaughter_1922/Manslaughter.mp4
 #EXTINF:-1 tvg-id="" tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/FairbanksMarkofZorro.jpg" tvg-type="movie" group-title="22 Free Movies | Silent Era",Mark of Zorro (1920)
@@ -6939,8 +6931,6 @@ https://archive.org/download/Suds_1920/Suds.mp4
 https://upload.wikimedia.org/wikipedia/commons/transcoded/1/1d/Sumurun_%281920%29.webm/Sumurun_%281920%29.webm.480p.vp9.webm
 #EXTINF:-1 tvg-id="" tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Sunrise%20-%20A%20Song%20of%20Two%20Humans.jpg" tvg-type="movie" group-title="22 Free Movies | Silent Era",Sunrise (1927)
 https://archive.org/download/AmanecerSunriseASongOfTwoHumans/Amanecer%20-%20Sunrise%2C%20a%20song%20of%20two%20humans.mp4
-#EXTINF:-1 tvg-id="" tvg-logo="https://archive.org/services/img/sunrise.-a.-song.-of.-two.-humans.-1927.720p.-blu-ray.x-264-hdclub-public-hd" tvg-type="movie" group-title="22 Free Movies | Silent Era",Sunrise: A Song of Two Humans (1927)
-https://archive.org/download/sunrise.-a.-song.-of.-two.-humans.-1927.720p.-blu-ray.x-264-hdclub-public-hd/Sunrise.A.Song.Of.Two.Humans.1927.720p.BluRay.x264-HDCLUB%20%5BPublicHD%5D.mp4
 #EXTINF:-1 tvg-id="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Tartuffe_%281926%29_by_F._W._Murnau.webm/500px-Tartuffe_%281926%29_by_F._W._Murnau.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo" tvg-type="movie" group-title="22 Free Movies | Silent Era",Tartuffe (1926)
 https://upload.wikimedia.org/wikipedia/commons/transcoded/6/65/Tartuffe_%281926%29_by_F._W._Murnau.webm/Tartuffe_%281926%29_by_F._W._Murnau.webm.480p.vp9.webm
 #EXTINF:-1 tvg-id="" tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Tarzan%20of%20the%20Apes%201918.JPG" tvg-type="movie" group-title="22 Free Movies | Silent Era",Tarzan of the Apes (1918)
@@ -7049,8 +7039,6 @@ https://upload.wikimedia.org/wikipedia/commons/transcoded/c/ce/Why_Worry%3F_%281
 https://upload.wikimedia.org/wikipedia/commons/transcoded/4/47/The_Wicked_Darling_%281919%29_.webm/The_Wicked_Darling_%281919%29_.webm.480p.vp9.webm
 #EXTINF:-1 tvg-id="" tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/The%20Wind%20%281928%20film%20poster%20-%20alt%29.jpg" tvg-type="movie" group-title="22 Free Movies | Silent Era",The Wind (1928)
 https://archive.org/download/the-wind-1928_202505/The%20Wind%20%281928%29.mp4
-#EXTINF:-1 tvg-id="" tvg-logo="https://archive.org/services/img/wings.1927.1080p.bluray.x264-cinefile" tvg-type="movie" group-title="22 Free Movies | Silent Era",Wings (1927)
-https://archive.org/download/wings.1927.1080p.bluray.x264-cinefile/wings.1927.1080p.bluray.x264-cinefile.mp4
 #EXTINF:-1 tvg-id="" tvg-logo="https://archive.org/services/img/within-our-gates-1920" tvg-type="movie" group-title="22 Free Movies | Silent Era",Within Our Gates (1920)
 https://archive.org/download/within-our-gates-1920/Within%20Our%20Gates%20%281920%29.ia.mp4
 #EXTINF:-1 tvg-id="" tvg-logo="https://archive.org/services/img/TheWizardOfOz1925" tvg-type="movie" group-title="22 Free Movies | Silent Era",The Wizard Of Oz (1925)
@@ -7067,8 +7055,6 @@ https://archive.org/download/won-in-the-clouds-1928/Won%20in%20the%20Clouds%20%2
 https://archive.org/download/yankeedoodleinberlinvideoqualityupgrade/YANKEE%20DOODLE%20IN%20BERLIN%20video%20quality%20upgrade.mp4
 #EXTINF:-1 tvg-id="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Zander_the_Great_%281925%29_by_George_W._Hill.webm/500px-Zander_the_Great_%281925%29_by_George_W._Hill.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo" tvg-type="movie" group-title="22 Free Movies | Silent Era",Zander the Great (1925)
 https://upload.wikimedia.org/wikipedia/commons/transcoded/f/fc/Zander_the_Great_%281925%29_by_George_W._Hill.webm/Zander_the_Great_%281925%29_by_George_W._Hill.webm.480p.vp9.webm
-#EXTINF:-1 tvg-id="" tvg-logo="https://archive.org/services/img/zvenigora.-1928." tvg-type="movie" group-title="22 Free Movies | Silent Era",Zvenigora (1928)
-https://archive.org/download/zvenigora.-1928./Zvenigora.1928.%28Aleksandr.Dovzhenko-Trilogy%29.720p.x264-Classics.mp4
 #EXTINF:-1 tvg-id="" tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Angel%20badman.jpg" tvg-type="movie" group-title="22 Free Movies | Westerns",Angel and the Badman (1947)
 https://archive.org/download/angel_and_the_badman/angel_and_the_badman.mp4
 #EXTINF:-1 tvg-id="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Blue_Steel_%281934%29.webm/500px-Blue_Steel_%281934%29.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo" tvg-type="movie" group-title="22 Free Movies | Westerns",Blue Steel (1934)
@@ -7087,8 +7073,8 @@ https://archive.org/download/TheManFromUtah/TheManFromUtah.mp4
 https://archive.org/download/mclintok_widescreen/McLintock.mp4
 #EXTINF:-1 tvg-id="" tvg-logo="https://archive.org/services/img/TheOklahomaCyclone" tvg-type="movie" group-title="22 Free Movies | Westerns",The Oklahoma Cyclone (1930)
 https://archive.org/download/TheOklahomaCyclone/TheOklahomaCyclone.mp4
-#EXTINF:-1 tvg-id="" tvg-logo="https://archive.org/services/img/the.-outlaw.-1943.1080p.-blu-ray.x-264-sadpanda" tvg-type="movie" group-title="22 Free Movies | Westerns",The Outlaw (1943)
-https://archive.org/download/the.-outlaw.-1943.1080p.-blu-ray.x-264-sadpanda/The.Outlaw.1943.1080p.BluRay.x264-SADPANDA.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://archive.org/services/img/the-outlaw-1943-western-old-movie" tvg-type="movie" group-title="22 Free Movies | Westerns",The Outlaw (1943)
+https://archive.org/download/the-outlaw-1943-western-old-movie/The%20Outlaw%20%281943%29%20Western%20old%20movie.ia.mp4
 #EXTINF:-1 tvg-id="" tvg-logo="https://archive.org/services/img/RageatDawn" tvg-type="movie" group-title="22 Free Movies | Westerns",Rage at Dawn (1955)
 https://archive.org/download/RageatDawn/RageatDawn.mp4
 #EXTINF:-1 tvg-id="" tvg-logo="https://archive.org/services/img/RandyRidesAlone" tvg-type="movie" group-title="22 Free Movies | Westerns",Randy Rides Alone (1934)
@@ -7279,8 +7265,6 @@ https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
 https://dash2.antik.sk/live/test_armenia/playlist.m3u8
 #EXTINF:-1 tvg-id="10Bold.au" tvg-logo="https://i.imgur.com/2cq3fY1.png" group-title="World | Australia",10 Bold
 https://dce3793146fef017.mediapackage.us-west-2.amazonaws.com/out/v1/55cdf73af7894775ba6de8f57482b66a/CMAF_HLS/index.m3u8
-#EXTINF:-1 tvg-id="10Sydney.au" tvg-logo="https://i.imgur.com/ZjKvXPn.png" group-title="World | Australia",10 HD
-https://i.mjh.nz/.r/10-nsw.m3u8
 #EXTINF:-1 tvg-id="10Peach.au" tvg-logo="https://i.imgur.com/NlZLut8.png" group-title="World | Australia",10 Peach
 https://i.mjh.nz/.r/10peach-nsw.m3u8
 #EXTINF:-1 tvg-id="ABCTV.au" tvg-logo="https://i.imgur.com/5CVl5EF.png" group-title="World | Australia",ABC
@@ -7965,6 +7949,8 @@ https://live-bauerie.sharp-stream.com/TDAAC
 https://contact.gostreaming.tv/Con-11/index.m3u8
 #EXTINF:-1 tvg-id="Kan11.il" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Kan11Logo.svg/500px-Kan11Logo.svg.png" group-title="World | Israel",כאן 11
 https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="KanEducational.il" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/KanHinuchit.svg/500px-KanHinuchit.svg.png" group-title="World | Israel",כאן חינוכית
+https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan_edu/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Channel13.il" tvg-logo="https://upload.wikimedia.org/wikipedia/he/thumb/1/17/Reshet13Logo2022.svg/500px-Reshet13Logo2022.svg.png" group-title="World | Israel",ערוץ 13
 https://d2xg1g9o5vns8m.cloudfront.net/out/v1/0855d703f7d5436fae6a9c7ce8ca5075/index.m3u8
 #EXTINF:-1 tvg-id="Now14.il" tvg-logo="https://i.imgur.com/Iq2Kb69.png" group-title="World | Israel",ערוץ 14
@@ -8077,6 +8063,8 @@ https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out
 https://cdndirector.dailymotion.com/cdn/live/video/x9us6y4.m3u8?sec=h5bGwJYFZy9AO66NpfTxbhTni9e637DUu_SUPhn3MewWKmiD4Rmw0UuwfufSVb3G
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/lR08pb3.jpeg" group-title="World | Italy",Globo Tv
 https://nrvideo1.newradio.it:1936/awrgaebshj/awrgaebshj/playlist.m3u8
+#EXTINF:-1 tvg-id="GoldTV.it" tvg-logo="https://i.imgur.com/3rVi4kD.png" group-title="World | Italy",Gold Tv
+https://5f11919dca3bd.streamlock.net/goldtv/goldtv/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/1zNPpVE.png" group-title="World | Italy",GRP Televisione
 https://webstream.multistream.it/memfs/a3195c96-f884-4c74-924f-2648814fc0b5.m3u8
 #EXTINF:-1 tvg-id="HGTV.it" tvg-logo="https://i.imgur.com/emLNC0U.png" group-title="World | Italy",HGTV – Home & Garden Tv
@@ -8785,8 +8773,6 @@ https://svs.itworkscdn.net/alimanlive/imantv.smil/playlist.m3u8
 http://alwifaklive.info:1935/live/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="CharityTV.lb" tvg-logo="" group-title="World | Lebanon",CharityTV
 http://185.105.4.236:1935/live/ngrp:livestream_all/live.m3u8
-#EXTINF:-1 tvg-id="FalestinonaChannel.lb" tvg-logo="" group-title="World | Lebanon",Falestinona Channel
-https://ffs3.gulfsat.com/Falestinona-TV/index.fmp4.m3u8
 #EXTINF:-1 tvg-id="MTV.lb" tvg-logo="" group-title="World | Lebanon",MTV Lebanon
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mtv-lebanon/b8ebb2a5affb812f1541712adde10e26/index.m3u8
 #EXTINF:-1 tvg-id="NourAlKoddass.lb" tvg-logo="" group-title="World | Lebanon",Nour Al Koddas
@@ -8821,8 +8807,6 @@ https://vivo.canaloncelive.tv/secureoncedos/oncedigital/playlist.m3u8
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00567-estrellamedia-estrellatv-estrellamedia/playlist.m3u8
 #EXTINF:-1 tvg-id="MexicoTravelTV.mx" tvg-logo="https://graph.facebook.com/MexicoTravelChannelTV/picture?width=200&height=200" group-title="World | Mexico",México Travel TV
 https://5ca9af4645e15.streamlock.net/mexicotravel/videomexicotravel/playlist.m3u8
-#EXTINF:-1 tvg-id="QuieroTV.mx" tvg-logo="https://graph.facebook.com/quierotvGDL/picture?width=200&height=200" group-title="World | Mexico",Quiero TV
-https://stream.ontvmx.com/ontv/ghxTYEQmKkB2UJyVuW/playlist.m3u8
 #EXTINF:-1 tvg-id="Tele10Nayarit.mx" tvg-logo="https://graph.facebook.com/Tele10Nayarit/picture?width=200&height=200" group-title="World | Mexico",TELE 10 Nayarit
 https://live.iplanay.gob.mx/hls/nayarittv.m3u8
 #EXTINF:-1 tvg-id="TeleFormula.mx" tvg-logo="https://i.imgur.com/jR6taXt.png" group-title="World | Mexico",TeleFormula
@@ -9365,8 +9349,6 @@ https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
 https://tv-trtturk.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRTWorld.tr" tvg-logo="https://i.imgur.com/JEA2xpv.png" group-title="World | Turkey",TRT World
 https://tv-trtworld.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="TRT2.tr" tvg-logo="https://i.imgur.com/lNWrOE2.png" group-title="World | Turkey",TRT 2 [Geo-blocked]
-https://tv-trt2.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="World | Turkmenistan",Altyn Asyr
 https://alpha.tv.online.tm/hls/ch001.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="World | Turkmenistan",ARKADAG
