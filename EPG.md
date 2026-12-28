@@ -1,20 +1,20 @@
-# TV guide, 2026-12-28 19:21 UTC
+# TV guide, 2026-12-28 19:24 UTC
 
-**1263 of 2015 channels have a TV guide.** The rest have no schedule in any of the free guides checked, so they show a short channel description instead.
+**1272 of 2015 channels have a TV guide.** The rest have no schedule in any of the free guides checked, so they show a short channel description instead.
 
 | Group | With guide | Without |
 |---|---|---|
 | 01 Ivory Coast | 5 | 5 |
-| 02 Cameroon | 2 | 9 |
+| 02 Cameroon | 3 | 8 |
 | 03 Senegal | 0 | 9 |
 | 04 Ghana | 0 | 5 |
 | 05 Nigeria | 3 | 29 |
 | 06 South Africa | 5 | 8 |
 | 07 Kenya | 4 | 3 |
-| 08 France | 145 | 42 |
-| 09 Belgium | 14 | 5 |
+| 08 France | 150 | 37 |
+| 09 Belgium | 15 | 4 |
 | 10 Switzerland | 15 | 2 |
-| 11 Sports | 108 | 25 |
+| 11 Sports | 110 | 23 |
 | 12 Music | 86 | 136 |
 | 13 Entertainment | 179 | 96 |
 | 14 Movies | 135 | 23 |
@@ -59,7 +59,7 @@
 
 **01 Ivory Coast:** Afroculture TV; Champion TV; Ivoire Channel (720p); RTVC (720p); NTV (Ivory Coast) (1080p) [Not 24/7]
 
-**02 Cameroon:** CAM 10 TV (720p); CRTV Sports and Entertainment SD (360p); Dream Channel (1080p); For You TV; Laura Dave Media TV (720p); PLEX TV (720p); My TV Channel (720p) [Not 24/7]; Play TV (Cameroon) (720p) [Not 24/7]; Balafon TV [Geo-blocked]
+**02 Cameroon:** CAM 10 TV (720p); CRTV Sports and Entertainment SD (360p); Dream Channel (1080p); For You TV; Laura Dave Media TV (720p); PLEX TV (720p); My TV Channel (720p) [Not 24/7]; Play TV (Cameroon) (720p) [Not 24/7]
 
 **03 Senegal:** A2i TV (1080p); Ahlou Sunnah TV; GMS TV (1080p); Louga TV (480p); A2i Music (720p) [Not 24/7]; A2i Religion (720p) [Not 24/7]; SenJeunes TV (480p) [Not 24/7]; Diaspora 24 [Geo-blocked]; Seneweb TV [Geo-blocked]
 
@@ -71,13 +71,13 @@
 
 **07 Kenya:** Morning Cloud TV (720p); PPP TV (1080p); MERU TV (720p) [Not 24/7]
 
-**08 France:** Africanews French (720p); TV Mulhouse; TV Alsace; TV Alsace International; Handicap TV; Air Connect TV; ADN TV+ (720p); Africa 24 (1080p); Africa 24 English (1080p); Africa 24 Sport (1080p); BIP TV (720p); Brionnais TV (720p); CNEWS PRIME (1080p); DBM TV (1080p); Evandis Gospel TV (1080p); FashionTV Paris L'Original (1080p); FashionTV Secrets (1080p); Generations TV (576p); Gong (1080p); Le Figaro TV Ile-de-France (1080p); MDL (720p); P2M TV (720p); Qwest TV Jazz & Beyond (1080p); SciFi (720p); Sud1ere (1080p); Tebeo TV (576i); Trace Afrikora (1080p); Trace Ayiti (1080p); Trace Jama (1080p); Trace Kitoko (1080p); Trace Mboa (1080p); Trace Muzika (1080p); Trace Mziki (1080p); Trace Naija (1080p); Trace Vanilla Islands (1080p); TV3V (720p); TV7 Colmar (576p); viaTelePaese (720p); zenith (1080p); Alpe d'Huez TV (720p) [Not 24/7]; Antenne Reunion (720p) [Not 24/7]; RT France (1080p) [Geo-blocked]
+**08 France:** Africanews French (720p); TV Mulhouse; TV Alsace; TV Alsace International; Handicap TV; Air Connect TV; ADN TV+ (720p); Africa 24 English (1080p); Africa 24 Sport (1080p); BIP TV (720p); Brionnais TV (720p); DBM TV (1080p); Evandis Gospel TV (1080p); FashionTV Paris L'Original (1080p); FashionTV Secrets (1080p); Generations TV (576p); Gong (1080p); MDL (720p); P2M TV (720p); Qwest TV Jazz & Beyond (1080p); SciFi (720p); Sud1ere (1080p); Trace Afrikora (1080p); Trace Ayiti (1080p); Trace Jama (1080p); Trace Kitoko (1080p); Trace Mboa (1080p); Trace Muzika (1080p); Trace Mziki (1080p); Trace Naija (1080p); Trace Vanilla Islands (1080p); TV3V (720p); TV7 Colmar (576p); zenith (1080p); Alpe d'Huez TV (720p) [Not 24/7]; Antenne Reunion (720p) [Not 24/7]; RT France (1080p) [Geo-blocked]
 
-**09 Belgium:** ATV (Belgium) (1080p); BAM-TV (1080p); FomixTV (1080p); Fun Vision (1080p); Tele MB (1080p)
+**09 Belgium:** ATV (Belgium) (1080p); BAM-TV (1080p); FomixTV (1080p); Fun Vision (1080p)
 
 **10 Switzerland:** GO-TV Canale 163 (720p); RADIO DISCOunt TV (1080p)
 
-**11 Sports:** 30A Golf Kingdom (720p); Arryadia (720p); Club TV (Italy) (576p); Colimdo TV (1080p); FITE 24/7 (1080p); FloHockey (1080p); FloRacing (1080p); FOX (1080p); FOX Central Guatemala (1080p); InTrouble (1080p); Lacrosse TV (720p); Lazio Style Channel HD (720p); MadeinBO TV (1080p); Mpira TV (1080p); Radio TV Serie A; Strongman UK (720p); The Cowboy Channel Canada (1080p); Tigo Sports (Honduras) (1080p); TR Sport (480p); TVS Bowling Network (720p); TVS Sports Bureau (720p); Vinx TV (1080p); TVS Sports (720p) [Not 24/7]; WAPA-TV 4.2 (720p) [Not 24/7]; REV'N Action (720p) [Geo-blocked]
+**11 Sports:** 30A Golf Kingdom (720p); Club TV (Italy) (576p); Colimdo TV (1080p); FITE 24/7 (1080p); FloHockey (1080p); FloRacing (1080p); FOX (1080p); FOX Central Guatemala (1080p); InTrouble (1080p); Lacrosse TV (720p); Lazio Style Channel HD (720p); MadeinBO TV (1080p); Mpira TV (1080p); Radio TV Serie A; Strongman UK (720p); The Cowboy Channel Canada (1080p); Tigo Sports (Honduras) (1080p); TR Sport (480p); TVS Bowling Network (720p); TVS Sports Bureau (720p); Vinx TV (1080p); TVS Sports (720p) [Not 24/7]; REV'N Action (720p) [Geo-blocked]
 
 **12 Music:** 30A Music (720p); 7 RadioVisione (720p); 70-80 TV (1080p); 98.1 Pearl FM (720p); ACE Country Radio KPVM-LD (480p); Activa TV (720p); Afrobeat TV Entertainment (1080p); AnimationVideoPhoto WebTV (720p); Baraza TV (1080p); Baraza TV Deep House (720p); Baraza TV Relaxing (720p); BEATTV (1080p); BPX TV Radio (720p); California Music Channel (1080p); Celeb TV UK (1080p); CKNO-FM (616p); CMC-USA Country Music Channel (720p); Company TV (720p); Cool FM 98.9 (720p); Corazon TV (720p); DG:Radio (1080p); EBS Musika (720p); Ellinikos FM (720p); Euro Indie Music Chart TV (360p); Fabulosa Estereo 100.5 FM (720p); Fame95 FM (614p); FM ITALIA (1080p); FUSION TV (1080p); Gigant FM (720p); Harmony Gospel Music TV (1080p); Heart Radio Aruba; HMI PROMZ NEWS (720p); Hope Channel PROYECTO JA (360p); Hype Radio TV (1080p); Identite Tele Caraibes (548p); iHypnosis TV (360p); IQ Channel (720p); JRTV Jarviradio (720p); Juice TV (1080p); K100 (1080p); Kiss Kiss Napoli TV (720p); Kuriakos Music (1080p); La Top 102.9 (720p); La Top 107.7 (720p); La-X (720p); Live99FM (1080p); LIVExLIVE (1080p); Lobo TV (720p); m2o TV (1080p); Madras FM TV (1080p); Makao TV (1080i); Mas23 TV; Messatida TV (720p); Metaleitor TV; Molahits TV (720p); Montones TV (720p); Mosaique FM (1080p); Muzangala TV (1080p); Now 80's; ON FM (720p); Onda Valencia TV (720p); Pequeradio (1080p); Pindin TV; Planet 100.9 FM (1080p); POP World TV (720p); Power 101.7 FM (720p); Radio Bruno TV (720p); Radio Capital TiVu (720p); Radio JND (1080p); Radio Tele Hit (480p); Rararadio (720p); Real Music TV (720p); RFPtv (360p); RHT Guadeloupe (720p); RTL 102.5 Bro&Sis (1080p); RTL 102.5 Napule (1080p); RTL 102.5 Traffic (1080p); RTL Gold (Luxembourg) (1080p); RTV Vida (1080p); Scorch TV (1080p); Siembra TV (Dominican Republic) (720p); Smash Radio TT (720p); SOY Plancha TV (720p); SpektraTV (720p); Stingray Everything '80s (1080p); Stingray Holiday Hits (1080p); Stingray TikTok Radio (1080p); Super Q Panama (1080p); Tele Zoukla; The Country Network (1080p); The Indie Beat Television (720p); Tito TV (720p); Tjil TV (720p); TMF (1080p); Today Radio (720p); Trace Christmas (1080p); Trace Ngoma (1080p); Tropi Q 99.7 FM (1080p); TV Cidade; TV Exitos (720p); TVOMIX (1080p); TVS Music Network (720p); Urbano TV (720p); VAM TV (720p); Video Rola (1080p); Video Tour Channel (1080p); Vintage Music (720p); VIP TV (720p); Vision Television (720p); VM Latino (1080p); VoiceOver Radio TV (720p); Wavez FM; WOX TV (1080p); WVCU-LP (1080p); X 102.7 FM (720p); XPTV1 (720p); 88 Stereo (720p) [Not 24/7]; Cadena Elite Granada (720p) [Not 24/7]; Fuego TV [Not 24/7]; Imagen FM 105.1 (720p) [Not 24/7]; Isango TV (480p) [Not 24/7]; Maimon TV Canal 3 (720p) [Not 24/7]; MCN6 Music Channel (1080p) [Not 24/7]; MegaBox (720p) [Not 24/7]; Music TV Granada (1080p) [Not 24/7]; NRG 91 (720p) [Not 24/7]; Play TV (Greece) (480p) [Not 24/7]; Radio Ideal (720p) [Not 24/7]; Radio Piter Pan TV (720p) [Not 24/7]; RadioNL TV (1080p) [Not 24/7]; Star 101 FM (720p) [Not 24/7]; Tele Dominicana TV (720p) [Not 24/7]; The Retro Channel (1080p) [Not 24/7]; Topical Moon RD (720p) [Not 24/7]; TVONE Nicaragua (720p) [Not 24/7]; 51 Radio TV (480p) [Geo-blocked]
 
