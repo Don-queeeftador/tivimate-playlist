@@ -1,7 +1,7 @@
 """Collects the channel lists, cleans and sorts them. Used by update.py."""
 import re,csv,glob,gzip,json,collections,unicodedata,os,subprocess,urllib.request
 from urllib.parse import quote
-import regions
+import regions,usnews
 S=os.environ.get('SRC_DIR','src')+'/'
 OFFICIAL={'PlutoTV':('plu','us gb ca fr'),'SamsungTVPlus':('stvp','us gb ca ie au nz fr be')}
 RAW='https://raw.githubusercontent.com/'
@@ -109,6 +109,14 @@ def collect():
         if e['url'] in seen: drop['duplicate']+=1; return
         seen.add(e['url']); n,geo,pt=clean(e['name'])
         groups.setdefault(g,[]).append(dict(e,name=n,geo=geo,pt=pt,rank=rank,ord=len(seen)))
+    us={i for i in json.load(gzip.open(S+'PlutoTV.json.gz'))['regions']['us']['channels']}
+    for L in list(bank.values()):                              # national US news first, so it is listed there and nowhere else
+        for e in L:
+            if usnews.name(e) and e['id'].lower().rpartition('.')[2][:2] in('us','uk') and e['url'] not in seen and ('jmp2.uk/plu-' not in e['url'] or e['url'].split('plu-')[1][:24] in us): add(usnews.GROUP,e)
+    for n,(slug,_) in OFFICIAL.items():
+        for i,x in json.load(gzip.open(S+n+'.json.gz'))['regions']['us']['channels'].items():
+            e=dict(name=x['name'],id='',logo=x.get('logo') or '',group='',ua='',ref='',url=f'https://jmp2.uk/{slug}-{i}.m3u8',us=1)
+            if usnews.name(e) and not x.get('license_url') and e['url'] not in seen: add(usnews.GROUP,e)
     C=[('ci','01 Ivory Coast'),('cm','02 Cameroon'),('sn','03 Senegal'),('gh','04 Ghana'),('ng','05 Nigeria'),('za','06 South Africa'),('ke','07 Kenya'),('fr','08 France'),('be','09 Belgium'),('ch','10 Switzerland')]
     G=[('sports','11 Sports'),('music','12 Music'),('entertainment','13 Entertainment'),('series','15 Series'),('movies','14 Movies')]
     for k,g in C:
@@ -133,6 +141,11 @@ def collect():
     for g in list(groups):                                     # Trace and Caribbean music, all in one place
         go=[e for e in groups[g] if TRACE.match(e['name']) or g=='12 Music' and ISLANDS.search(e['id'])]
         if go: groups.setdefault(TOGETHER,[]).extend(go); groups[g]=[e for e in groups[g] if e not in go]
+    for g in list(groups):
+        if g in(usnews.GROUP,'16 News','World | USA','19 Business'):
+            go=[e for e in groups[g] if usnews.name(e)]
+            for e in go: r=re.search(r'\s*\(\d+[pi]\)',e['name']); e['name']=usnews.name(e)+(r[0] if r else ''); e['news']=1
+            if g!=usnews.GROUP: groups[usnews.GROUP].extend(go); groups[g]=[e for e in groups[g] if e not in go]
     regions.load(S); LEFT.clear()
     for g in list(groups):
         stay=[]
@@ -162,8 +175,9 @@ def same(groups):
         cc=b.rpartition('.')[2] if '.' in b else ('us' if g[:2]>'10' and g[0]!='W' else g)
         ks=[('name',k,cc)]
         if (g.startswith('World | ') or g=='11 Sports') and k: ks.append(('place',k,g))
-        if '@' in e['id'] and l!='?': ks.append(('id',b,l))
-        if ('pluto' in e['url'] or 'jmp2.uk' in e['url']) and k: ks.append(('service',k,l if l!='?' else 'eng'))
+        if e.get('news'): ks=[('news',k)]
+        elif '@' in e['id'] and l!='?': ks.append(('id',b,l))
+        if ('pluto' in e['url'] or 'jmp2.uk' in e['url']) and k and not e.get('news'): ks.append(('service',k,l if l!='?' else 'eng'))
         m=re.match(r'(?:now|thats)(\d0s\d0s|\d0s|rock)$',k)
         if TRACE.match(e['name']): ks.append(('trace',k))
         if m: ks.append(('decade',m[1]))                       # one company runs these under both names
