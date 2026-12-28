@@ -32,6 +32,7 @@ def media(d):
     if d[0]==0x47 and (len(d)<377 or d[188]==0x47): return True           # MPEG-TS
     if d[4:8] in(b'ftyp',b'styp',b'moof',b'moov',b'sidx',b'emsg',b'prft'): return True  # fMP4
     if d[:3] in(b'ID3',b'FLV') or (d[0]==0xFF and d[1]&0xE0==0xE0): return True  # audio / flv
+    if d[:4]==b'\x1a\x45\xdf\xa3': return True                             # webm / mkv
     i=d.find(b'\x47')                                                     # TS with junk in front
     return 0<=i<4096 and len(d)>i+376 and d[i+188]==0x47 and d[i+376]==0x47
 def hls(text,base,e,deadline,depth=0):

@@ -36,11 +36,15 @@ def main():
         o=c.pop('old')
         if c['why'] is None and o['why']: o.update(url=c['url'],ua=c['ua'],ref=c['ref'],why=None); fixed+=1
     good={g:[e for e in E if not e['why']] for g,E in groups.items()}; good={g:E for g,E in good.items() if E}
-    n=sum(map(len,good.values())); prev=open(OUT,encoding='utf-8').read().count('#EXTINF') if os.path.exists(OUT) else 0
+    n=sum(map(len,good.values())); prev=len(re.findall(r'#EXTINF(?!.*tvg-type="movie")',open(OUT,encoding='utf-8').read())) if os.path.exists(OUT) else 0
     print(f'{n} of {total} channels work; {fixed} fixed with a new link; last list had {prev}')
     if n<max(int(os.environ.get('MIN_OK','500')),prev*0.4): sys.exit('Far fewer working channels than usual: likely a network problem here, so the old playlist stays.')
-    open(OUT,'w',encoding='utf-8',newline='\n').write(channels.render(good))
-    R=[f'# Playlist check, {datetime.datetime.now(datetime.timezone.utc):%Y-%m-%d %H:%M} UTC','',f'**{n} of {total} channels work.** {total-n} were removed, {fixed} got a new link.','','| Group | Work | Removed |','|---|---|---|']
+    text=channels.render(good); films=0
+    if os.path.exists('Movies.m3u'):                     # movies go after the genre groups, before the world channels
+        m=open('Movies.m3u',encoding='utf-8').read().split('\n',1)[1]; films=m.count('#EXTINF'); i=re.search(r'^#EXTINF.*group-title="World \|',text,re.M)
+        text=text[:i.start()]+m+text[i.start():] if i else text+m
+    open(OUT,'w',encoding='utf-8',newline='\n').write(text)
+    R=[f'# Playlist check, {datetime.datetime.now(datetime.timezone.utc):%Y-%m-%d %H:%M} UTC','',f'**{n} of {total} channels work.** {total-n} were removed, {fixed} got a new link. The playlist also has {films} movies ([details](MOVIES.md)).','','| Group | Work | Removed |','|---|---|---|']
     R+=[f'| {g.replace("|","/")} | {len(good.get(g,[]))} | {len(groups[g])-len(good.get(g,[]))} |' for g in sorted(groups)]
     R+=['','## Why channels were removed','']+[f'- {w}: {c}' for w,c in collections.Counter(e['why'] for e in every if e['why']).most_common()]
     R+=['','## Removed channels','','They are tested again every day and return on their own if they come back.','']

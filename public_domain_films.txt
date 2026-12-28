@@ -1,0 +1,125 @@
+# Films listed as US public domain on Wikipedia (List of films in the public domain in the United States)
+# title|year|genre: C comedy, N crime and noir, H horror and sci-fi, W western, D drama
+Africa Screams|1949|C
+Algiers|1938|N
+Aladdin and His Wonderful Lamp|1939|D
+The Amazing Mr. X|1948|N
+Angel and the Badman|1947|W
+The Animal Kingdom|1932|D
+At War with the Army|1950|C
+Attack of the Giant Leeches|1959|H
+The Bat|1959|H
+Beat the Devil|1953|N
+Becky Sharp|1935|D
+Behind Office Doors|1931|D
+The Big Wheel|1949|C
+Bird of Paradise|1932|D
+Blood on the Sun|1945|N
+Blue Steel|1934|W
+Bowery at Midnight|1942|H
+The Brain That Wouldn't Die|1962|H
+A Bucket of Blood|1959|H
+Captain Kidd|1945|D
+Carnival of Souls|1962|H
+Charade|1963|C
+The Chase|1946|N
+Cyrano de Bergerac|1950|D
+The Deadly Companions|1961|W
+Dementia 13|1963|H
+Detour|1945|N
+The Devil Bat|1940|H
+D.O.A.|1950|N
+The Driller Killer|1979|H
+The Emperor Jones|1933|D
+Father's Little Dividend|1951|C
+A Farewell to Arms|1932|D
+Fear and Desire|1953|D
+The Flying Deuces|1939|C
+The Front Page|1931|C
+Glen or Glenda|1953|D
+Go for Broke!|1951|D
+The Gorilla|1939|C
+The Great Flamarion|1945|N
+Gulliver's Travels|1939|D
+His Girl Friday|1940|C
+The Hitch-Hiker|1953|N
+Indestructible Man|1956|H
+The Inspector General|1949|C
+Jack and the Beanstalk|1952|C
+The Jackie Robinson Story|1950|D
+The Joe Louis Story|1953|D
+Kansas City Confidential|1952|N
+Kept Husbands|1931|D
+The Lady Refuses|1931|D
+The Last Man on Earth|1964|H
+The Last Time I Saw Paris|1954|D
+Letter of Introduction|1938|D
+Life with Father|1947|C
+The Little Princess|1939|D
+The Little Shop of Horrors|1960|H
+Lonely Wives|1931|C
+Love Affair|1939|D
+Love Laughs at Andy Hardy|1945|C
+The Lucky Texan|1934|W
+Made for Each Other|1939|C
+The Man from Utah|1934|W
+The Man with the Golden Arm|1955|N
+Maniac|1934|H
+Manos: The Hands of Fate|1966|H
+March of the Wooden Soldiers|1950|C
+McLintock!|1963|W
+Meet John Doe|1941|D
+Millie|1931|D
+Mr. Imperium|1951|D
+My Dear Secretary|1948|C
+My Favorite Brunette|1947|C
+My Man Godfrey|1936|C
+Night of the Living Dead|1968|H
+Nothing Sacred|1937|C
+Of Human Bondage|1934|D
+Our Town|1940|D
+The Outlaw|1943|W
+The Painted Hills|1951|D
+Penny Serenade|1941|D
+Plan 9 from Outer Space|1959|H
+Pot o' Gold|1941|C
+Quicksand|1950|N
+Rage at Dawn|1955|W
+Rain|1932|D
+Randy Rides Alone|1934|W
+The Red House|1947|N
+Reefer Madness|1936|D
+Riders of Destiny|1933|W
+Road to Bali|1952|C
+Rock, Rock, Rock!|1956|D
+Royal Wedding|1951|D
+Sagebrush Trail|1933|W
+Salt of the Earth|1954|D
+Santa Claus Conquers the Martians|1964|H
+Santa Fe Trail|1940|W
+Scarlet Street|1945|N
+The Screaming Skull|1958|H
+Second Chorus|1940|C
+Sinners in Paradise|1938|D
+The Snows of Kilimanjaro|1952|D
+The Southerner|1945|D
+A Star Is Born|1937|D
+The Star Packer|1934|W
+The Strange Love of Martha Ivers|1946|N
+The Stranger|1946|N
+Suddenly|1954|N
+Swing High, Swing Low|1937|D
+Teenagers from Outer Space|1959|H
+The Terror|1963|H
+The Terror of Tiny Town|1938|W
+Three Guys Named Mike|1951|C
+Till the Clouds Roll By|1946|D
+Too Late for Tears|1949|N
+Topper Returns|1941|C
+Utopia|1951|C
+Vengeance Valley|1951|W
+The Wasp Woman|1959|H
+West of the Divide|1934|W
+White Zombie|1932|H
+Wives Under Suspicion|1938|N
+Woman on the Run|1950|N
