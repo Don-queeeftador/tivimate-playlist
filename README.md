@@ -17,4 +17,4 @@ Channels that no ready-made guide covers are looked up each night with [iptv-org
 
 Guide data: [i.mjh.nz](https://github.com/matthuisman/i.mjh.nz), epgshare01.online, epg.pw, broadcastatlas.com, epg.kanya.io. Channel details: [iptv-org/database](https://github.com/iptv-org/database).
 
-Channel links come from [iptv-org/iptv](https://github.com/iptv-org/iptv) and [Free-TV/IPTV](https://github.com/Free-TV/IPTV).
+Channel links come from [iptv-org/iptv](https://github.com/iptv-org/iptv) and [Free-TV/IPTV](https://github.com/Free-TV/IPTV). Free sports channels also come straight from Pluto TV's and Samsung TV Plus's own channel lists, through [i.mjh.nz](https://github.com/matthuisman/i.mjh.nz).

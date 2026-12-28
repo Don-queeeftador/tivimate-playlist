@@ -1,8 +1,9 @@
 """Collects the channel lists, cleans and sorts them. Used by update.py."""
-import re,csv,glob,collections,unicodedata,os,subprocess,urllib.request
+import re,csv,glob,gzip,json,collections,unicodedata,os,subprocess,urllib.request
 from urllib.parse import quote
 import regions
 S=os.environ.get('SRC_DIR','src')+'/'
+OFFICIAL={'PlutoTV':('plu','us gb ca fr'),'SamsungTVPlus':('stvp','us gb ca ie au nz fr be')}
 RAW='https://raw.githubusercontent.com/'
 def fetch():
     os.makedirs(S,exist_ok=True)
@@ -13,6 +14,8 @@ def fetch():
         with urllib.request.urlopen(u,timeout=90) as r: d=r.read()
         assert d.lstrip(b'\xef\xbb\xbf').startswith(b'#EXTM3U'),u
         open(S+f,'wb').write(d)
+    for n in OFFICIAL:                                            # channel lists of the free, ad-supported services
+        with urllib.request.urlopen(RAW+f'matthuisman/i.mjh.nz/master/{n}/.channels.json.gz',timeout=90) as r: open(S+n+'.json.gz','wb').write(r.read())
     for n in('feeds.csv','regions.csv'):
         with urllib.request.urlopen(RAW+'iptv-org/database/master/data/'+n,timeout=90) as r: open(S+n,'wb').write(r.read())
     if not os.path.isdir(S+'repo/iptv'):
@@ -49,6 +52,18 @@ def english(e):
     l=languages(e); i,_,f=e['id'].partition('@'); c=i.rpartition('.')[2].lower()
     return l[:1]==['eng'] and (c in('us','uk','ca','au','nz','ie','sg') or f.upper() in('GB','UK','US','CA','AU','ENGLISH') or c=='in' and l==['eng']) and not NOTKIDS.search(e['name'])
 LEFT=collections.Counter()
+SPORT=re.compile(r'sport|hockey|soccer|football|rugby|baseball|cricket|basketball|tennis|golf|racing|motor|boxing|\bmma\b|wrestl|combat',re.I)
+NOTSPORT=re.compile(r'poker|\bwpt\b|pocket\.watch|meateater|podcast|joe media|discovery turbo|power ?nation|gear\b|pluto tv cars|wired2fish|fishing|outdoor|horse|surfer|monster jam|slvr socal|roku',re.I)
+ALSO={'Golazo Network':'CBS Sports Golazo Network','beIN Sports XTRA ñ':'beIN SPORTS XTRA en Espanol','FloHockey 24/7':'FloHockey','Rally.TV FAST+':'Rally TV','Strongman Champion League':'Strongman Champions League','Trace Sport Stars':'Trace Sports Stars','MLB Channel':'MLB','PFL MMA':'PFL','ViX Deportes 24/7':'ViX Deportes','FIFA +':'FIFA+'}
+def free_sports():
+    """Sports channels that Pluto TV and Samsung TV Plus give away in English- and French-speaking countries."""
+    for n,(slug,places) in OFFICIAL.items():
+        d=json.load(gzip.open(S+n+'.json.gz'))['regions']
+        for p in places.split():
+            for i,c in d.get(p,{}).get('channels',{}).items():
+                name=re.sub(r'\s+',' ',c['name'].replace('’',"'")).strip()
+                if SPORT.search(str(c.get('group'))) and not c.get('license_url') and not NOTSPORT.search(name):
+                    yield dict(name=ALSO.get(name,name),id='',logo=c.get('logo') or '',group='',ua='',ref='',url=f'https://jmp2.uk/{slug}-{i}.m3u8')
 drop=collections.Counter(); dropped=[]
 def why(e):
     u=e['url']
@@ -99,6 +114,7 @@ def collect():
             if english(e): e['name']=re.sub(r' \((?:Germany|Sweden)\)','',e['name']); n=clean(e['name'])[0]; add('22 Anime' if ANIME.search(n) else '23 Animation' if k=='animation' and TOONS.search(n) else '24 Kids',e)
     for k,g in G:
         for e in parse(S+f'ghp_{k}.m3u'): add('22 Anime' if ANIME.search(clean(e['name'])[0]) and english(e) else g,e)
+    for e in free_sports(): add('11 Sports',e)
     M={'Nigeria':'05 Nigeria','Kenya':'07 Kenya','France':'08 France','Belgium':'09 Belgium','Switzerland':'10 Switzerland','Music (EN)':'12 Music',
      'News':'16 News','News (AR)':'17 News (Arabic)','News (ES)':'18 News (Spanish)','Business':'19 Business','Weather':'20 Weather','Documentaries (EN)':'21 Documentaries','Documentaries (AR)':'21 Documentaries',
      'VOD Movies (EN)':'14 Movies','VOD Italy':'World | Italy (Free streaming)','日本 / Japan':'World | Japan','Korea':'World | South Korea','Trinidad':'World | Trinidad and Tobago'}
@@ -133,7 +149,7 @@ def same(groups):
         k=re.sub(r'[\W_]+','',key(plain).replace('+','plus').replace('&','and')); b=e['id'].partition('@')[0].casefold(); l=(languages(e) or ['?'])[0]
         cc=b.rpartition('.')[2] if '.' in b else ('us' if g[:2]>'10' and g[0]!='W' else g)
         ks=[('name',k,cc)]
-        if g.startswith('World | ') and k: ks.append(('place',k,g))
+        if (g.startswith('World | ') or g=='11 Sports') and k: ks.append(('place',k,g))
         if '@' in e['id'] and l!='?': ks.append(('id',b,l))
         if ('pluto' in e['url'] or 'jmp2.uk' in e['url']) and k: ks.append(('service',k,l if l!='?' else 'eng'))
         for x in ks:
