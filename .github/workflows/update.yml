@@ -5,14 +5,19 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['update.py', 'checker.py', 'channels.py', 'regions.py', '.github/workflows/update.yml']
+    paths: ['update.py', 'checker.py', 'channels.py', 'regions.py', 'collect.py', '.github/workflows/update.yml']
 permissions:
-  contents: write
+  contents: read
 concurrency: playlist
+env:
+  # The one version of the iptv-org/epg collector that is allowed to run. Change it to update the tool.
+  COLLECTOR: ce1428384a1235f6cd69861d8a7770964cf42490
 jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 180
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
         with:
@@ -23,4 +28,65 @@ jobs:
         run: python3 epg.py
         continue-on-error: true
       - name: Publish
-        run: bash publish.sh "Playlist check"
+        run: |
+          mkdir -p /tmp/pass && cp guide.xml.gz mapping.json missing.json /tmp/pass/ || true
+          bash publish.sh "Playlist check"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: guide
+          path: /tmp/pass
+          retention-days: 1
+
+  # Runs someone else's code, so it gets no write access and no saved login.
+  collect:
+    needs: update
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/download-artifact@v4
+        with:
+          name: guide
+      - name: Get the collector
+        run: |
+          git init -q /tmp/iptv-org-epg && cd /tmp/iptv-org-epg
+          git fetch -q --depth 1 https://github.com/iptv-org/epg.git "$COLLECTOR"
+          git checkout -q "$COLLECTOR"
+          npm ci --ignore-scripts --no-audit --no-fund
+          npm run api:load
+      - name: Look up missing schedules
+        run: python3 collect.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: collected
+          path: collected.json
+          retention-days: 1
+
+  add-to-guide:
+    needs: collect
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/download-artifact@v4
+        with:
+          name: guide
+      - uses: actions/download-artifact@v4
+        with:
+          name: collected
+      - name: Add the schedules
+        run: python3 epg.py --quick
+      - name: Publish
+        run: bash publish.sh "TV guide update"

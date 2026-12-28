@@ -1,5 +1,6 @@
 """Builds guide.xml.gz: one TV guide with only the channels in the playlist.
 Full run (nightly): national guides + streaming-service guides, matched by channel id or name.
+Channels still missing are looked up by collect.py in its own step, and a second --quick run adds what it found (collected.json).
 Channels no guide covers get a short description, clearly marked as having no schedule.
 Quick run (--quick, every few hours): refreshes only the streaming services, whose guides cover less time ahead."""
 import collections,csv,datetime,gzip,html,io,json,os,re,sys,time,unicodedata,urllib.request
@@ -119,8 +120,9 @@ def main():
     L,R=playlist(); files={}; ids={}                                  # files: name -> (country, url, kind)
     for s,cs in SERVICES.items():
         for c in cs.split(): files[f'{s}/{c}']=({'all':'us','epg':'us'}.get(c,SAME.get(c,c)),f'{MJH}{s}/{c}.xml.gz','svc')
+    last=lambda n:open(n,'rb').read() if quick and os.path.exists(n) else grab(OLD+n)     # the guide as it was before this run
     if quick:
-        old=json.loads(grab(OLD+MAP)); prev=text(grab(OLD+OUT)); use={r['id'] for r in R}; pick={k:tuple(v) for k,v in old.items() if k in use}
+        old=json.loads(last(MAP)); prev=text(last(OUT)); use={r['id'] for r in R}; pick={k:tuple(v) for k,v in old.items() if k in use}
         files={f:v for f,v in files.items() if any(p[0]==f for p in pick.values())}
     else:
         need={c for r in R for c in [r['cc'],r['gc'],*NEAR.get(r['cc'],[])] if c}; names=sorted(set(re.findall(r'epg_ripper_[A-Za-z0-9_.\-]+?\.xml\.gz',grab(SHARE).decode())))
@@ -196,6 +198,20 @@ def main():
     prog={k:v for k,v in prog.items() if v}; name={}
     for r in R: name.setdefault(r['id'],re.sub(r'\s*(\([^)]*\d+[pi]\)|\[[^\]]*\]|- backup \d+)','',r['name']).strip())
     have=sum(r['id'] in prog for r in R)
+    ready=set(prog)-{k for k in prog if pick.get(k,('',))[0].startswith('site:')}
+    if not quick:
+        rest=[r for r in {r['id']:r for r in R}.values() if r['id'] not in prog]
+        json.dump([{k:r[k] for k in('id','name','group','cc','gc')} for r in rest],open('missing.json','w'))
+        try:                                                           # until tonight's lookup is done, keep what the last one found
+            old=json.loads(last(MAP)); want={r['id'] for r in rest if old.get(r['id'],[''])[0].startswith('site:')}
+            for i,p in (programmes(text(last(OUT)),want,lo,hi).items() if want else ()): k=html.unescape(i); prog[k]=[p[x] for x in sorted(p)]; pick[k]=tuple(old[k])
+        except Exception as x: print('no earlier guide to reuse:',type(x).__name__,x)
+    found=0
+    if os.path.exists('collected.json'):
+        ids={r['id'] for r in R}
+        for k,(site,p) in json.load(open('collected.json')).items():
+            if k in ids and k not in ready and p: prog[k]=p; pick[k]=('site:'+site,k); found+=1
+        print('added from collect.py:',found)
     try: info=describe([r for r in {r['id']:r for r in R}.values() if r['id'] not in prog],lo,hi)
     except Exception as x: info={}; print('no channel info:',type(x).__name__,x)
     if have<300: sys.exit(f'Only {have} channels got a guide, so the old guide stays')
@@ -207,7 +223,7 @@ def main():
     s='\n'.join(L)
     if s!=open(PL,encoding='utf-8').read(): open(PL,'w',encoding='utf-8',newline='\n').write(s)
     print(f'{have} of {len(R)} channels have a guide, {len(X)} lines, {os.path.getsize(OUT)/1e6:.1f} MB, {time.time()-t0:.0f}s; failed: {failed}')
-    if not quick:
+    if not quick or found:
         G=collections.Counter(r['group'] for r in R); H=collections.Counter(r['group'] for r in R if r['id'] in prog)
         M=[f'# TV guide, {now:%Y-%m-%d %H:%M} UTC','',f'**{have} of {len(R)} channels have a TV guide.** The rest have no schedule in any of the free guides checked, so they show a short channel description instead.','','| Group | With guide | Without |','|---|---|---|']+[f'| {g.replace("|","/")} | {H[g]} | {G[g]-H[g]} |' for g in sorted(G)]
         M+=['','## Channels without a guide','']

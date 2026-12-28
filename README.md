@@ -13,6 +13,8 @@ The playlist links to its own guide, so TiviMate can load it without extra setup
 
 `https://raw.githubusercontent.com/Don-queeeftador/tivimate-playlist/epg/guide.xml.gz`
 
+Channels that no ready-made guide covers are looked up each night with [iptv-org/epg](https://github.com/iptv-org/epg). It runs in its own step (`collect.py`) with read-only access, locked to one version.
+
 Guide data: [i.mjh.nz](https://github.com/matthuisman/i.mjh.nz), epgshare01.online, epg.pw, broadcastatlas.com, epg.kanya.io. Channel details: [iptv-org/database](https://github.com/iptv-org/database).
 
 Channel links come from [iptv-org/iptv](https://github.com/iptv-org/iptv) and [Free-TV/IPTV](https://github.com/Free-TV/IPTV).

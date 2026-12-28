@@ -3,3 +3,5 @@ __pycache__/
 guide.xml.gz
 mapping.json
 sources.tsv.gz
+missing.json
+collected.json
