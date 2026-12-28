@@ -1,6 +1,6 @@
 # Playlist check, 2026-12-28 06:59 UTC
 
-**4066 of 5500 channels work.** 1434 were removed, 228 got a new link. The playlist also has 709 movies ([details](MOVIES.md)).
+**4066 of 5500 channels work.** 1434 were removed, 228 got a new link.
 
 | Group | Work | Removed |
 |---|---|---|
