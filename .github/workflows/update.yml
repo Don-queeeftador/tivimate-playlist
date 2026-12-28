@@ -1,0 +1,24 @@
+name: Test channels and update playlist
+on:
+  schedule:
+    - cron: '23 8 * * *'   # every day, 3:23 AM Eastern (4:23 in summer)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['*.py', '.github/workflows/update.yml']
+permissions:
+  contents: write
+concurrency: playlist
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 update.py
+      - name: Publish
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add TiviMate_Playlist.m3u REPORT.md
+          git diff --cached --quiet || { git commit -q -m "Playlist check $(date -u +%F)"; git pull -q --rebase; git push; }
