@@ -197,7 +197,6 @@ def main():
         for i,p in programmes(prev,want,lo,hi).items(): prog[html.unescape(i)]=[p[s] for s in sorted(p)]
     prog={k:v for k,v in prog.items() if v}; name={}
     for r in R: name.setdefault(r['id'],re.sub(r'\s*(\([^)]*\d+[pi]\)|\[[^\]]*\]|- backup \d+)','',r['name']).strip())
-    have=sum(r['id'] in prog for r in R)
     ready=set(prog)-{k for k in prog if pick.get(k,('',))[0].startswith('site:')}
     if not quick:
         rest=[r for r in {r['id']:r for r in R}.values() if r['id'] not in prog]
@@ -212,6 +211,7 @@ def main():
         for k,(site,p) in json.load(open('collected.json')).items():
             if k in ids and k not in ready and p: prog[k]=p; pick[k]=('site:'+site,k); found+=1
         print('added from collect.py:',found)
+    have=sum(r['id'] in prog for r in R)
     try: info=describe([r for r in {r['id']:r for r in R}.values() if r['id'] not in prog],lo,hi)
     except Exception as x: info={}; print('no channel info:',type(x).__name__,x)
     if have<300: sys.exit(f'Only {have} channels got a guide, so the old guide stays')
