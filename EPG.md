@@ -1,6 +1,6 @@
-# TV guide, 2026-12-29 05:53 UTC
+# TV guide, 2026-12-29 05:55 UTC
 
-**1081 of 1509 channels have a TV guide.** The rest have no schedule in any of the free guides checked, so they show a short channel description instead.
+**1085 of 1509 channels have a TV guide.** The rest have no schedule in any of the free guides checked, so they show a short channel description instead.
 
 | Group | With guide | Without |
 |---|---|---|
@@ -11,13 +11,13 @@
 | 05 Nigeria | 3 | 29 |
 | 06 South Africa | 5 | 8 |
 | 07 Kenya | 4 | 4 |
-| 08 France | 145 | 28 |
-| 09 Belgium | 11 | 5 |
+| 08 France | 146 | 27 |
+| 09 Belgium | 12 | 4 |
 | 10 Switzerland | 15 | 2 |
 | 11 Sports | 128 | 23 |
 | 12 Music | 83 | 123 |
 | 12 Music - Trace and Caribbean | 14 | 22 |
-| 13 Entertainment | 178 | 90 |
+| 13 Entertainment | 180 | 88 |
 | 14 African Movies & Series | 2 | 5 |
 | 14 Movies | 134 | 22 |
 | 15 Series | 205 | 9 |
@@ -50,9 +50,9 @@
 
 **07 Kenya:** Capuchin TV; Morning Cloud TV (720p); PPP TV (1080p); MERU TV (720p) [Not 24/7]
 
-**08 France:** Africanews French (720p); TV Mulhouse; TV Alsace; TV Alsace International; Handicap TV; Air Connect TV; ADN TV+ (720p); Africa 24 English (1080p); Africa 24 Sport (1080p); BIP TV (720p); Brionnais TV (720p); DBM TV (1080p); Europe 1 TV (1080p); Evandis Gospel TV (1080p); FashionTV Paris L'Original (1080p); FashionTV Secrets (1080p); Generations TV (576p); Gong (1080p); MDL (720p); P2M TV (720p); Qwest TV Jazz & Beyond (1080p); SciFi (720p); Sud1ere (1080p); TV3V (720p); TV7 Colmar (576p); zenith (1080p); Alpe d'Huez TV (720p) [Not 24/7]; RT France (1080p) [Geo-blocked]
+**08 France:** Africanews French (720p); TV Mulhouse; TV Alsace; TV Alsace International; Handicap TV; Air Connect TV; ADN TV+ (720p); Africa 24 English (1080p); Africa 24 Sport (1080p); BIP TV (720p); Brionnais TV (720p); DBM TV (1080p); Evandis Gospel TV (1080p); FashionTV Paris L'Original (1080p); FashionTV Secrets (1080p); Generations TV (576p); Gong (1080p); MDL (720p); P2M TV (720p); Qwest TV Jazz & Beyond (1080p); SciFi (720p); Sud1ere (1080p); TV3V (720p); TV7 Colmar (576p); zenith (1080p); Alpe d'Huez TV (720p) [Not 24/7]; RT France (1080p) [Geo-blocked]
 
-**09 Belgium:** ATV (Belgium) (1080p); BAM-TV (1080p); Bouke (504p); FomixTV (1080p); Fun Vision (1080p)
+**09 Belgium:** ATV (Belgium) (1080p); BAM-TV (1080p); FomixTV (1080p); Fun Vision (1080p)
 
 **10 Switzerland:** GO-TV Canale 163 (720p); RADIO DISCOunt TV (1080p)
 
@@ -62,7 +62,7 @@
 
 **12 Music - Trace and Caribbean:** 98.1 Pearl FM (720p); Fame95 FM (614p); Hype Radio TV (1080p); Identite Tele Caraibes (548p); Madras FM TV (1080p); Radio Tele Hit (480p); RHT Guadeloupe (720p); Scorch TV (1080p); Smash Radio TT (720p); Tele Zoukla; Trace Afrikora (1080p); Trace Ayiti (1080p); Trace Christmas (1080p); Trace Jama (1080p); Trace Kitoko (1080p); Trace Mboa (1080p); Trace Muzika (1080p); Trace Mziki (1080p); Trace Naija (1080p); Trace Ngoma (1080p); Trace Vanilla Islands (1080p); VAM TV (720p)
 
-**13 Entertainment:** 30A Georgia Hollywood Review (720p); 30A Sidewalks (720p); 30A Television Channel (720p); Absolute Reality by WE TV (1080p); ANT1 Cyprus (1080p); Antena 21 HD (1080p); Bonches Latinos TV (720p); Buena TV (1080p); CG Entertainment (720p); Chandel TV (720p); Circle (1080p); Ciudades del Ocio TV (720p); Colosal TV (1080p); Dejate de Historias TV; eldo.TV (1080p); EVI TV (720p); Extra ProNews (576p); FORT TV (480p); GalaxiATeVe (360p); GikTVMX (720p); Girasol TV (1080i); GlobalWorldTV (720p); Gold TV (576p); Island Luck TV (720p); K-Content by CJ ENM (1080p); KMCT-TV 39.1; KNino (1080p); La Potente Radio TV; M6 International; MaLive (1080p); Maxivision TV (720p); Merit Street (1080p); Metro TV (Honduras) (720p); MHZ (720p); PSN (288p); Quantum (1080p); RadioToppers (720p); RSV Honduras (720p); Salto 1 (720p); SAS TV (720p); SolTV (Equatorial Guinea) (720p); Star Channel International (720p); Super Cable; Super7FM; Tele Boston (480p); TeleMIX (720p); Telemundo Corpus Christi (720p); Teleplay Sureste (720p); Television Caribe (1080p); TVMax (1080p); TVS Flashback Network (360p); TVS Vintage Network (360p); Univers TV (720p); VB Media TV (1080p); Vergina TV (1080p); WTV Canal 20 (1080p); WWON-TV Channel 48; XPTV2 (720p); Young Hollywood (720p); YTA TV (720p); ¡OPA! (720p); Alegre TV RD (720p) [Not 24/7]; Atlantic TV [Not 24/7]; Bellavision (1080p) [Not 24/7]; Bonce TV (480p) [Not 24/7]; COCO TV (1080p) [Not 24/7]; EDN TV (1080p) [Not 24/7]; Gi Television (720p) [Not 24/7]; HTV Live (1080p) [Not 24/7]; IERTBCS Canal 8.2 (1080p) [Not 24/7]; Magic PowerRadio (288p) [Not 24/7]; MCN6 Main Channel (1080p) [Not 24/7]; Nitida TV (720p) [Not 24/7]; Nos Isla TV (1080p) [Not 24/7]; Pronems TV (1080p) [Not 24/7]; R&E TV (480p) [Not 24/7]; TeleMas (720p) [Not 24/7]; Telemax (Dominican Republic) (1080p) [Not 24/7]; TL+ Santa Ana (1080p) [Not 24/7]; Turismo HD (720p) [Not 24/7]; TV Canal Sur (720p) [Not 24/7]; TVCARiB Latino (720p) [Not 24/7]; TVS (Dominican Republic) (540p) [Not 24/7]; Vision NDV (720p) [Not 24/7]; Yunavision (720p) [Not 24/7]; Adult Swim Channel 5 (1080p) [Geo-blocked]; Adult Swim Infomercials (1080p) [Geo-blocked]; Adult Swim Last Stream On The Left (1080p) [Geo-blocked]; Adult Swim Metalocalypse (1080p) [Geo-blocked]; KRGV-TV 5.2 (720p) [Geo-blocked]
+**13 Entertainment:** 30A Georgia Hollywood Review (720p); 30A Sidewalks (720p); 30A Television Channel (720p); Absolute Reality by WE TV (1080p); ANT1 Cyprus (1080p); Antena 21 HD (1080p); Bonches Latinos TV (720p); Buena TV (1080p); CG Entertainment (720p); Chandel TV (720p); Circle (1080p); Ciudades del Ocio TV (720p); Colosal TV (1080p); Dejate de Historias TV; eldo.TV (1080p); EVI TV (720p); Extra ProNews (576p); FORT TV (480p); GalaxiATeVe (360p); GikTVMX (720p); Girasol TV (1080i); GlobalWorldTV (720p); Gold TV (576p); Island Luck TV (720p); K-Content by CJ ENM (1080p); KMCT-TV 39.1; KNino (1080p); La Potente Radio TV; MaLive (1080p); Maxivision TV (720p); Merit Street (1080p); Metro TV (Honduras) (720p); MHZ (720p); PSN (288p); Quantum (1080p); RadioToppers (720p); RSV Honduras (720p); Salto 1 (720p); SAS TV (720p); SolTV (Equatorial Guinea) (720p); Star Channel International (720p); Super Cable; Super7FM; Tele Boston (480p); TeleMIX (720p); Telemundo Corpus Christi (720p); Teleplay Sureste (720p); Television Caribe (1080p); TVS Flashback Network (360p); TVS Vintage Network (360p); Univers TV (720p); VB Media TV (1080p); Vergina TV (1080p); WTV Canal 20 (1080p); WWON-TV Channel 48; XPTV2 (720p); Young Hollywood (720p); YTA TV (720p); ¡OPA! (720p); Alegre TV RD (720p) [Not 24/7]; Atlantic TV [Not 24/7]; Bellavision (1080p) [Not 24/7]; Bonce TV (480p) [Not 24/7]; COCO TV (1080p) [Not 24/7]; EDN TV (1080p) [Not 24/7]; Gi Television (720p) [Not 24/7]; HTV Live (1080p) [Not 24/7]; IERTBCS Canal 8.2 (1080p) [Not 24/7]; Magic PowerRadio (288p) [Not 24/7]; MCN6 Main Channel (1080p) [Not 24/7]; Nitida TV (720p) [Not 24/7]; Nos Isla TV (1080p) [Not 24/7]; Pronems TV (1080p) [Not 24/7]; R&E TV (480p) [Not 24/7]; TeleMas (720p) [Not 24/7]; Telemax (Dominican Republic) (1080p) [Not 24/7]; TL+ Santa Ana (1080p) [Not 24/7]; Turismo HD (720p) [Not 24/7]; TV Canal Sur (720p) [Not 24/7]; TVCARiB Latino (720p) [Not 24/7]; TVS (Dominican Republic) (540p) [Not 24/7]; Vision NDV (720p) [Not 24/7]; Yunavision (720p) [Not 24/7]; Adult Swim Channel 5 (1080p) [Geo-blocked]; Adult Swim Infomercials (1080p) [Geo-blocked]; Adult Swim Last Stream On The Left (1080p) [Geo-blocked]; Adult Swim Metalocalypse (1080p) [Geo-blocked]; KRGV-TV 5.2 (720p) [Geo-blocked]
 
 **14 African Movies & Series:** IBM Soul TV (1080p); AfroLand African (1080p); AfroLand Drama (720p); AfroLand Nollywood (720p); RTB (360p) [Not 24/7]
 
