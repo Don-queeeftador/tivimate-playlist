@@ -19,6 +19,7 @@ WORLD={'Albania':'AL','Armenia':'AM','Azerbaijan':'AZ','Bosnia and Herzegovina':
  'Argentina':'AR','Brazil':'BR','Chile':'CL','Peru':'PE','Paraguay':'PY','Venezuela':'VE','Germany':'DE','Austria':'DE','China':'CN','Hong Kong':'HK','Indonesia':'ID','India':'IN','Japan':'JP','North Korea':'KP','South Korea':'KR','Kazakhstan':'KZ','Mongolia':'MN','Macau':'MO','Taiwan':'TW','Turkmenistan':'TM',
  'United Arab Emirates':'AE','Egypt':'EG','Israel':'IL','Iraq':'IQ','Iran':'IR','Lebanon':'LB','Qatar':'QA','Saudi Arabia':'SA','Turkey':'TR'}
 NAMED=[(re.compile(p,re.I),r) for p,r in ((r'latin ?america|\blat ?am\b|latinoam[eé]rica','South America'),(r'middle east|\barabia\b|\barabic\b','Middle East'),(r'\basia\b','Asia'),(r'\bCEE\b|\badria\b|\b(ukraine|poland|romania|hungary|russia|czechia|bulgaria)\b','Eastern Europe'),(r'\b(brazil|brasil|argentina|colombia|chile|peru|venezuela)\b','South America'))]
+KEEP_WORLD={'USA','UK','France','Switzerland','Canada'}      # the only countries that get a "World | ..." group; every other one is left out
 AREA={}; REGION={}
 def load(folder):
     for r in csv.DictReader(open(folder+'feeds.csv',encoding='utf-8')):
@@ -28,8 +29,9 @@ def load(folder):
 def left_out(group,e,langs):
     """The region a channel is left out for, or None to keep it."""
     if group.startswith('World | '):
-        c=WORLD.get(group[8:].split(' (')[0])
+        n=group[8:].split(' (')[0]; c=WORLD.get(n)
         if c: return WHERE[c]
+        if n not in KEEP_WORLD: return 'Other countries'
     if group=='17 News (Arabic)': return 'Middle East'
     for p,r in NAMED:
         if p.search(e['name']): return r
