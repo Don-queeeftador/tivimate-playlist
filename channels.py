@@ -64,6 +64,11 @@ NOTSPORT=re.compile(r'poker|\bwpt\b|pocket\.watch|meateater|podcast|joe media|di
 ALSO={'Golazo Network':'CBS Sports Golazo Network','beIN Sports XTRA ñ':'beIN SPORTS XTRA en Espanol','FloHockey 24/7':'FloHockey','Rally.TV FAST+':'Rally TV','Strongman Champion League':'Strongman Champions League','Trace Sport Stars':'Trace Sports Stars','MLB Channel':'MLB','PFL MMA':'PFL','ViX Deportes 24/7':'ViX Deportes','FIFA +':'FIFA+'}
 MUSIC=re.compile(r'^(music|musique)',re.I)
 TRACE=re.compile(r'^trace\b',re.I); ISLANDS=re.compile(r'\.(mq|gp|gf|ht|tt|jm|sx|cw|lc|bb|dm|gd|bs)(@|$)',re.I); TOGETHER='12 Music - Trace and Caribbean'
+# Channels that show films and series made in Africa, all in one group. French ones go first. To add one, put its id or name here.
+AFRICAN='14 African Movies & Series'
+AFRICAN_FR={'ibmsoultv.gn','rtb.bf'}; AFRICAN_EN={'nollyafrica.uk','afrolandtv.us'}
+AFRICAN_NAMES={'afroland nollywood':'AfroLand Nollywood','afroland african':'AfroLand African','afroland drama':'AfroLand Drama','tidpix-authentically african':'TidPix','tidpix':'TidPix'}   # English; the lists give these no id
+LOGOS={'rtb.bf':'https://i.imgur.com/BFfLV0y.png','afroland':'https://i.imgur.com/jvnkrEF.png'}
 PAID=re.compile(r'//channels\.trace\.plus/')            # Trace+ sells these, so a free link to the same channel wins
 KEPT=set('AFRICA_EN_hd AFRICA_FR_hd AYITI_hd CARIBBEAN_hd GOSPEL_FR_hd GOSPEL_ROA_hd JAMA_hd KITOKO_hd MBOA_hd MUZIKA_hd MZIKI_hd NAIJA_hd TERANGA_hd TOCA_hd TRACE_CHRISTMAS_hd TRACE_IVOIRE_hd URBAN_INTER_hd VANILLA_hd'.split())   # the ones already in the list; no others get added
 def official():
@@ -94,11 +99,16 @@ def key(s):
     return re.sub(r'\s*\((\d+[pi]|sd)\)','',s)
 def q(n):
     m=re.search(r'\((\d+)[pi]\)',n); return int(m[1]) if m else 0
+def african(e):
+    """0 for a French channel of the African films group, 1 for an English one, None for any other channel."""
+    i=e['id'].partition('@')[0].casefold()
+    return 0 if i in AFRICAN_FR else 1 if i in AFRICAN_EN or not i and key(clean(e['name'])[0]) in AFRICAN_NAMES else None
 def collect():
     # replacement links for web-page entries
-    bank=collections.defaultdict(list)
+    bank=collections.defaultdict(list); africa=[]
     for p in glob.glob(S+'repo/iptv/streams/*.m3u'):
         for e in parse(p):
+            if african(e) is not None: africa.append(e)
             if e['id'] and not why(e):
                 c,_,f=e['id'].partition('@'); st,_,cc=c.rpartition('.')
                 bank[c.lower()].append(e)
@@ -139,6 +149,10 @@ def collect():
     for L in list(bank.values()):                              # free links to Trace channels, from every service that carries them
         for e in L:
             if TRACE.match(e['name']) and not PAID.search(e['url']) and e['url'] not in seen: add('12 Music',e)
+    for e in africa:                                           # films and series made in Africa
+        k=key(clean(e['name'])[0]); r=re.search(r'\s*\(\d+[pi]\)',e['name'])
+        if not e['id']: e=dict(e,name=AFRICAN_NAMES[k]+(r[0] if r else ''))
+        add(AFRICAN,dict(e,logo=e['logo'] or LOGOS.get(e['id'].partition('@')[0].casefold() or k.split()[0],'')))
     M={'Nigeria':'05 Nigeria','Kenya':'07 Kenya','France':'08 France','Belgium':'09 Belgium','Switzerland':'10 Switzerland','Music (EN)':'12 Music',
      'News':'16 News','News (AR)':'17 News (Arabic)','News (ES)':'18 News (Spanish)','Business':'19 Business','Weather':'20 Weather','Documentaries (EN)':'21 Documentaries','Documentaries (AR)':'21 Documentaries',
      'VOD Movies (EN)':'14 Movies','VOD Italy':'World | Italy (Free streaming)','日本 / Japan':'World | Japan','Korea':'World | South Korea','Trinidad':'World | Trinidad and Tobago'}
@@ -148,6 +162,10 @@ def collect():
     for g in list(groups):                                     # Trace and Caribbean music, all in one place
         go=[e for e in groups[g] if TRACE.match(e['name']) or g=='12 Music' and ISLANDS.search(e['id'])]
         if go: groups.setdefault(TOGETHER,[]).extend(go); groups[g]=[e for e in groups[g] if e not in go]
+    for g in list(groups):                                     # and the ones other lists put elsewhere
+        go=[e for e in groups[g] if african(e) is not None]
+        for e in go: e['rank']=african(e)
+        if go and g!=AFRICAN: groups.setdefault(AFRICAN,[]).extend(go); groups[g]=[e for e in groups[g] if e not in go]
     for g in list(groups):
         if g in(usnews.GROUP,'16 News','World | USA','19 Business'):
             go=[e for e in groups[g] if usnews.name(e)]
