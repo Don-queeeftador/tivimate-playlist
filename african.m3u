@@ -50,3 +50,15 @@ https://dbrb49pjoymg4.cloudfront.net/10001/99991381/hls/477.m3u8?ads.xumo_channe
 https://demandafrica-xumo-us.amagi.tv/hls/amagi_hls_data_theafrica-demandafricaxumo/CDN/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/usqoEug.png" group-title="English",Demand Africa
 https://demandafrica-tcl.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/aESdqiB.png" group-title="English",Afriwood Blockbuster (720p)
+https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=6948095a0da03d5baa0a5415
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.imgur.com/aESdqiB.png" group-title="English",Afriwood Blockbuster (720p)
+https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=6948095a0da03d5baa0a5415&AV_CONTENT_LANGUAGE=en&AV_CONTENT_CAT=IAB1&content_channel_name=Afriwood%20Blockbuster&content_livestream=1
+#EXTINF:-1 tvg-id="" tvg-logo="https://a.jsrdn.com/hls/23181/true-african/logo_20231219_223636_67.png" group-title="English",True African (720p)
+https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=69480e70a48cf156d50d79e8
+#EXTINF:-1 tvg-id="" tvg-logo="https://a.jsrdn.com/hls/23181/true-african/logo_20231219_223636_67.png" group-title="English",True African (720p)
+https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=69480e70a48cf156d50d79e8&AV_CONTENT_LANGUAGE=en&AV_CONTENT_CAT=IAB1&content_channel_name=True%20African&content_livestream=1
+#EXTINF:-1 tvg-id="" tvg-logo="https://a.jsrdn.com/hls/23178/tidpix/logo_20240627_212727_70.png" group-title="English",TidPix-Authentically African (1080p)
+https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=6902408de61fc154e90f0ea7
+#EXTINF:-1 tvg-id="" tvg-logo="https://a.jsrdn.com/hls/23178/tidpix/logo_20240627_212727_70.png" group-title="English",TidPix-Authentically African (1080p)
+https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=6902408de61fc154e90f0ea7&AV_CONTENT_LANGUAGE=en&AV_CONTENT_CAT=IAB1&content_channel_name=TidPix-Authentically%20African&content_livestream=1
