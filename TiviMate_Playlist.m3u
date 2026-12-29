@@ -1905,12 +1905,6 @@ https://d3svnrf3rmq619.cloudfront.net/krgv-live/smil:krgv-somos.smil/playlist.m3
 https://amg00779-latv-amg00779c1-cineverse-us-1746.playouts.now.amagi.tv/playlist/amg00779-latvnetworkllc-latv-cineverseus/playlist.m3u8
 #EXTINF:-1 tvg-id="TMZ.us" tvg-logo="https://i.imgur.com/eLIe7Va.png" group-title="13 Entertainment",TMZ (1080p) [Geo-blocked]
 https://pb-ryciga1q62u8o.akamaized.net/TMZ.m3u8
-#EXTINF:-1 tvg-id="IBMSoulTV.gn" tvg-logo="https://i.imgur.com/k8QBM5W.png" group-title="14 African Movies & Series",IBM Soul TV (1080p)
-https://playtv4k.live/live/ibmsoultv/index.m3u8
-#EXTINF:-1 tvg-id="name.afrolandafrican.xx" tvg-logo="https://i.imgur.com/jvnkrEF.png" group-title="14 African Movies & Series",AfroLand African (1080p)
-https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=6075
-#EXTINF:-1 tvg-id="name.afrolanddrama.xx" tvg-logo="https://i.imgur.com/jvnkrEF.png" group-title="14 African Movies & Series",AfroLand Drama (720p)
-https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=6067
 #EXTINF:-1 tvg-id="name.afrolandnollywood.xx" tvg-logo="https://i.imgur.com/jvnkrEF.png" group-title="14 African Movies & Series",AfroLand Nollywood (720p)
 https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=6076
 #EXTINF:-1 tvg-id="AfroLandTV.us" tvg-logo="https://i.imgur.com/jvnkrEF.png" group-title="14 African Movies & Series",AfroLandTV (1080p)

@@ -66,8 +66,8 @@ MUSIC=re.compile(r'^(music|musique)',re.I)
 TRACE=re.compile(r'^trace\b',re.I); ISLANDS=re.compile(r'\.(mq|gp|gf|ht|tt|jm|sx|cw|lc|bb|dm|gd|bs)(@|$)',re.I); TOGETHER='12 Music - Trace and Caribbean'
 # Channels that show films and series made in Africa, all in one group. French ones go first. To add one, put its id or name here.
 AFRICAN='14 African Movies & Series'
-AFRICAN_FR={'ibmsoultv.gn','rtb.bf'}; AFRICAN_EN={'nollyafrica.uk','afrolandtv.us'}
-AFRICAN_NAMES={'afroland nollywood':'AfroLand Nollywood','afroland african':'AfroLand African','afroland drama':'AfroLand Drama','tidpix-authentically african':'TidPix','tidpix':'TidPix'}   # English; the lists give these no id
+AFRICAN_FR={'rtb.bf'}; AFRICAN_EN={'nollyafrica.uk','afrolandtv.us'}
+AFRICAN_NAMES={'afroland nollywood':'AfroLand Nollywood','tidpix-authentically african':'TidPix','tidpix':'TidPix'}   # English; the lists give these no id
 LOGOS={'rtb.bf':'https://i.imgur.com/BFfLV0y.png','afroland':'https://i.imgur.com/jvnkrEF.png'}
 PAID=re.compile(r'//channels\.trace\.plus/')            # Trace+ sells these, so a free link to the same channel wins
 KEPT=set('AFRICA_EN_hd AFRICA_FR_hd AYITI_hd CARIBBEAN_hd GOSPEL_FR_hd GOSPEL_ROA_hd JAMA_hd KITOKO_hd MBOA_hd MUZIKA_hd MZIKI_hd NAIJA_hd TERANGA_hd TOCA_hd TRACE_CHRISTMAS_hd TRACE_IVOIRE_hd URBAN_INTER_hd VANILLA_hd'.split())   # the ones already in the list; no others get added
@@ -82,8 +82,10 @@ def official():
                 if kind and not c.get('license_url'):
                     yield kind,dict(name=ALSO.get(name,name),id='',logo=c.get('logo') or '',group='',ua='',ref='',url=f'https://jmp2.uk/{slug}-{i}.m3u8')
 drop=collections.Counter(); dropped=[]
+NOTWANTED={'ibmsoultv.gn','ibm soul tv'}                   # channels you had taken out, by id or name; they stay out of every group
 def why(e):
     u=e['url']
+    if e['id'].partition('@')[0].casefold() in NOTWANTED or key(clean(e['name'])[0]) in NOTWANTED: return 'taken out on request'
     if not re.match(r'^(https?|rtmp|rtsp)://',u): return 'no usable stream link'
     if PAGE.match(u): return 'YouTube/Twitch/Dailymotion web page'
     if SHADY.search(u): return 'proxied re-stream'
