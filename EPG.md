@@ -1,6 +1,6 @@
-# TV guide, 2026-12-29 05:55 UTC
+# TV guide, 2026-12-29 06:10 UTC
 
-**1085 of 1509 channels have a TV guide.** The rest have no schedule in any of the free guides checked, so they show a short channel description instead.
+**1084 of 1506 channels have a TV guide.** The rest have no schedule in any of the free guides checked, so they show a short channel description instead.
 
 | Group | With guide | Without |
 |---|---|---|
@@ -18,14 +18,14 @@
 | 12 Music | 83 | 123 |
 | 12 Music - Trace and Caribbean | 14 | 22 |
 | 13 Entertainment | 180 | 88 |
-| 14 African Movies & Series | 2 | 5 |
+| 14 African Movies & Series | 2 | 2 |
 | 14 Movies | 134 | 22 |
 | 15 Series | 205 | 9 |
 | 16 News | 3 | 3 |
 | 16 News - US | 30 | 0 |
 | 18 News (Spanish) | 2 | 1 |
 | 19 Business | 1 | 1 |
-| 20 Weather | 2 | 1 |
+| 20 Weather | 1 | 2 |
 | 21 Documentaries | 0 | 1 |
 | 22 Anime | 8 | 0 |
 | 23 Animation | 16 | 7 |
@@ -64,7 +64,7 @@
 
 **13 Entertainment:** 30A Georgia Hollywood Review (720p); 30A Sidewalks (720p); 30A Television Channel (720p); Absolute Reality by WE TV (1080p); ANT1 Cyprus (1080p); Antena 21 HD (1080p); Bonches Latinos TV (720p); Buena TV (1080p); CG Entertainment (720p); Chandel TV (720p); Circle (1080p); Ciudades del Ocio TV (720p); Colosal TV (1080p); Dejate de Historias TV; eldo.TV (1080p); EVI TV (720p); Extra ProNews (576p); FORT TV (480p); GalaxiATeVe (360p); GikTVMX (720p); Girasol TV (1080i); GlobalWorldTV (720p); Gold TV (576p); Island Luck TV (720p); K-Content by CJ ENM (1080p); KMCT-TV 39.1; KNino (1080p); La Potente Radio TV; MaLive (1080p); Maxivision TV (720p); Merit Street (1080p); Metro TV (Honduras) (720p); MHZ (720p); PSN (288p); Quantum (1080p); RadioToppers (720p); RSV Honduras (720p); Salto 1 (720p); SAS TV (720p); SolTV (Equatorial Guinea) (720p); Star Channel International (720p); Super Cable; Super7FM; Tele Boston (480p); TeleMIX (720p); Telemundo Corpus Christi (720p); Teleplay Sureste (720p); Television Caribe (1080p); TVS Flashback Network (360p); TVS Vintage Network (360p); Univers TV (720p); VB Media TV (1080p); Vergina TV (1080p); WTV Canal 20 (1080p); WWON-TV Channel 48; XPTV2 (720p); Young Hollywood (720p); YTA TV (720p); ¡OPA! (720p); Alegre TV RD (720p) [Not 24/7]; Atlantic TV [Not 24/7]; Bellavision (1080p) [Not 24/7]; Bonce TV (480p) [Not 24/7]; COCO TV (1080p) [Not 24/7]; EDN TV (1080p) [Not 24/7]; Gi Television (720p) [Not 24/7]; HTV Live (1080p) [Not 24/7]; IERTBCS Canal 8.2 (1080p) [Not 24/7]; Magic PowerRadio (288p) [Not 24/7]; MCN6 Main Channel (1080p) [Not 24/7]; Nitida TV (720p) [Not 24/7]; Nos Isla TV (1080p) [Not 24/7]; Pronems TV (1080p) [Not 24/7]; R&E TV (480p) [Not 24/7]; TeleMas (720p) [Not 24/7]; Telemax (Dominican Republic) (1080p) [Not 24/7]; TL+ Santa Ana (1080p) [Not 24/7]; Turismo HD (720p) [Not 24/7]; TV Canal Sur (720p) [Not 24/7]; TVCARiB Latino (720p) [Not 24/7]; TVS (Dominican Republic) (540p) [Not 24/7]; Vision NDV (720p) [Not 24/7]; Yunavision (720p) [Not 24/7]; Adult Swim Channel 5 (1080p) [Geo-blocked]; Adult Swim Infomercials (1080p) [Geo-blocked]; Adult Swim Last Stream On The Left (1080p) [Geo-blocked]; Adult Swim Metalocalypse (1080p) [Geo-blocked]; KRGV-TV 5.2 (720p) [Geo-blocked]
 
-**14 African Movies & Series:** IBM Soul TV (1080p); AfroLand African (1080p); AfroLand Drama (720p); AfroLand Nollywood (720p); RTB (360p) [Not 24/7]
+**14 African Movies & Series:** AfroLand Nollywood (720p); RTB (360p) [Not 24/7]
 
 **14 Movies:** 30A TV Classic Movies (720p); ABN Bible Movies Channel (720p); Action Hollywood Movies; Alfa Dramas (720p); American Horrors (480p); ARTFLIX Movie Classics (720p); Aurora Media Films (720p); AVI Rewind (1080p); AXN Crime; EBS Cinema (720p); FMH Movies (1080p); Groovy TV (360p); Kuriakos Cine (1080p); Lollywood HD TV; Mega Cine TV (1080p); NOST (720p); Pluto TV Documentaries; Sony Movies (United States) (720p); Star Action (720p); Whiplash Cinema (480p); Boreal (720p) [Not 24/7]; wedotv Movies UK (1080p) [Geo-blocked]
 
@@ -76,7 +76,7 @@
 
 **19 Business:** Moconomy
 
-**20 Weather:** Sky News Weather [Geo-blocked]
+**20 Weather:** WeatherNation; Sky News Weather [Geo-blocked]
 
 **21 Documentaries:** Peer TV South Tyrol
 
