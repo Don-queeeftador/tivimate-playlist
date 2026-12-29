@@ -1,6 +1,6 @@
-# TV guide, 2026-12-29 07:13 UTC
+# TV guide, 2026-12-29 07:17 UTC
 
-**1052 of 1479 channels have a TV guide.** The rest have no schedule in any of the free guides checked, so they show a short channel description instead.
+**1053 of 1479 channels have a TV guide.** The rest have no schedule in any of the free guides checked, so they show a short channel description instead.
 
 | Group | With guide | Without |
 |---|---|---|
@@ -12,7 +12,7 @@
 | 06 South Africa | 5 | 8 |
 | 07 Kenya | 4 | 4 |
 | 08 France | 138 | 27 |
-| 09 Belgium | 13 | 5 |
+| 09 Belgium | 14 | 4 |
 | 10 Switzerland | 15 | 2 |
 | 11 Sports | 128 | 23 |
 | 12 Music | 82 | 122 |
@@ -52,7 +52,7 @@
 
 **08 France:** Africanews French (720p); TV Mulhouse; TV Alsace; TV Alsace International; Handicap TV; Air Connect TV; ADN TV+ (720p); Africa 24 English (1080p); Africa 24 Sport (1080p); BIP TV (720p); Brionnais TV (720p); DBM TV (1080p); Evandis Gospel TV (1080p); FashionTV Paris L'Original (1080p); FashionTV Secrets (1080p); Generations TV (576p); Gong (1080p); MDL (720p); P2M TV (720p); Qwest TV Jazz & Beyond (1080p); SciFi (720p); Sud1ere (1080p); TV3V (720p); TV7 Colmar (576p); zenith (1080p); Alpe d'Huez TV (720p) [Not 24/7]; RT France (1080p) [Geo-blocked]
 
-**09 Belgium:** ATV (Belgium) (1080p); BAM-TV (1080p); Bouke (504p); FomixTV (1080p); Fun Vision (1080p)
+**09 Belgium:** ATV (Belgium) (1080p); BAM-TV (1080p); FomixTV (1080p); Fun Vision (1080p)
 
 **10 Switzerland:** GO-TV Canale 163 (720p); RADIO DISCOunt TV (1080p)
 
