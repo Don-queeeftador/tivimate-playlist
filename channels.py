@@ -1,7 +1,7 @@
 """Collects the channel lists, cleans and sorts them. Used by update.py."""
 import re,csv,glob,gzip,json,collections,unicodedata,os,subprocess,time,urllib.request
 from urllib.parse import quote
-import regions,usnews
+import films,regions,usnews
 S=os.environ.get('SRC_DIR','src')+'/'
 OFFICIAL={'PlutoTV':('plu','us gb ca fr'),'SamsungTVPlus':('stvp','us gb ca ie au nz fr be')}
 RAW='https://raw.githubusercontent.com/'
@@ -23,6 +23,8 @@ def fetch():
         open(S+f,'wb').write(d)
     for n in OFFICIAL:                                            # channel lists of the free, ad-supported services
         open(S+n+'.json.gz','wb').write(grab(RAW+f'matthuisman/i.mjh.nz/master/{n}/.channels.json.gz'))
+    try: open(S+'lg_fr.m3u','wb').write(grab(films.LG,2))         # extra links for the French film channels; french.m3u has the usual ones
+    except OSError as x: print('LG list not available:',x)
     for n in('feeds.csv','regions.csv'):
         open(S+n,'wb').write(grab(RAW+'iptv-org/database/master/data/'+n))
     if not os.path.isdir(S+'repo/iptv'):
@@ -42,7 +44,8 @@ def parse(p):
                 ua=o.get('http-user-agent') or a.get('http-user-agent',''),ref=o.get('http-referrer') or a.get('http-referrer',''),url=l)); ex=None
     return out
 PAGE=re.compile(r'^https?://(?!cdndirector)([\w.-]*\.)?(youtube\.com|youtu\.be|twitch\.tv|dailymotion\.com|ok\.ru|citizentv\.co\.ke|standardmedia\.co\.ke|lcp\.fr|publicsenat\.fr|vk\.com|smotrim\.ru/iframe|\S+\.html?$)(/|$)',re.I)
-SHADY=re.compile(r'rundle\.tv/proxy|\.cfd[/:]|\.cfd%2F',re.I)
+SHADY=re.compile(r'rundle\.tv/proxy|\.cfd[/:]|\.cfd%2F|\bvavoo\.to|\bgeil\.to|vuvuu',re.I)
+OLDPLUTO=re.compile(r'//service-stitcher\.clusters\.pluto\.tv/.*?/channel/([0-9a-f]{24})')   # these now only play a "Pluto TV is no longer available on this device" card
 ANIME=re.compile(r"\banime|animax|aniplus|naruto|one piece|yu-?gi-?oh|dragon ball|crunchyroll|hidive|retro ?crush|\bmangas?\b|japanim|detective conan|inazuma|shin-?chan|sailor moon|\bbleach\b|hunter x|gundam|captain tsubasa|digimon|beyblade|bakugan|pok[eé]mon|toonami",re.I)
 TOONS=re.compile(r'south park|adult swim|animat|cartoon|toon|avatar|sonic tv|mr bean animated|dreamworks',re.I)
 NOTKIDS=re.compile(r'tortues|mcn6|indie beat|pinball|placid|free stuff|god stands|knowledge network|abc entertains|starz',re.I)
@@ -70,13 +73,13 @@ KEPT=set('AFRICA_EN_hd AFRICA_FR_hd AYITI_hd CARIBBEAN_hd GOSPEL_FR_hd GOSPEL_RO
 def official():
     """(group, channel) for the sports and music channels that Pluto TV and Samsung TV Plus give away in English- and French-speaking countries."""
     for n,(slug,places) in OFFICIAL.items():
-        d=json.load(gzip.open(S+n+'.json.gz'))['regions']
+        d=json.load(gzip.open(S+n+'.json.gz')); tv=d.get('headers',{}).get('user-agent','') if slug=='stvp' else ''; d=d['regions']
         for p in places.split():
             for i,c in d.get(p,{}).get('channels',{}).items():
                 name=re.sub(r'\s+',' ',c['name'].replace('’',"'")).strip()
                 kind='11 Sports' if SPORT.search(str(c.get('group'))) and not NOTSPORT.search(name) else '12 Music' if TRACE.match(name) or n=='PlutoTV' and MUSIC.match(str(c.get('group'))) else None
                 if kind and not c.get('license_url'):
-                    yield kind,dict(name=ALSO.get(name,name),id='',logo=c.get('logo') or '',group='',ua='',ref='',url=f'https://jmp2.uk/{slug}-{i}.m3u8')
+                    yield kind,dict(name=ALSO.get(name,name),id='',logo=c.get('logo') or '',group='',ua=tv,ref='',url=f'https://jmp2.uk/{slug}-{i}.m3u8')
 drop=collections.Counter(); dropped=[]
 NOTWANTED={'ibmsoultv.gn','ibm soul tv'}                   # channels you had taken out, by id or name; they stay out of every group
 def why(e):
@@ -114,9 +117,13 @@ def collect():
                 bank[c.lower()].append(e)
                 if f: bank[(st+f+'.'+cc).lower()].append(e)
     ALIAS={('08 France','africanews'):'africanewsfrench.fr',('16 News','africanews'):'africanewsenglish.fr'}
-    groups=collections.OrderedDict(); seen=set(); swapped=0
+    groups=collections.OrderedDict(); seen=set(); swapped=0; pluto={i for r in films.pluto(S).values() for i in r['channels']}
     def add(g,e,rank=1):
         nonlocal swapped
+        old=OLDPLUTO.search(e['url'])
+        if old:
+            if old[1] not in pluto: drop['old Pluto TV link']+=1; return
+            e=dict(e,url=f'https://jmp2.uk/plu-{old[1]}.m3u8')
         w=why(e)
         if w and w.startswith('YouTube') and (e['id'] or (g,key(clean(e['name'])[0])) in ALIAS):
             c=[b for b in bank.get(ALIAS.get((g,key(clean(e['name'])[0])),e['id'].partition('@')[0].lower()),[]) if b['url'] not in seen and not clean(b['name'])[1]]
@@ -131,9 +138,11 @@ def collect():
         for e in L:
             if usnews.name(e) and e['id'].lower().rpartition('.')[2][:2] in('us','uk') and e['url'] not in seen and ('jmp2.uk/plu-' not in e['url'] or e['url'].split('plu-')[1][:24] in us): add(usnews.GROUP,e)
     for n,(slug,_) in OFFICIAL.items():
-        for i,x in json.load(gzip.open(S+n+'.json.gz'))['regions']['us']['channels'].items():
-            e=dict(name=x['name'],id='',logo=x.get('logo') or '',group='',ua='',ref='',url=f'https://jmp2.uk/{slug}-{i}.m3u8',us=1)
+        d=json.load(gzip.open(S+n+'.json.gz')); tv=d.get('headers',{}).get('user-agent','') if slug=='stvp' else ''
+        for i,x in d['regions']['us']['channels'].items():
+            e=dict(name=x['name'],id='',logo=x.get('logo') or '',group='',ua=tv,ref='',url=f'https://jmp2.uk/{slug}-{i}.m3u8',us=1)
             if usnews.name(e) and not x.get('license_url') and e['url'] not in seen: add(usnews.GROUP,e)
+    for g,e in films.sources(S,parse): add(g+' | France',e)    # French films and series, from every free service
     C=[('ci','01 Ivory Coast'),('cm','02 Cameroon'),('sn','03 Senegal'),('gh','04 Ghana'),('ng','05 Nigeria'),('za','06 South Africa'),('ke','07 Kenya'),('fr','08 France'),('be','09 Belgium'),('ch','10 Switzerland')]
     G=[('sports','11 Sports'),('music','12 Music'),('entertainment','13 Entertainment'),('series','15 Series'),('movies','14 Movies')]
     for k,g in C:
@@ -170,6 +179,19 @@ def collect():
             go=[e for e in groups[g] if usnews.name(e)]
             for e in go: r=re.search(r'\s*\(\d+[pi]\)',e['name']); e['name']=usnews.name(e)+(r[0] if r else ''); e['news']=1
             if g!=usnews.GROUP: groups[usnews.GROUP].extend(go); groups[g]=[e for e in groups[g] if e not in go]
+    kinds={k:{e['id'].partition('@')[0] for e in parse(S+f'ghp_{f}.m3u') if e['id']} for k,f in((films.FILM,'movies'),(films.SERIES,'series'))}
+    for g in list(groups):                                     # film and series channels: one group per country
+        go=[]
+        for e in groups[g]:
+            i,_,f=e['id'].partition('@'); n=clean(e['name'])[0]; w=films.french(n) if e.get('fr') or i.endswith(('.fr','.be','.lu')) or f.upper() in('FR','FRANCE','FRENCH') else None
+            if e.get('fr'): to=g
+            elif w: to=w[0]+' | France'; e['fr']=w[1]
+            elif g in('08 France','09 Belgium','10 Switzerland') and not ANIME.search(n) and not films.NOTFILM.search(n): to=next((k+' | France' for k in kinds if i in kinds[k]),g); e['fr']=films.bare(n) if to!=g else None
+            elif g in kinds: to=g+' | '+films.country(e,S)
+            else: to=g
+            if to!=g: go.append((to,e))
+        for to,e in go: groups.setdefault(to,[]).append(e)
+        if go: out={id(e) for _,e in go}; groups[g]=[e for e in groups[g] if id(e) not in out]
     regions.load(S); LEFT.clear()
     for g in list(groups):
         stay=[]
@@ -179,6 +201,10 @@ def collect():
             else: e['name']=e['name'].replace(' (Germany)',''); stay.append(e)    # Pluto TV's UK, French and Spanish channels carry that label
         if stay: groups[g]=stay
         else: del groups[g]
+    first=[' | '+x for x in('France','USA','UK','Canada')]      # a channel on air in several countries is listed under the first of these
+    for g,E in groups.items():
+        if g[:9] in('14 Movies','15 Series') and ' | ' in g:
+            for e in E: e['ord']+=10**6*next((i for i,x in enumerate(first) if g.endswith(x)),len(first))
     order={id(e):i for i,e in enumerate(groups.get('08 France',[]))}
     for g,E in groups.items():
         E.sort(key=lambda e:(e['geo'] or e['pt'],e['geo'],e['rank'],order.get(id(e),0) if e['rank']==0 else 0,key(e['name']),-q(e['name'])))
@@ -194,7 +220,7 @@ def same(groups):
     for i,(g,e) in enumerate(E):
         n=e['name']; plain=re.sub(r'\s*\((\d+[pi]|SD)\)','',n).strip()
         while FEED.search(plain): plain=FEED.sub('',plain)
-        plain=re.sub(r'\s*\((?:Sweden|Germany|United States|Canada)\)?','',plain) if 'pluto' in e['url'] or 'jmp2.uk' in e['url'] else plain
+        plain=re.sub(r' (?:NO|DK|SE|CA|US|GB|UK)$','',re.sub(r'\s*\((?:Sweden|Germany|United States|Canada)\)?','',plain)) if 'pluto' in e['url'] or 'jmp2.uk' in e['url'] else plain
         k=re.sub(r'[\W_]+','',key(plain).replace('+','plus').replace('&','and')).replace('sportsstars','sportstars').replace('sportstarsaustralia','sportstars').replace('traceurbanaustralia','traceurban').replace('tracebrasil','tracebrazuca'); b=e['id'].partition('@')[0].casefold(); l=(languages(e) or ['?'])[0]
         cc=b.rpartition('.')[2] if '.' in b else ('us' if g[:2]>'10' and g[0]!='W' else g)
         ks=[('name',k,cc)]
@@ -203,7 +229,8 @@ def same(groups):
         elif '@' in e['id'] and l!='?': ks.append(('id',b,l))
         if ('pluto' in e['url'] or 'jmp2.uk' in e['url']) and k and not e.get('news'): ks.append(('service',k,l if l!='?' else 'eng'))
         m=re.match(r'(?:now|thats)(\d0s\d0s|\d0s|rock)$',k)
-        if TRACE.match(e['name']): ks.append(('trace',k))
+        if e.get('fr'): ks=[('fr',re.sub(r'[\W_]+','',films.flat(films.bare(e['fr']))))]
+        elif TRACE.match(e['name']): ks.append(('trace',k))
         if m: ks.append(('decade',m[1]))                       # one company runs these under both names
         for x in ks:
             if x in first: up[top(i)]=top(first[x])
