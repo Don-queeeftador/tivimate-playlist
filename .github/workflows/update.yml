@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['update.py', 'checker.py', 'channels.py', 'regions.py', 'collect.py', 'placeholder.py', 'usnews.py', 'films.py', 'french.m3u', 'african.m3u', '.github/workflows/update.yml']
+    paths: ['update.py', 'checker.py', 'channels.py', 'regions.py', 'collect.py', 'placeholder.py', 'usnews.py', 'films.py', 'geolock.py', 'french.m3u', 'african.m3u', '.github/workflows/update.yml']
 permissions:
   contents: read
 concurrency: playlist

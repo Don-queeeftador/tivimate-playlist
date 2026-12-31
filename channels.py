@@ -1,7 +1,7 @@
 """Collects the channel lists, cleans and sorts them. Used by update.py."""
 import re,csv,glob,gzip,json,collections,unicodedata,os,subprocess,time,urllib.request
 from urllib.parse import quote
-import films,regions,usnews
+import films,geolock,regions,usnews
 S=os.environ.get('SRC_DIR','src')+'/'
 OFFICIAL={'PlutoTV':('plu','us gb ca fr'),'SamsungTVPlus':('stvp','us gb ca ie au nz fr be')}
 RAW='https://raw.githubusercontent.com/'
@@ -179,6 +179,8 @@ def collect():
             go=[e for e in groups[g] if usnews.name(e)]
             for e in go: r=re.search(r'\s*\(\d+[pi]\)',e['name']); e['name']=usnews.name(e)+(r[0] if r else ''); e['news']=1
             if g!=usnews.GROUP: groups[usnews.GROUP].extend(go); groups[g]=[e for e in groups[g] if e not in go]
+    for g,e in geolock.more(S,parse,films.flat):               # channels that only play in one country; repeats of the ones above drop out later
+        if e['url'] not in seen: add(g,e)
     kinds={k:{e['id'].partition('@')[0] for e in parse(S+f'ghp_{f}.m3u') if e['id']} for k,f in((films.FILM,'movies'),(films.SERIES,'series'))}
     for g in list(groups):                                     # film and series channels: one group per country
         go=[]
@@ -192,13 +194,16 @@ def collect():
             if to!=g: go.append((to,e))
         for to,e in go: groups.setdefault(to,[]).append(e)
         if go: out={id(e) for _,e in go}; groups[g]=[e for e in groups[g] if id(e) not in out]
+    for g in groups:
+        if g.startswith(geolock.GROUP):
+            for e in groups[g]: e['ord']+=9000000               # a channel that is also in another group stays there
     regions.load(S); LEFT.clear()
     for g in list(groups):
         stay=[]
         for e in groups[g]:
             why_not='Not in French or English' if regions.language(g,e,languages(e),films.places(e,S)) else regions.left_out(g,e,languages(e))
             if why_not: LEFT[why_not]+=1
-            else: e['name']=e['name'].replace(' (Germany)',''); stay.append(e)    # Pluto TV's UK, French and Spanish channels carry that label
+            else: e['name']=re.sub(r'^France 24(?= \(|$)','France 24 English',e['name'].replace(' (Germany)','')) if e['id'].lower()=='france24.fr@english' else e['name'].replace(' (Germany)',''); stay.append(e)    # Pluto TV's UK, French and Spanish channels carry that label
         if stay: groups[g]=stay
         else: del groups[g]
     first=[' | '+x for x in('France','USA','UK','Canada')]      # a channel on air in several countries is listed under the first of these
@@ -223,6 +228,7 @@ def same(groups):
         plain=re.sub(r' (?:NO|DK|SE|CA|US|GB|UK)$','',re.sub(r'\s*\((?:Sweden|Germany|United States|Canada)\)?','',plain)) if 'pluto' in e['url'] or 'jmp2.uk' in e['url'] else plain
         k=re.sub(r'[\W_]+','',key(plain).replace('+','plus').replace('&','and')).replace('sportsstars','sportstars').replace('sportstarsaustralia','sportstars').replace('traceurbanaustralia','traceurban').replace('tracebrasil','tracebrazuca'); b=e['id'].partition('@')[0].casefold(); l=(languages(e) or ['?'])[0]
         cc=b.rpartition('.')[2] if '.' in b else ('us' if g[:2]>'10' and g[0]!='W' else g)
+        two=e['id'].partition('@')[2].lower(); k=re.sub(r'(english|french)$','',k)+two if two in('english','french') and b=='france24.fr' else k     # France 24 in English and in French are two channels
         ks=[('name',k,cc)]
         if (g.startswith('World | ') or g=='11 Sports') and k: ks.append(('place',k,g))
         if e.get('news'): ks=[('news',k)]
