@@ -1,21 +1,21 @@
-# TV guide, 2026-12-31 07:22 UTC
+# TV guide, 2026-12-31 07:25 UTC
 
-**872 of 1116 channels have a TV guide.** The rest have no schedule in any of the free guides checked, so they show a short channel description instead.
+**873 of 1112 channels have a TV guide.** The rest have no schedule in any of the free guides checked, so they show a short channel description instead.
 
 | Group | With guide | Without |
 |---|---|---|
 | 01 Ivory Coast | 4 | 4 |
-| 02 Cameroon | 2 | 7 |
+| 02 Cameroon | 3 | 6 |
 | 03 Senegal | 0 | 8 |
 | 04 Ghana | 0 | 5 |
-| 05 Nigeria | 2 | 27 |
+| 05 Nigeria | 3 | 26 |
 | 06 South Africa | 5 | 8 |
 | 07 Kenya | 3 | 5 |
-| 08 France | 107 | 30 |
+| 08 France | 109 | 28 |
 | 09 Belgium | 9 | 2 |
 | 10 Switzerland | 10 | 0 |
 | 11 Sports | 91 | 12 |
-| 12 Music | 72 | 27 |
+| 12 Music | 68 | 27 |
 | 12 Music - Trace and Caribbean | 13 | 23 |
 | 13 Entertainment | 101 | 28 |
 | 14 African Movies & Series | 5 | 4 |
@@ -34,7 +34,7 @@
 | 20 Weather | 2 | 1 |
 | 22 Anime | 8 | 0 |
 | 23 Animation | 15 | 7 |
-| 24 Kids | 56 | 8 |
+| 24 Kids | 57 | 7 |
 | World / Canada | 8 | 1 |
 | World / UK | 19 | 8 |
 | World / USA | 4 | 1 |
@@ -43,19 +43,19 @@
 
 **01 Ivory Coast:** Afroculture TV; Ivoire Channel (720p); RTVC (720p); NTV (Ivory Coast) (1080p) [Not 24/7]
 
-**02 Cameroon:** CAM 10 TV (720p); CRTV Sports and Entertainment SD (360p); Dream Channel (1080p); For You TV; PLEX TV (720p); Play TV (Cameroon) (720p) [Not 24/7]; Balafon TV [Geo-blocked]
+**02 Cameroon:** CAM 10 TV (720p); CRTV Sports and Entertainment SD (360p); Dream Channel (1080p); For You TV; PLEX TV (720p); Play TV (Cameroon) (720p) [Not 24/7]
 
 **03 Senegal:** Ahlou Sunnah TV; GMS TV (1080p); Louga TV (480p); A2i Music (720p) [Not 24/7]; A2i Religion (720p) [Not 24/7]; SenJeunes TV (480p) [Not 24/7]; Diaspora 24 [Geo-blocked]; Seneweb TV [Geo-blocked]
 
 **04 Ghana:** Adinkra TV (1080p); Amenuveve TV (1080p); OTV (Ghana) (720p); Pent TV (720p); TV3 (Ghana) (1080p)
 
-**05 Nigeria:** ACNN (480p); Advocate Broadcasting Network; AMusic Channel (720p); Approval TV (720p); BCS StarCross TV (576p); Bride TV (576p); Chosen TV English (360p); Coza TV (576p); Don de Dieu TV (1080p); Flame TV (576p); Galaxy TV (Nigeria) (1080p); LN247 (1080p); LoveWorld USA (720p); LoveworldSAT (1080p); Qausain TV (720p); Rapid TV (480p); Rave TV (576p); Salvation TV (Nigeria) (576p); Silverbird News 24 (1080p); Sunna TV (576p); Superscreen TV (412p); Synagogue TV (576p); Tele Regency TV (576p); TVC (Nigeria) (1080p); Waffi TV (1080p); Wazobia Max TV Nigeria (720p); Nigbati (720p) [Not 24/7]
+**05 Nigeria:** ACNN (480p); Advocate Broadcasting Network; AMusic Channel (720p); Approval TV (720p); BCS StarCross TV (576p); Bride TV (576p); Chosen TV English (360p); Coza TV (576p); Don de Dieu TV (1080p); Flame TV (576p); Galaxy TV (Nigeria) (1080p); LN247 (1080p); LoveWorld USA (720p); LoveworldSAT (1080p); Qausain TV (720p); Rapid TV (480p); Rave TV (576p); Salvation TV (Nigeria) (576p); Silverbird News 24 (1080p); Sunna TV (576p); Superscreen TV (412p); Synagogue TV (576p); Tele Regency TV (576p); Waffi TV (1080p); Wazobia Max TV Nigeria (720p); Nigbati (720p) [Not 24/7]
 
 **06 South Africa:** Homebase TV (480p); JustGospel TV (720p); LN24SA (1080p); NuView TV (360p); ROV TV (576p); TV BRICS English (1080p); BOKTV (720p) [Not 24/7]; SABC Lehae (1080p) [Geo-blocked]
 
 **07 Kenya:** Capuchin TV; Morning Cloud TV (720p); PPP TV (1080p); MERU TV (720p) [Not 24/7]; YOUNIB Media TV (720p) [Not 24/7]
 
-**08 France:** Africanews French (720p); TV Mulhouse; TV Alsace; TV Alsace International; Handicap TV; Air Connect TV; ADN TV+ (720p); Africa 24 English (1080p); Africa 24 Sport (1080p); BFM Cote d'Azur (1080p); BFM Tech & Co (1080p); BFM Var (1080p); BIP TV (720p); Brionnais TV (720p); DBM TV (1080p); Evandis Gospel TV (1080p); FashionTV Paris L'Original (1080p); FashionTV Secrets (1080p); Generations TV (576p); Gong (1080p); MDL (720p); P2M TV (720p); Qwest TV Jazz & Beyond (1080p); SciFi (720p); Sud1ere (1080p); TV3V (720p); TV7 Colmar (576p); ZikaTV (720p); Alpe d'Huez TV (720p) [Not 24/7]; RT France (1080p) [Geo-blocked]
+**08 France:** Africanews French (720p); TV Mulhouse; TV Alsace; TV Alsace International; Handicap TV; Air Connect TV; ADN TV+ (720p); Africa 24 English (1080p); Africa 24 Sport (1080p); BFM Tech & Co (1080p); BIP TV (720p); Brionnais TV (720p); DBM TV (1080p); Evandis Gospel TV (1080p); FashionTV Paris L'Original (1080p); FashionTV Secrets (1080p); Generations TV (576p); Gong (1080p); MDL (720p); P2M TV (720p); Qwest TV Jazz & Beyond (1080p); SciFi (720p); Sud1ere (1080p); TV3V (720p); TV7 Colmar (576p); ZikaTV (720p); Alpe d'Huez TV (720p) [Not 24/7]; RT France (1080p) [Geo-blocked]
 
 **09 Belgium:** BAM-TV (1080p); Fun Vision (1080p)
 
@@ -91,7 +91,7 @@
 
 **23 Animation:** Cartoon Cartoons (720p); Adult Swim Aqua Teen Hunger Force (1080p) [Geo-blocked]; Adult Swim Primal (1080p) [Not 24/7] [Geo-blocked]; Adult Swim Rick and Morty (1080p) [Geo-blocked]; Adult Swim Robot Chicken (1080p) [Geo-blocked]; Adult Swim Samurai Jack (1080p) [Geo-blocked]; Adult Swim The Venture Bros (1080p) [Geo-blocked]
 
-**24 Kids:** 3ABN Kids (720p); Christian Youth Channel CYC (1080p); Giggle Mug (576p); PBS Kids Alaska (1080p); pocket.watch (1080p); Skwad Play (1080p); TVOKids (720p); JimJam Europe (720p) [Geo-blocked]
+**24 Kids:** 3ABN Kids (720p); Christian Youth Channel CYC (1080p); Giggle Mug (576p); PBS Kids Alaska (1080p); pocket.watch (1080p); Skwad Play (1080p); TVOKids (720p)
 
 **World | Canada:** Toronto 360 TV
 
