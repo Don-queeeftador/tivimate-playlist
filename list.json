@@ -1,1262 +1,2522 @@
 [
 {
-"n": "101 LG 1: Film",
-"url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=13954&avod=1&coppa=0&td=6&custom_targeting=html5&custom_4=lg_channels_fr&player_height=720&player_width=1280&content_dist_name=lg_channels&device_os=html5&gender=not_specified&yob=0&livestream=1&custom_param_1=tv&custom_param_4=lg_channels&custom_param_5=html5&keep_scte=1",
-"t": "lg"
-},
-{
-"n": "102 LG 1: Spotlight",
-"url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=13956&avod=1&coppa=0&td=6&custom_targeting=html5&custom_4=lg_channels_fr&player_height=720&player_width=1280&content_dist_name=lg_channels&device_os=html5&gender=not_specified&yob=0&livestream=1&custom_param_1=tv&custom_param_4=lg_channels&custom_param_5=html5&keep_scte=1",
-"t": "lg"
-},
-{
-"n": "205 Sony One | HITS Action",
-"url": "https://7aa9671895264ec9a384dfed1b992171.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-817-FR-SONYONEHITSACTION-LG_FR/playlist.m3u8",
-"t": "lg"
-},
-{
-"n": "206 Sony One | HITS Com\u00e9die",
-"url": "https://5098a8b860504a3690fd2e7c0a18d68f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-818-FR-SONYONEHITSCOMDIE-LG_FR/playlist.m3u8",
-"t": "lg"
-},
-{
-"n": "210 Moviesphere By Lionsgate",
-"url": "https://amg00353-amg00353c74-lg-fr-10825.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00353-lionsgatetvfast-moviespherefrance-lgfr/playlist.m3u8",
-"t": "lg"
-},
-{
-"n": "211 No\u00ebl - Rakuten TV",
-"url": "https://family-rakuten-tv-fr.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6206-playout/master.m3u8?ads.market=fr&ads.platform=lg_channelplus&channel_id=6206&disable_subtitles=true&tenant_identifier=rtv",
-"t": "lg"
-},
-{
-"n": "212 Action Club",
+"s": 99,
+"g": "14 Movies | France",
+"n": "Action Club",
 "url": "https://amg02362-amg02362c2-amgplt0030.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg02362-amg02362c2-amgplt0030/playlist.m3u8",
-"t": "lg"
+"ua": "",
+"ref": "",
+"geo": false
 },
 {
-"n": "213 Top Action",
-"url": "https://amg01796-amg01796c22-amgplt0030.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01796-amg01796c22-amgplt0030/playlist.m3u8?coppa=0&network_name=Fast Media (Backbone)",
-"t": "lg"
+"s": 145,
+"g": "14 Movies | France",
+"n": "My Cinema Europe",
+"url": "https://op-group1-swiftservehd-1.dens.tv/h/h18/index.m3u8",
+"ua": "Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36",
+"ref": "https://www.dens.tv/",
+"geo": true
 },
 {
-"n": "215 Cine Western",
-"url": "https://amg00711-zylo-amg00711c8-lg-fr-8020.playouts.now.amagi.tv/playlist/amg00711-zylofast-cinewestern-lgfr/playlist.m3u8?ads.coppa=0",
-"t": "lg"
+"s": 146,
+"g": "01 Ivory Coast",
+"n": "7 Info (1080p)",
+"url": "https://stream.7info.net/live/7info/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
 },
 {
-"n": "216 Grjngo - Films de Western",
-"url": "https://playout.pegasus.funkechannels.de/api/v1/platforms/019fd0f7-c63a-740f-b572-31cecc032bc6/platformChannels/01a05e7b-d576-7cea-9378-b1ee7bc08d7b/master.m3u8?country=DE",
-"t": "lg"
+"s": 147,
+"g": "01 Ivory Coast",
+"n": "A12 TV",
+"url": "https://video1.getstreamhosting.com:1936/8250/8250/manifest.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
 },
 {
-"n": "223 Runtime",
-"url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=13237&avod=1&coppa=0&td=6&custom_targeting=html5&custom_4=lg_channels_fr&player_height=720&player_width=1280&content_dist_name=lg_channels&device_os=html5&gender=not_specified&yob=0&livestream=1&custom_param_1=tv&custom_param_4=lg_channels&custom_param_5=html5&keep_scte=1",
-"t": "lg"
+"s": 148,
+"g": "01 Ivory Coast",
+"n": "Afro Magic Channel",
+"url": "https://video1.getstreamhosting.com:1936/8306/8306/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
 },
 {
-"n": "225 Cine Nanar",
-"url": "https://zylo-cinenanar-lg.amagi.tv/hls/amagi_hls_data_zyloAAAAA-zylo-cinenanar-lg/CDN/master.m3u8",
-"t": "lg"
+"s": 151,
+"g": "01 Ivory Coast",
+"n": "Champion TV",
+"url": "https://stream.berosat.live/hls/champion-tv/champion-tv.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
 },
 {
-"n": "226 Emotion'L",
-"url": "https://zylo-emotional-lg.amagi.tv/hls/amagi_hls_data_zyloAAAAA-zylo-emotional-lg/CDN/master.m3u8?ads.coppa=0",
-"t": "lg"
+"s": 152,
+"g": "01 Ivory Coast",
+"n": "Exploits TV",
+"url": "https://stream.berosat.live/hls/exploits-tv/exploits-tv.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
 },
 {
-"n": "227 Scream IN",
-"url": "https://zylo-screamin-lg.amagi.tv/hls/amagi_hls_data_zyloAAAAA-zylo-screamin-lg/CDN/master.m3u8?ads.coppa=0",
-"t": "lg"
+"s": 153,
+"g": "01 Ivory Coast",
+"n": "Guide Love TV (720p)",
+"url": "https://video1.getstreamhosting.com:1936/8056/8056/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
 },
 {
-"n": "230 Top Films - Rakuten TV",
-"url": "https://top-movies-rakuten-tv-fr.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-5986-playout/master.m3u8?ads.market=fr&ads.platform=lg_channelplus&channel_id=5986&disable_subtitles=true&tenant_identifier=rtv",
-"t": "lg"
+"s": 156,
+"g": "01 Ivory Coast",
+"n": "Reflet TV (1080p)",
+"url": "https://edge-a3.evrideo.tv/8f37c9f0-fe22-44f4-b64a-76ad11730daf_1000026630_HLS/manifest.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
 },
 {
-"n": "231 Films d'Action - Rakuten TV",
-"url": "https://action-rakuten-tv-fr.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6068-playout/master.m3u8?ads.market=fr&ads.platform=lg_channelplus&channel_id=6068&disable_subtitles=true&tenant_identifier=rtv",
-"t": "lg"
+"s": 158,
+"g": "01 Ivory Coast",
+"n": "Serie Max (720p)",
+"url": "https://video1.getstreamhosting.com:1936/8330/8330/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
 },
 {
-"n": "232 Com\u00e9dies - Rakuten TV",
-"url": "https://comedy-rakuten-tv-fr.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6183-playout/master.m3u8?ads.market=fr&ads.platform=lg_channelplus&channel_id=6183&disable_subtitles=true&tenant_identifier=rtv",
-"t": "lg"
+"s": 160,
+"g": "01 Ivory Coast",
+"n": "LM TV French (720p)",
+"url": "https://video1.getstreamhosting.com:1936/8282/8282/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
 },
 {
-"n": "233 Thrillers - Rakuten TV",
-"url": "https://thriller-rakuten-tv-fr.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6479-playout/master.m3u8?ads.market=fr&ads.platform=lg_channelplus&channel_id=6479&disable_subtitles=true&tenant_identifier=rtv",
-"t": "lg"
+"s": 161,
+"g": "01 Ivory Coast",
+"n": "Novela Channel (720p)",
+"url": "https://video1.getstreamhosting.com:1936/8284/8284/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
 },
 {
-"n": "235 Films Romantiques - Rakuten TV",
-"url": "https://romance-rakuten-tv-fr.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6195-playout/master.m3u8?ads.market=fr&ads.platform=lg_channelplus&channel_id=6195&disable_subtitles=true&tenant_identifier=rtv",
-"t": "lg"
+"s": 163,
+"g": "02 Cameroon",
+"n": "ACN TV (1080p)",
+"url": "https://cdn.acnlive.net/LiveApp/streams/hold_the_line.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
 },
 {
-"n": "236 Drames - Rakuten TV",
-"url": "https://drama-rakuten-tv-fr.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6095-playout/master.m3u8?ads.market=fr&ads.platform=lg_channelplus&channel_id=6095&disable_subtitles=true&tenant_identifier=rtv",
-"t": "lg"
+"s": 164,
+"g": "02 Cameroon",
+"n": "Afrique Media (720p)",
+"url": "https://cloud.odysee.live/content/fe06b3cdc9412e359368b2455b6ea5e93856e382/master.m3u8",
+"ua": "",
+"ref": "https://odysee.com",
+"geo": false
 },
 {
-"n": "238 Allocin\u00e9",
-"url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=13924&avod=1&coppa=0&td=6&custom_targeting=html5&custom_4=lg_channels_fr&player_height=720&player_width=1280&content_dist_name=lg_channels&device_os=html5&gender=not_specified&yob=0&livestream=1&custom_param_1=tv&custom_param_4=lg_channels&custom_param_5=html5&keep_scte=1",
-"t": "lg"
+"s": 165,
+"g": "02 Cameroon",
+"n": "Afrique54 TV (720p)",
+"url": "https://video1.getstreamhosting.com:1936/8318/8318/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
 },
 {
-"n": "239 Shark TV",
-"url": "https://shark-tv-fr.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-ace-1-playout/master.m3u8?ads.market=fr&ads.platform=lg_channelplus&channel_id=1&disable_subtitles=true&tenant_identifier=ace",
-"t": "lg"
+"s": 168,
+"g": "02 Cameroon",
+"n": "CRTV (Cameroon) (1080p)",
+"url": "https://10gb1.acangroup.org:1929/crtv/crtv_all/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
 },
 {
-"n": "240 Nolly Africa",
-"url": "https://amg02784-amg02784c2-amgplt0030.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg02784-amg02784c2-amgplt0030/playlist.m3u8?ads.coppa=0",
-"t": "lg"
+"s": 173,
+"g": "02 Cameroon",
+"n": "Kemet TV",
+"url": "https://kemettv.cm/memfs/4e7fb105-9f92-4e8d-a7cd-09923f17a577.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
 },
 {
-"n": "303 BBC Drama",
-"url": "https://amg00793-amg00793c42-lg-fr-7739.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcdramafrance-lgfr/playlist.m3u8?ads.coppa=0",
-"t": "lg"
+"s": 174,
+"g": "02 Cameroon",
+"n": "Laura Dave Media TV (720p)",
+"url": "https://streaming.lauradavemedia.com/ldm/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
 },
 {
-"n": "306 Ma sorci\u00e8re bien-aim\u00e9e",
-"url": "https://9b09ae8d65e3455c91f7080a7964d62f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1755-FR-MASORCIEREBIENAIMEE-LG_FR/playlist.m3u8",
-"t": "lg"
+"s": 175,
+"g": "02 Cameroon",
+"n": "My Righteous TV",
+"url": "https://live20.bozztv.com/ssh101/ssh101/myrighteous/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
 },
 {
-"n": "307 Sony One | Favoris",
-"url": "https://7b4ff8b3350f4715a08d250f90eb3d06.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-820-FR-SONYONEFAVORIS-LG_FR/playlist.m3u8",
-"t": "lg"
+"s": 176,
+"g": "02 Cameroon",
+"n": "Panafrican Media TV (480p)",
+"url": "https://live20.bozztv.com/giatv/giatv-pmtv/pmtv/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
 },
 {
-"n": "308 Blacklist",
-"url": "https://b19390f9a474443b84f8711abab6d17e.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-822-FR-SONYONETHEBLACKLIST-LG_FR/playlist.m3u8",
-"t": "lg"
+"s": 178,
+"g": "02 Cameroon",
+"n": "TR24 Television (720p)",
+"url": "https://stream.it-innov.com/tr24/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
 },
 {
-"n": "310 FilmRise S\u00e9rie Populaire",
-"url": "https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99992204&ads.xumo_streamId=99992204&ads.channelId=99992204&ads.inventory_router_id=377&ads.csid=lgchannels_fr_filmrisefreeseriepopulaire_ssai&ads.channelName=FilmRiseFrench&ads.xumo_contentName=FilmRiseFrench&ads.xumo_contentId=2069&ads.xumo_providerName=FilmRiseFrench&ads.xumo_providerId=2069&ads.content_category=IAB1-5&ads.content_genre=Entertainment,Drama,GD&ads.content_language=en&ads.content_rating=tv-g&ads.coppa=0&ads._fw_content_genre=Entertainment,Drama,GD&aws.brightLineAdSignalingEnabled=true",
-"t": "lg"
+"s": 179,
+"g": "02 Cameroon",
+"n": "My TV Channel (720p)",
+"url": "http://connectiktv.ddns.net:5000/mytvchannel/@mytvchannel/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
 },
 {
-"n": "311 FilmRise Binge Watch",
-"url": "https://d29h829bjuxghm.cloudfront.net/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99992205&ads.xumo_streamId=99992205&ads.channelId=99992205&ads.inventory_router_id=377&ads.csid=lgchannels_fr_filmrisebingewatchfrance_ssai&ads.channelName=FilmRiseFrench&ads.xumo_contentName=FilmRiseFrench&ads.xumo_contentId=2069&ads.xumo_providerName=FilmRiseFrench&ads.xumo_providerId=2069&ads.content_category=IAB1-5&ads.content_genre=Entertainment,Drama,GD&ads.content_language=en&ads.content_rating=tv-g&ads.coppa=0&ads._fw_content_genre=Entertainment,Drama,GD&aws.brightLineAdSignalingEnabled=true",
-"t": "lg"
+"s": 185,
+"g": "03 Senegal",
+"n": "TeleMusik Senegal (720p)",
+"url": "https://58c04fb1d143f.streamlock.net/rezopropartner_1_live/rezopropartner_1_live/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
 },
 {
-"n": "314 Les D\u00e9tectives",
-"url": "https://ec6ea454.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZnJfTGVzRGV0ZWN0aXZlc19ITFM/playlist.m3u8",
-"t": "lg"
+"s": 187,
+"g": "03 Senegal",
+"n": "A2i Naija (720p)",
+"url": "https://stream.sen-gt.com/A2iNaija/myStream/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
 },
 {
-"n": "315 Crime - Rakuten TV",
-"url": "https://crime-rakuten-tv-fr.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6214-playout/master.m3u8?ads.market=fr&ads.platform=lg_channelplus&channel_id=6214&disable_subtitles=true&tenant_identifier=rtv",
-"t": "lg"
+"s": 189,
+"g": "03 Senegal",
+"n": "Amani TV (1080p)",
+"url": "https://goccn.cloud/hls/amanitv/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
 },
 {
-"n": "317 12 Monkeys",
-"url": "https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99994450&ads.xumo_streamId=99994450&ads.channelId=99994450&ads.ad_tag_id=154587&ads.csid=lgchannels_fr_nbcu12monkeys_ssai&ads.channelName=NBCUFR&ads.xumo_contentName=NBCUFR&ads.xumo_contentId=4355&ads.xumo_providerName=NBCUFR&ads.xumo_providerId=4355&ads.content_category=IAB1-7&ads.content_genre=Entertainment,GD&ads.content_language=fr&ads.content_rating=tv-14&ads.coppa=0&ads.livestream=0&ads.prodq=1&aws.brightLineAdSignalingEnabled=true",
-"t": "lg"
+"s": 190,
+"g": "03 Senegal",
+"n": "Chabiba TV (360p)",
+"url": "https://endour.net/hls/RUgLAPCbPdF5oPSTX2Hvl/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
 },
 {
-"n": "318 Topsci_FI",
-"url": "https://amg01796-amg01796c15-amgplt0030.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01796-amg01796c15-amgplt0030/playlist.m3u8?channel_name=REPLACE_ME&ads.coppa=0&network_name=REPLACE_ME",
-"t": "lg"
+"s": 191,
+"g": "03 Senegal",
+"n": "CNM TV (720p)",
+"url": "https://stream.sen-gt.com/cnmtv/myStream/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
 },
 {
-"n": "325 Fr\u00e9quence Novelas",
-"url": "https://amg00711-zylo-amg00711c4-lg-fr-8104.playouts.now.amagi.tv/playlist/amg00711-zylofast-frequencenovelas-lgfr/playlist.m3u8?ads.coppa=0",
-"t": "lg"
+"s": 192,
+"g": "03 Senegal",
+"n": "One Nation TV (720p)",
+"url": "https://endour.net/hls/One_nationtv/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
 },
 {
-"n": "331 Un Villages Francais",
-"url": "https://amg00654-itv-amg00654c17-lg-fr-2688.playouts.now.amagi.tv/playlist/amg00654-itvstudiosfast-unvillagesfrancaislg-lgfr/playlist.m3u8",
-"t": "lg"
+"s": 194,
+"g": "03 Senegal",
+"n": "SunuLabel TV (480p)",
+"url": "https://live3.acangroup.org:1929/publiclive/sunulabel/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
 },
 {
-"n": "390 soap",
-"url": "https://9ea63ba4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZnJfU29hcEZSRU5DSF9ITFM/playlist.m3u8",
-"t": "lg"
+"s": 199,
+"g": "04 Ghana",
+"n": "AP TV (720p)",
+"url": "https://59nyqg8elwap-hls-live.5centscdn.com/APTV/85c20905211659d143febd7c32592ee0.sdp/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
 },
 {
-"n": "853 H2O & Friends",
-"url": "https://amg00771-amg00771c22-amgplt0030.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg00771-amg00771c22-amgplt0030/playlist.m3u8?ads.coppa=0",
-"t": "lg"
+"s": 200,
+"g": "04 Ghana",
+"n": "GTV (Ghana) (540p)",
+"url": "https://g2qd3exjy7an-hls-live.5centscdn.com/gtvghana/ghanaweb.stream/playlist.m3u8",
+"ua": "",
+"ref": "https://liveghanatv.com/",
+"geo": false
 },
 {
-"n": "FilmRise Binge Watch France (720p)",
-"url": "https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883021",
-"t": "fr_rakuten"
+"s": 201,
+"g": "04 Ghana",
+"n": "Hope Channel Ghana (480p)",
+"url": "https://videodelivery.net/dfbdca87f2a6291aa4fdc8fe3290769b/manifest/video.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
 },
 {
-"n": "FilmRise DeGrassi la nouvelle g\u00e9n\u00e9ration (720p)",
-"url": "https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883113",
-"t": "fr_rakuten"
+"s": 202,
+"g": "04 Ghana",
+"n": "Hope4Life TV (720p)",
+"url": "http://144.217.14.88/hls/hope4life.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
 },
 {
-"n": "FilmRise Les Routes du Paradis (720p)",
-"url": "https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883083",
-"t": "fr_rakuten"
+"s": 203,
+"g": "04 Ghana",
+"n": "Lixdof TV (720p)",
+"url": "https://2nbyjq47d53k-hls-live.5centscdn.com/Lixdofmultimedia/f55247a8bae691deb0ae56982af2d6bf.sdp/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
 },
 {
-"n": "FilmRise S\u00e9ries France (720p)",
-"url": "https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883033",
-"t": "fr_rakuten"
+"s": 204,
+"g": "04 Ghana",
+"n": "MOGPA TV",
+"url": "https://bk7l2r2nyx53-hls-live.5centscdn.com/ablazetv/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
 },
 {
-"n": "FilmRise Z Nation France (720p)",
-"url": "https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883103",
-"t": "fr_rakuten"
+"s": 205,
+"g": "04 Ghana",
+"n": "MOGPA TV Plus",
+"url": "https://bk7l2r2nyx53-hls-live.5centscdn.com/mogpatvplus/2567a5ec9705eb7ac2c984033e06189d.sdp/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
 },
 {
-"n": "Homicide la cha\u00eene du fait divers (1080p)",
-"url": "https://rakutenaa-fastmedia-homicide-rakuten-pw6g3.amagi.tv/playlist/rakutenAA-fastmedia-homicide-rakuten/playlist.m3u8",
-"t": "fr_rakuten"
+"s": 208,
+"g": "04 Ghana",
+"n": "Resurrection TV (720p)",
+"url": "https://1681360479.rsc.cdn77.org/1681360479/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
 },
 {
-"n": "ITV Un Village Fran\u00e7ais (1080p)",
-"url": "https://amg00654-itv-amg00654c32-rakuten-fr-6134.playouts.now.amagi.tv/playlist/amg00654-itvstudiosfast-unvillagesfrancais-rakutenfr/playlist.m3u8",
-"t": "fr_rakuten"
+"s": 212,
+"g": "05 Nigeria",
+"n": "AMusic Channel (720p)",
+"url": "http://mn-nl.mncdn.com/amusictv/amusicsrt.stream/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
 },
 {
-"n": "MyTime Movie Network France (1080p)",
-"url": "https://mytimemoviefrance-rakuten.amagi.tv/playlist.m3u8",
-"t": "fr_rakuten"
+"s": 216,
+"g": "05 Nigeria",
+"n": "Channels 24",
+"url": "https://live20.bozztv.com/dvrfl06/astv/astv-channel24africa/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
 },
 {
-"n": "Televisa Telenovela Channel (720p)",
-"url": "https://televisa-telenovelas-3-eu.rakuten.wurl.tv/playlist.m3u8",
-"t": "fr_rakuten"
+"s": 217,
+"g": "05 Nigeria",
+"n": "Channels TV",
+"url": "https://cs2.push2stream.com/CHANNELSTV-DVR/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
 },
 {
-"n": "Zylo Cin\u00e9 Nanar (1080p)",
-"url": "https://zylo-cinenanar-rakuten.amagi.tv/playlist.m3u8",
-"t": "fr_rakuten"
+"s": 219,
+"g": "05 Nigeria",
+"n": "cLoveworld TV (480p)",
+"url": "https://live-hls-5rxy.livepush.io/live_cdn/em_LJ5aZjqp0LdiQ/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
 },
 {
-"n": "Zylo Cin\u00e9 Western (1080p)",
-"url": "https://amg00711-zylo-amg00711c8-rakuten-uk-2686.playouts.now.amagi.tv/playlist/amg00711-zylofast-cinewestern-rakutenuk/playlist.m3u8",
-"t": "fr_rakuten"
+"s": 223,
+"g": "05 Nigeria",
+"n": "Fortis TV",
+"url": "https://stream.fortistv.com/hls/fortis-news/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
 },
 {
-"n": "Zylo Emotion' L (1080p)",
-"url": "https://rakutenaa-zylo-emotional-rakuten-r1zkm.amagi.tv/playlist/rakutenAA-zylo-emotional-rakuten/playlist.m3u8",
-"t": "fr_rakuten"
+"s": 225,
+"g": "05 Nigeria",
+"n": "HMTV (Nigeria) (720p)",
+"url": "https://customer-yzxu6n447dx2x45h.cloudflarestream.com/f255a1e5ef17a8277e15e5f409951e98/manifest/video.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
 },
 {
-"n": "Zylo Fr\u00e9quence Novelas (1080p)",
-"url": "https://d20oth1416y9a1.cloudfront.net/playlist/amg00711-zylofast-frequencenovelas-rakutenus/playlist.m3u8",
-"t": "fr_rakuten"
+"s": 226,
+"g": "05 Nigeria",
+"n": "Kingsview TV (1080p)",
+"url": "https://j78dp6reyq5r-hls-live.5centscdn.com/4896_push_1963_001/00cb1f2e4ff89048f2e77e26940c00e6.sdp/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
 },
 {
-"n": "Zylo Into Crime (1080p)",
-"url": "https://amg00711-zylo-amg00711c10-rakuten-fr-6731.playouts.now.amagi.tv/playlist.m3u8",
-"t": "fr_rakuten"
+"s": 227,
+"g": "05 Nigeria",
+"n": "LN247 (1080p)",
+"url": "https://go5lmb6oyawb-hls-live.5centscdn.com/station/3dfd3752af3d7aec5c53992c2da3a316.sdp/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
 },
 {
-"n": "Zylo ScreamIN (1080p)",
-"url": "https://rakutenaa-zylo-screamin-rakuten-p11ej.amagi.tv/playlist/rakutenAA-zylo-screamin-rakuten/playlist.m3u8",
-"t": "fr_rakuten"
+"s": 230,
+"g": "05 Nigeria",
+"n": "Master's TV (720p)",
+"url": "https://mn-nl.mncdn.com/commectv_live/masterstv/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
 },
 {
-"n": "Mytime Movies (1080p)",
-"url": "https://mytimefrance-rakuten-samsung.amagi.tv/playlist.m3u8",
-"t": "fr_samsung"
+"s": 231,
+"g": "05 Nigeria",
+"n": "New Vision TV (360p)",
+"url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_027/Stream/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
 },
 {
-"n": "Zee One Fran\u00e7ais (720p)",
-"url": "https://7689426c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1mcl9aZWVNYWdpY19ITFM/playlist.m3u8",
-"t": "fr_samsung"
+"s": 233,
+"g": "05 Nigeria",
+"n": "Ogun State TV (576p)",
+"url": "https://hls-live-media-gc.cdn01.net/mpegts/232076_1278310/gNLf8P8wQsQG5Xo6J_cBuA/1796195571/media_mpegts_0.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
 },
 {
+"s": 234,
+"g": "05 Nigeria",
+"n": "OSBC TV (480p)",
+"url": "https://cloud.odysee.live/content/0edfb4b7fb52d2d5ae30e052ce6b61d376fcd662/master.m3u8",
+"ua": "",
+"ref": "https://odysee.com/",
+"geo": false
+},
+{
+"s": 235,
+"g": "05 Nigeria",
+"n": "Phenomenal Life TV (1080p)",
+"url": "https://5be80bd118c27.streamlock.net:433/phenomenaltv/phenomenal/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 241,
+"g": "05 Nigeria",
+"n": "Soundcity TV",
+"url": "https://cs2.push2stream.com/SOUNDCITY/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 247,
+"g": "05 Nigeria",
+"n": "UTV Africa (720p)",
+"url": "https://oqgdro3xd4rm-hls-live.5centscdn.com/tfmediacastlivestreamUTV/8f263182c36c7e5c56a986bf770091e3.sdp/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 250,
+"g": "05 Nigeria",
+"n": "Wazobia Max TV Port-Harcourt (720p)",
+"url": "https://wazobia.live:8333/channel/wmaxph.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 251,
+"g": "05 Nigeria",
+"n": "Whole Word TV (720p)",
+"url": "https://mn-nl.mncdn.com/wholewordtv/wholewordtv/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 252,
+"g": "05 Nigeria",
+"n": "Yobe TV (720p)",
+"url": "https://oqgdro3xd4rm-hls-live.5centscdn.com/tfmediacastlivestream24/60414fd886a863e5851f4559fb86e7f6.sdp/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 253,
+"g": "05 Nigeria",
+"n": "Caught-Up TV (480p)",
+"url": "https://webstreaming-3.viewmedia.tv/web_031/Stream/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 254,
+"g": "05 Nigeria",
+"n": "Dunamis TV (576p)",
+"url": "https://atechgroupuk.site/DTV.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 255,
+"g": "05 Nigeria",
+"n": "Foursquare TV (360p)",
+"url": "https://webstreaming-3.viewmedia.tv/web_033/Stream/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 257,
+"g": "05 Nigeria",
+"n": "More Grace TV (410p)",
+"url": "https://atechgroupuk.site/ETV.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 259,
+"g": "05 Nigeria",
+"n": "NTA International (576p)",
+"url": "https://api.visionip.tv/live/ASHTTP/visiontvuk-entertainment-ntai-hsslive-25f-4x3-MB/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 260,
+"g": "05 Nigeria",
+"n": "Plus TV Africa (720p)",
+"url": "https://5c0740dba62b3.streamlock.net/plustv/myStream/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 261,
+"g": "05 Nigeria",
+"n": "Quest TV (240p)",
+"url": "https://media2.streambrothers.com:19360/8028/8028.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 262,
+"g": "05 Nigeria",
+"n": "TV-WEST (720p)",
+"url": "https://tv-west.lg.mncdn.com/tv_west/tv_west.stream/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 263,
+"g": "05 Nigeria",
+"n": "Wap TV (720p)",
+"url": "https://newproxy3.vidivu.tv/waptv/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 266,
+"g": "06 South Africa",
+"n": "Crime and Evidence (720p)",
+"url": "https://afxporigin.telemedia.co.za/afxp/abr_crimeandevidence/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 267,
+"g": "06 South Africa",
+"n": "GNF TV (576p)",
+"url": "https://oqgdrb8my4rm-hls-live.5centscdn.com/GNF02/bcea197d8b00f79cb716c6288a861000.sdp/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 274,
+"g": "06 South Africa",
+"n": "Trigger",
+"url": "https://origin2.afxp.telemedia.co.za/abr/trigger/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 278,
+"g": "06 South Africa",
+"n": "RLW TV (576p)",
+"url": "https://webstreaming-8.viewmedia.tv/web_119/Stream/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 279,
+"g": "06 South Africa",
+"n": "Seraphim TV",
+"url": "https://restream.churchtv247.co.za/Apostle/Hggc@24/1.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 280,
+"g": "06 South Africa",
+"n": "SABC 1 (720p)",
+"url": "https://sabconeta.cdn.mangomolo.com/sabc1/smil:sabc1.stream.smil/master.m3u8",
+"ua": "",
+"ref": "",
+"geo": true
+},
+{
+"s": 281,
+"g": "06 South Africa",
+"n": "SABC 2",
+"url": "https://sabctwota.cdn.mangomolo.com/sabc2/smil:sabc2.stream.smil/master.m3u8",
+"ua": "",
+"ref": "",
+"geo": true
+},
+{
+"s": 282,
+"g": "06 South Africa",
+"n": "SABC 3 (576i)",
+"url": "https://sabctreta.cdn.mangomolo.com/sabc3/smil:sabc3.stream.smil/master.m3u8",
+"ua": "",
+"ref": "",
+"geo": true
+},
+{
+"s": 286,
+"g": "07 Kenya",
+"n": "Aviation TV (480p)",
+"url": "http://streamer02.nbo1.angani.co:1935/aviationtv/myStream/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 288,
+"g": "07 Kenya",
+"n": "Great Commission TV",
+"url": "https://stream-server9-jupiter.muxlive.com/hls/gctvghana/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 291,
+"g": "07 Kenya",
+"n": "Kameme TV (1080p)",
+"url": "https://kamemetv.co.ke/hls/ktv.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 292,
+"g": "07 Kenya",
+"n": "MOF TV",
+"url": "https://goliveafrica.media:9998/live/6425a6efa15c8/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 295,
+"g": "07 Kenya",
+"n": "3 Stones TV (240p)",
+"url": "https://goliveafrica.media:9998/live/64d21e682fd26/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 296,
+"g": "07 Kenya",
+"n": "BTL TV (Kenya) (720p)",
+"url": "https://goliveafrica.media:9998/live/638da5440743c/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 297,
+"g": "07 Kenya",
+"n": "Clergy TV (720p)",
+"url": "https://goliveafrica.media:9998/live/650452cf2ddb2/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 298,
+"g": "07 Kenya",
+"n": "CMTv Kenya (576p)",
+"url": "https://goliveafrica.media:9998/live/64ede813cfe1a/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 299,
+"g": "07 Kenya",
+"n": "EBN TV (720p)",
+"url": "https://goliveafrica.media:9998/live/65d8475d1e6cb/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 300,
+"g": "07 Kenya",
+"n": "Elevate TV (720p)",
+"url": "https://goliveafrica.media:9998/live/64a98a7eac12a/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 301,
+"g": "07 Kenya",
+"n": "GBS TV (720p)",
+"url": "https://goliveafrica.media:9998/live/647460ac1ddd6/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 302,
+"g": "07 Kenya",
+"n": "GTN TV (1080p)",
+"url": "https://goliveafrica.media:9998/live/644e07abdc1d3/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 303,
+"g": "07 Kenya",
+"n": "Heaven Bound TV (480p)",
+"url": "https://goliveafrica.media:9998/live/62580b337c021/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 304,
+"g": "07 Kenya",
+"n": "HLC TV (480p)",
+"url": "https://goliveafrica.media:9998/live/627d06e001aaf/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 305,
+"g": "07 Kenya",
+"n": "ICTV (480p)",
+"url": "https://goliveafrica.media:9998/live/659a7f33bed3f/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 306,
+"g": "07 Kenya",
+"n": "JCM TV (720p)",
+"url": "https://goliveafrica.media:9998/live/646c92d07b16c/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 307,
+"g": "07 Kenya",
+"n": "Kass TV (720p)",
+"url": "https://goliveafrica.media:9998/live/62f643cdca8cf/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 308,
+"g": "07 Kenya",
+"n": "Lolwe TV (576p)",
+"url": "https://goliveafrica.media:9998/live/62580e144eb43/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 309,
+"g": "07 Kenya",
+"n": "Mashariki TV (720p)",
+"url": "https://goliveafrica.media:9998/live/634adc0806f2b/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 311,
+"g": "07 Kenya",
+"n": "Nice TV Kenya (720p)",
+"url": "https://goliveafrica.media:9998/live/64ada04aa7678/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 312,
+"g": "07 Kenya",
+"n": "Njata TV (576p)",
+"url": "https://goliveafrica.media:9998/live/625816e585a2b/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 313,
+"g": "07 Kenya",
+"n": "Pillar TV (720p)",
+"url": "https://goliveafrica.media:9998/live/627e198474bd1/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 314,
+"g": "07 Kenya",
+"n": "Raia TV (720p)",
+"url": "https://goliveafrica.media:9998/live/64873b6222c93/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 315,
+"g": "07 Kenya",
+"n": "Urejesho TV Africa (360p)",
+"url": "https://goliveafrica.media:9998/live/64a26e4dd21a3/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 316,
+"g": "07 Kenya",
+"n": "UTV (Kenya) (240p)",
+"url": "https://goliveafrica.media:9998/live/62580d78ac508/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 325,
+"g": "08 France",
+"n": "CGTN Fran\u00e7ais",
+"url": "https://news.cgtn.com/resource/live/french/cgtn-f.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 337,
+"g": "08 France",
+"n": "TV5 Monde Info",
+"url": "https://ott.tv5monde.com/Content/HLS/Live/channel(info)/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 337,
+"g": "08 France",
+"n": "TV5Monde Info (1080p)",
+"url": "http://91.235.255.32:8001/1:0:1:2CA:14B4:13E:820000:0:0:0",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 338,
+"g": "08 France",
+"n": "TV5 Monde FBS",
+"url": "https://ott.tv5monde.com/Content/HLS/Live/channel(fbs)/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 339,
+"g": "08 France",
+"n": "TV5 Monde Europe",
+"url": "https://ott.tv5monde.com/Content/HLS/Live/channel(europe)/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 347,
+"g": "08 France",
+"n": "RMC Life (ex-Ch\u00e9rie 25)",
+"url": "http://145.239.5.177/333/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 348,
+"g": "08 France",
 "n": "13eme Rue (1080p)",
 "url": "http://92.5.166.217:3000/direct/1295685361",
-"t": "fr"
-},
-{
-"n": "AB1 (720p)",
-"url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ab1/live.livx/playlist.m3u8",
-"t": "fr"
-},
-{
-"n": "Action (540p)",
-"url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/action/live.livx/playlist.m3u8",
-"t": "fr"
-},
-{
-"n": "Cine+ Classic (1080p)",
-"url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398934027",
-"t": "fr"
-},
-{
-"n": "Cine+ Classic",
-"url": "http://99.27.51.147/CineClassic/index.m3u8",
-"t": "fr"
-},
-{
-"n": "Crime District (540p)",
-"url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/crime_district/live.livx/playlist.m3u8",
-"t": "fr"
-},
-{
-"n": "SciFi (720p)",
-"url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/syfy/live.livx/playlist.m3u8",
-"t": "fr"
-},
-{
-"n": "Sony One Blacklist (1080p)",
-"url": "https://06cb85ad6ccb4a6b97f561e62d16ad3f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-822-FR-SONYONETHEBLACKLIST-LG_FR/playlist.m3u8",
-"t": "fr"
-},
-{
-"n": "Sony One Blacklist (1080p)",
-"url": "https://d1x87j1jmcypab.cloudfront.net/playlist.m3u8",
-"t": "fr"
-},
-{
-"n": "Sony One Favoris (1080p)",
-"url": "https://49d735318d6b4c30a24a7997ea594e1b.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-820-FR-SONYONEFAVORIS-LG_FR/playlist.m3u8",
-"t": "fr"
-},
-{
-"n": "Sony One Favoris (1080p)",
-"url": "https://d21fkiqbljd83t.cloudfront.net/playlist.m3u8",
-"t": "fr"
-},
-{
-"n": "Sony One Hits Action (1080p)",
-"url": "https://5098a8b860504a3690fd2e7c0a18d68f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-817-FR-SONYONEHITSACTION-LG_FR/playlist.m3u8",
-"t": "fr"
-},
-{
-"n": "Sony One Hits Action (1080p)",
-"url": "https://d1tvu4639eiqii.cloudfront.net/playlist.m3u8",
-"t": "fr"
-},
-{
-"n": "Sony One Hits Comedie (1080p)",
-"url": "https://7aa9671895264ec9a384dfed1b992171.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-818-FR-SONYONEHITSCOMDIE-LG_FR/playlist.m3u8",
-"t": "fr"
-},
-{
-"n": "Sony One Hits Comedie (1080p)",
-"url": "https://d3nvxupr08boay.cloudfront.net/playlist.m3u8",
-"t": "fr"
-},
-{
-"n": "TF1 Series Films (1080p)",
-"url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1_series_films/live.livx/playlist.m3u8",
-"t": "fr"
-},
-{
-"n": "BBC Food",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5fb5844bf5514d0007945bda/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "BBC Home",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5fb5836fe745b600070fc743/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Euronews in diretta",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/61b86ea479a4390007c6d5fc/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "VH1+ Girl Power! \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/655208ff53fc9700084a834e/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Car Chase \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/65a939fad77d450008863835/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Monster Jam \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/65bce7f1d77d450008b3a430/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "MacGyver \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/6245d4511358320007029cdf/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Settimo Cielo \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/6245d3792792150007e20634/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "BBC Drama \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/62e7fa5ab5062e0007dcf97d/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Le sorelle mcleod \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/60a2837f8154ab0007c4dcdf/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Autostop per il cielo \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/638f286445264d00084ec6dc/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Renegade \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/634926e4b51d2d00077819a2/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Serie \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/60b9ff2722bfa400072676ef/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Film \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/608aa17fb9f4490007e6419a/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Film Azione \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/608aa20a2e7f270007c4878d/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Film Thriller \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/608aa5e995132a00075f7005/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Horror \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/61c09e3ac210ed0007606620/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Western \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/62e7fb67478a5b0007e6c50c/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Film Classici \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/608aa3c446d73500075f0e24/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Cinema Italiano \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/608aa7d8359b270007861489/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Tot\u00f2 \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/65253f9881f942000833ccd5/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Film Romantici \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/608aa4a4cc92820007b663af/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Christmas \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/612e05b885183d0007958101/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Film Drama \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/608aa42b5c2b8f0007197529/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Film Commedia \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/608aa512d67fd900072323db/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "East is East \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/654c955683595c00081d9d87/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "The Asylum \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/62e8d5369e48940007fc1dc1/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Star Trek: The Original Series \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/6581a09edfed030008e12b39/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Doctor Who \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/62e7f8db27ce19000732d1aa/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Sci-Fi \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/61728bb9ee3773000840c1fa/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Mutant X \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/60802c209a26320007c92ad5/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Andromeda \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/60802d37ee238e0007c94e64/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Sanctuary \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/63eb57d6c111bc0008fe2658/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Forensic Files \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/64ec5cf50f73a800081310a5/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Squadra Speciale Cobra 11 \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/625e6cc905e09f00073addee/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Crime \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/608aa777b907770007e5d05d/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Mai dire s\u00ec \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/6349279ed5023700078f2bc2/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Consulenze illegali \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/60b9dc99521a1400079bdfba/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Il banco dei pugni \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/60e4507a06171800072339a3/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Affare Fatto \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/64ec5c6644fe100009d114ae/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Catfish \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/6093f9ed2c75660007322bb7/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Il Testimone \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/61fbd3f0733df400076c9a2d/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Case Pazzesche \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/626bb07a58b8dd0007e9f36e/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Geordie Shore \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/619263ee9541940007d20d60/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Ex on the beach \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/60940ebad67fd900072382db/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "#Riccanza \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/626baa721c279b00072cbedd/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "The Hills \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/6466007181844c000967f80a/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Reality \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/61925f874b1ec000075e700a/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Made \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/6304ee20112ca70007d8accc/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "16 anni e incinta \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/60940a07d88ba90007b9cb71/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Teen Mom \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/62e7fc8c0d061100083946a9/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Jersey Shore \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/63eb5767da71180008ace8fc/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Top Gear \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/64c109a4798def0008a6e03e/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Pimp My Ride \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/636a4eaf77279a0007f14861/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "World poker tour \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/608016e446d73500075ea7e0/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "PFL MMA \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/654a299cab05240008a12639/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Robot Wars by MECH+ \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/651581ba6a84140008593586/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Ultimate Classic Wrestling \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/652516fb7971630008a58e74/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "The Boat Show \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/63eb58aa60bc8f0008caa8f8/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Unbeaten Sports \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/64c3b106dac71b00080a26d2/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Sport \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/608030eff4b6f70007e1684c/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Ridiculousness \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/61fbd721e5b49e00079bfedc/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Scherzi e risate \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/609404b0a8ec810007d8de9d/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Fail army \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/608014d19a26320007c92ab6/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "People are awesome \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/608017cbe375e400070cc981/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "The pet collective \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/60801317a0ccef00072aaf75/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Just for laughs \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/6093f48c95132a00075fd859/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "South Park \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/62bc1f502b70e3000706298e/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Super! Spongebob \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/6093f9281db477000759fce0/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Due Fantagenitori \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/62b57a6752a0060008bc65cd/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Yu-Gi-Oh! \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/63eb82e24e83e70008ab735f/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Anime \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/65b90daed77d450008a43345/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Avatar \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/624da1cd2af90c0007c13205/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Inazuma Eleven \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/612375086abc84000738fc03/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Super! Rugrats \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/62e8ddbbaed0390007b258a6/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Teenage Mutant Ninja Turtles \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/62619405c733e8000732d1fe/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Super! Icarly \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/609401db8cf51c00084b592e/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Super! Victorious \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/63c012504faf1c0007abfa93/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Super! Zoey 101 \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/6304ed62410a4c00083c0291/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Super! POP \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/6093f7b5bb49b90007cecaad/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Super! Gaming \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/626192c51c279b00072c4553/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Super! Girl Power \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/636a4ce50728d200072eebe7/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Super! Intervallo \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/62619544b1bf740007b4154b/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Super! Spyders \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/655207f8b9c8a700082c7951/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Kids \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/62444e195d2ab7000861694b/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Kids Ukraine \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/622a2d8da9d8210007d918c2/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Super! Star \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/6093f6f8351eb0000754afb8/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Super! Risate \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/63eb573ba99571000897135b/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Super! Brothers and Sisters \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/61925ea79541940007d20881/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "VH1+ Music Legends \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/62e8cc10ca869f00078efca8/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "VH1+ Back to 90's \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/6552085aab05240008b05f6c/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "VH1+ Rock! \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/636a4173e34fd50007534542/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "VH1+ Canzoni Italiane \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/63724270c7c2360007b170e8/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "VH1+ Hip Hop & Rap \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/6465fef47cb4b100086ee7bd/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Deluxe Lounge HD \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/6278ec6c33d85a00077ad814/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "K-Pop \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/60c8b75fb0a68400074b86fc/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Fireplace \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/612ce23f51cce000078eeed5/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "CBS News \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/6231ec4b62cd1f0007093c7b/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Cucina \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/608aa718a8ec810007d87fee/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Real life \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/60801976f92a750007a0699c/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Naturescape \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/610a9ebe8c2ac2000734776e/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Natura \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/60802b37709d6b0007b0c549/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Storia \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/65253fdf3fd33c00080214a3/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Documentari \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/608aa8a5709d6b0007b132fe/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Viaggi \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/63c923944207be0007fd0887/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "House of Docs \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/6536608b4f123d000876b78b/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Le vite degli altri \u2013 Pluto TV",
-"url": "https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/653660b4295b840008a70ba3/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel",
-"t": "embed"
-},
-{
-"n": "Blue Bloods",
-"url": "https://jmp2.uk/plu-66f55a9a747bfa0008521859.m3u8",
-"t": "plu"
-},
-{
-"n": "River Monsters",
-"url": "https://jmp2.uk/plu-6a6a167805520fcba93e3ead.m3u8",
-"t": "plu"
-},
-{
-"n": "BBC Earth",
-"url": "https://jmp2.uk/plu-685a99a8c28550566138e089.m3u8",
-"t": "plu"
-},
-{
-"n": "Coeur Oc\u00e9an",
-"url": "https://jmp2.uk/plu-62f3dd1c2f29ce0007e18596.m3u8",
-"t": "plu"
-},
-{
-"n": "S\u0153ur Th\u00e9r\u00e8se.com",
-"url": "https://jmp2.uk/plu-6a6a165b1b67603f6916c243.m3u8",
-"t": "plu"
-},
-{
-"n": "Cin\u00e9 Charme by Pluto TV",
-"url": "https://jmp2.uk/plu-6a31608fac88749b9cb85dd8.m3u8",
-"t": "plu"
-},
-{
-"n": "Pluto TV Polar",
-"url": "https://jmp2.uk/plu-5f8ed4dbf6bb0800071ffbcb.m3u8",
-"t": "plu"
-},
-{
-"n": "Pluto TV Brigade Criminelle",
-"url": "https://jmp2.uk/plu-684bf01df7d8b74b625b7dd1.m3u8",
-"t": "plu"
-},
-{
-"n": "PJ",
-"url": "https://jmp2.uk/plu-692ec71425eaa17b6daf2a11.m3u8",
-"t": "plu"
-},
-{
-"n": "Flashpoint",
-"url": "https://jmp2.uk/plu-66d71ff86b63480008cf15c5.m3u8",
-"t": "plu"
-},
-{
-"n": "Walker Texas Ranger",
-"url": "https://jmp2.uk/plu-60afa749ac7f3200078adb40.m3u8",
-"t": "plu"
-},
-{
-"n": "Rex, chien flic",
-"url": "https://jmp2.uk/plu-691b332aa4385c191ee44b57.m3u8",
-"t": "plu"
-},
-{
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 355,
+"g": "08 France",
+"n": "arte (France) (1080p)",
+"url": "http://5.180.164.197:8080/ARTEFR/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 357,
+"g": "08 France",
+"n": "beIN Sports 2 France",
+"url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 372,
+"g": "08 France",
+"n": "Boomerang (France) HD (720p)",
+"url": "http://41.205.93.154/BOOMERANG/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 382,
+"g": "08 France",
+"n": "Disney Jr. (France) (1080p)",
+"url": "http://151.80.18.177:86/Disney_Junior_HD/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 393,
+"g": "08 France",
+"n": "Francophonie24 (1080p)",
+"url": "https://5421175365ea3.streamlock.net/live/smil:switch.smil/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 399,
+"g": "08 France",
+"n": "Kozoom TV (1080p)",
+"url": "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fdd6f243-f971-4a1a-9510-97ac01d6b37f/manifest.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 401,
+"g": "08 France",
+"n": "Littoral FM TV (720p)",
+"url": "https://live.creacast.com/littoralfm-ch1/stream/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 404,
+"g": "08 France",
+"n": "MCM Pop",
+"url": "http://176.65.153.78:8201/play/a070/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 405,
+"g": "08 France",
+"n": "MCM Top (France)",
+"url": "http://185.228.163.146:8000/play/a00g/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 409,
+"g": "08 France",
+"n": "Monte Carlo Digital Television (1080p)",
+"url": "https://fl718492-exthls-p1.flovp.com/fl718492/live/live.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 420,
+"g": "08 France",
+"n": "NRJ Hits",
+"url": "https://test.946985.filegear-sg.me/proxy/a23981548880f405",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 447,
+"g": "08 France",
+"n": "Syfy",
+"url": "http://99.27.51.147:8080/SYFY/index.m3u8",
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3",
+"ref": "",
+"geo": false
+},
+{
+"s": 450,
+"g": "08 France",
+"n": "TeleGohelle",
+"url": "https://videas.agglo-lenslievin.fr/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 458,
+"g": "08 France",
+"n": "TV5Monde Style",
+"url": "http://103.190.232.129/stream/tvb/style/master.m3u8?p=967e33767f592e1aaf3d4019f38f380bf784e113b193d89c412d047059d6300d&u=Oleg",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 460,
+"g": "08 France",
+"n": "TV78 (720p)",
+"url": "https://streamtv.cdn.dvmr.fr/TV78/ngrp:tv78.stream_all/master.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 461,
+"g": "08 France",
+"n": "TVR (France) (720p)",
+"url": "https://streamtv.cdn.dvmr.fr/TVR/ngrp:tvr.stream_all/master.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 463,
+"g": "08 France",
+"n": "ViaMatele (1080p)",
+"url": "https://5dd226f8f01e8.streamlock.net/via-matele-live/matelelive_1080/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 471,
+"g": "08 France",
+"n": "KTO (404p)",
+"url": "https://live-kto.akamaized.net/hls/live/2033284/KTO/master.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 472,
+"g": "08 France",
+"n": "Moselle TV (720p)",
+"url": "https://live.creacast.com/mirabelletv/smil:mirabelletv.smil/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 473,
+"g": "08 France",
+"n": "TZiK",
+"url": "https://54627d4fc5996.streamlock.net/tzik/tzik/chunklist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 474,
+"g": "08 France",
+"n": "ViaOccitanie (540p)",
+"url": "https://streamer01.myvideoplace.tv/streamer02/hls/MDS_VIA_PAD_301117.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 476,
+"g": "08 France",
+"n": "Arte",
+"url": "https://artesimulcast.akamaized.net/hls/live/2031003/artelive_fr/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": true
+},
+{
+"s": 478,
+"g": "08 France",
+"n": "TiVi5 Monde",
+"url": "https://ott.tv5monde.com/Content/HLS/Live/channel(tivi5)/variant.m3u8",
+"ua": "",
+"ref": "",
+"geo": true
+},
+{
+"s": 481,
+"g": "09 Belgium",
+"n": "Bel RTL (1080p)",
+"url": "https://bel-live-hls.akamaized.net/hls/live/2038650/BEL-Live-HLS/master.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 483,
+"g": "09 Belgium",
+"n": "Bruzz (720p)",
+"url": "https://hls-origin01-bruzz.cdn02.rambla.be/main/adliveorigin-bruzz/_definst_/V3n5YY.smil/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 485,
+"g": "09 Belgium",
+"n": "Canal Z (1080p)",
+"url": "https://d1hz1p2gea2zy4.cloudfront.net/live/rmgtv/RMG-TRENDSZFR-LIVE/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 487,
+"g": "09 Belgium",
+"n": "JapanimTV (1080p)",
+"url": "https://foxkidstv.be:3369/stream/play.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 488,
+"g": "09 Belgium",
+"n": "La Trois",
+"url": "http://145.239.5.177/330/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 490,
+"g": "09 Belgium",
+"n": "LN24",
+"url": "https://live.cdn.ln24.be/out/v1/b191621c8b9a436cad37bb36a82d2e1c/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 491,
+"g": "09 Belgium",
+"n": "QU4TRE Liege Media (1080p)",
+"url": "https://tvlocales-live.freecaster.com/rtc/95d2f6ec-22f7-4027-b23d-d5372116b2ad/95d2f6ec-22f7-4027-b23d-d5372116b2ad.isml/master.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 492,
+"g": "09 Belgium",
+"n": "Radio Contact (1080p)",
+"url": "https://contact-live-hls.akamaized.net/hls/live/2038650/CONTACT-Live-HLS/master.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 493,
+"g": "09 Belgium",
+"n": "RTL-Be",
+"url": "https://tvi-live-hls.akamaized.net/hls/live/2038650/TVI-Live-HLS/master.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 494,
+"g": "09 Belgium",
+"n": "Tele MB (1080p)",
+"url": "https://tvlocales-live.freecaster.com/telemb/95d2f6ca-817a-48c0-aba5-6323a621c2d6/95d2f6ca-817a-48c0-aba5-6323a621c2d6.isml/master.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 497,
+"g": "09 Belgium",
+"n": "TV Lux (Belgium) (1080p)",
+"url": "https://tvlocales-live.freecaster.com/tvlux/95d2f632-0780-4ac1-9895-9e50212dd3b6/95d2f632-0780-4ac1-9895-9e50212dd3b6.isml/master.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 498,
+"g": "09 Belgium",
+"n": "TV5 Monde",
+"url": "https://ott.tv5monde.com/Content/HLS/Live/channel(fbs)/variant.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 499,
+"g": "09 Belgium",
+"n": "TVcom (1080p)",
+"url": "https://tvlocales-live.freecaster.com/tvcom/95d2f656-ba85-4e13-affc-f1936be1a86d/95d2f656-ba85-4e13-affc-f1936be1a86d.isml/master.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 500,
+"g": "09 Belgium",
+"n": "Vedia (1080p)",
+"url": "https://tvlocales-live.freecaster.com/vedia/95d2f480-b0b0-4027-9f4a-057183312305/95d2f480-b0b0-4027-9f4a-057183312305.isml/master.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 502,
+"g": "09 Belgium",
+"n": "Canal Zoom",
+"url": "https://tvlocales-live.freecaster.com/live/95d2e3af-5ab8-45a9-9dc9-f544d006b5d5/95d2e3af-5ab8-45a9-9dc9-f544d006b5d5.isml/master.m3u8",
+"ua": "",
+"ref": "",
+"geo": true
+},
+{
+"s": 503,
+"g": "10 Switzerland",
+"n": "Canal 9 (1080p)",
+"url": "https://livehd.vedge.infomaniak.com/livecast/livehd/master.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 509,
+"g": "10 Switzerland",
+"n": "Couleur 3 (720p)",
+"url": "https://visualradio-rts-couleur3-d.akamaized.net/out/v1/6a1472634ad745f59a9e63ee8adbbc00/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 510,
+"g": "10 Switzerland",
+"n": "Leman Bleu (1080p)",
+"url": "http://livevideo.infomaniak.com/streaming/livecast/naxoo/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 514,
+"g": "10 Switzerland",
+"n": "RTS Info (1080p)",
+"url": "https://rtsinfo-d.akamaized.net/out/v1/2b7ae2e1ba3f43c6aba15bced153baf5/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 515,
+"g": "10 Switzerland",
+"n": "RTS Un",
+"url": "http://hotiptv.site:8080/zkby2013/1d469e6d9e42/67585",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 518,
+"g": "10 Switzerland",
+"n": "Rhone TV (1080p)",
+"url": "https://edge14.vedge.infomaniak.com/livecast/ik:rhonetv/manifest.m3u8",
+"ua": "",
+"ref": "",
+"geo": true
+},
+{
+"s": 539,
+"g": "24 Kids",
+"n": "Giggle Mug (576p)",
+"url": "https://tvsen3.aynaott.com/uYpFg3RV/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 543,
+"g": "24 Kids",
+"n": "Kidoodle.TV (1080p)",
+"url": "https://amg07653-apmc-amg07653c9-samsung-us-8740.playouts.now.amagi.tv/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 548,
+"g": "24 Kids",
+"n": "Lucas & Friends",
+"url": "https://app.viloud.tv/hls/channel/01e3b17a3605b7c0389411ae3d5dfd6e.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 551,
+"g": "24 Kids",
+"n": "NCM Educational & Kids Channel",
+"url": "https://reflect-npa.cablecast.tv/live-9/live/live.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 579,
+"g": "24 Kids",
+"n": "9Go! (720p)",
+"url": "https://9now-livestreams.akamaized.net/hls/live/2008312/go-syd/master.m3u8",
+"ua": "",
+"ref": "",
+"geo": true
+},
+{
+"s": 580,
+"g": "24 Kids",
+"n": "CBeebies (720p)",
+"url": "https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:cbeebies_hd/iptv_hd_abr_v1.mpd",
+"ua": "",
+"ref": "",
+"geo": true
+},
+{
+"s": 580,
+"g": "24 Kids",
+"n": "CBeebies",
+"url": "https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:cbeebies_hd/t=3840/v=pv14/b=5070016/main.m3u8",
+"ua": "",
+"ref": "",
+"geo": true
+},
+{
+"s": 585,
+"g": "24 Kids",
+"n": "Nickelodeon (Australia)",
+"url": "https://i.mjh.nz/.r/10shake-nsw.m3u8",
+"ua": "otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56",
+"ref": "",
+"geo": true
+},
+{
+"s": 589,
+"g": "24 Kids",
+"n": "Pop Up (1080p)",
+"url": "https://amg01753-amg01753c9-samsung-gb-8005.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeuk-popup-samsunggb/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": true
+},
+{
+"s": 594,
+"g": "23 Animation",
+"n": "Lost Cartoon Treasures (480p)",
+"url": "https://playout.vidiyo.com/api/v1/streams/5102dc262c0f002feeae12cb460b930e92c05996e6aab9a08d48a72b103759df/playlist/480p.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 605,
+"g": "23 Animation",
+"n": "Toon Time (576p)",
+"url": "https://playout.vidiyo.com/api/v1/streams/m9a4ueygv2dtetpxmjicauwey8mn3e0c/playlist/1080p.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 620,
+"g": "22 Anime",
+"n": "Shin-chan (720p)",
+"url": "https://live20.bozztv.com/giatvplayout7/giatv-210780/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 631,
+"g": "11 Sports",
+"n": "BEK Sports West (720p)",
+"url": "https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEW.smil/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 650,
+"g": "11 Sports",
+"n": "EDGEsport",
+"url": "https://tinyurl.com/EDGSASIA",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 661,
+"g": "11 Sports",
+"n": "Fight Network (1080p)",
+"url": "https://d12a2vxqkkh1bo.cloudfront.net/hls/main.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 676,
+"g": "11 Sports",
+"n": "Golf Channel (United States) (576p)",
+"url": "https://tvsen6.aynaott.com/golfchannel/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 688,
+"g": "11 Sports",
+"n": "Marquee Sports Network (576p)",
+"url": "https://tvsen6.aynaott.com/MarqueeSportsNetwork/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 692,
+"g": "11 Sports",
+"n": "MMA TV (576p)",
+"url": "http://31.148.48.15/M1_Global/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 704,
+"g": "11 Sports",
+"n": "NESN (1080p)",
+"url": "http://23.237.104.106:8080/USA_NESN/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 711,
+"g": "11 Sports",
+"n": "Overtime (1080p)",
+"url": "https://d1a8aq6t30gkqj.cloudfront.net/v1/amc_overtime_1/samsungheadend_us/latest/main/hls/playlist_hd.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 725,
+"g": "11 Sports",
+"n": "Premier Sports 1 (1080p)",
+"url": "http://94.130.33.171:8089/160/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 743,
+"g": "11 Sports",
+"n": "Sky Sports Main Event (1080p)",
+"url": "http://94.130.33.171:8089/115/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 780,
+"g": "11 Sports",
+"n": "USA Network (720p)",
+"url": "http://200.32.231.178/USA_NETWORK/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 782,
+"g": "11 Sports",
+"n": "W-Sport",
+"url": "http://88.212.7.14/live/wsport_atk/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 784,
+"g": "11 Sports",
+"n": "Willow (720p)",
+"url": "https://tvsen5.aynaott.com/willowhd/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 794,
+"g": "11 Sports",
+"n": "Hard Knocks (1080p)",
+"url": "https://d3uyzhwvmemdyf.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/HardKnocks-SportsTribal/121.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 798,
+"g": "11 Sports",
+"n": "Sky Racing 2 (720p)",
+"url": "https://skylivetab-new.akamaized.net/hls/live/2038781/sky2/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": true
+},
+{
+"s": 802,
+"g": "12 Music",
+"n": "ACW UG TV (480p)",
+"url": "https://live.acwugtv.com/hls/stream.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 805,
+"g": "12 Music",
+"n": "AXS TV (576p)",
+"url": "https://tvsen3.aynaott.com/P2fJzfsg/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 818,
+"g": "12 Music",
+"n": "GMTV (1080p)",
+"url": "https://livechannel.mdc.akamaized.net/stitch/livechannel/1341/master1400000.m3u8;session=live_stream_1341",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 867,
+"g": "12 Music",
+"n": "Stryk TV (1080p)",
+"url": "https://fffffff110156200.tvustream.com:8298/ryfy.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 867,
+"g": "12 Music",
+"n": "Stryk TV",
+"url": "https://FFFFFFF110156200.tvustream.com/ryfy.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 880,
+"g": "12 Music",
+"n": "Vevo Hip Hop (1080p)",
+"url": "https://d3vgs3ro3x6v8a.cloudfront.net/Vevo_Hip_Hop.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 884,
+"g": "12 Music",
+"n": "Vevo Retro Rock (1080p)",
+"url": "https://d2hdqrshyzxswl.cloudfront.net/Vevo_Retro_Rock.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 896,
+"g": "12 Music",
+"n": "Dega TV (720p)",
+"url": "https://59d39900ebfb8.streamlock.net/saintlouisltv/saintlouisltv/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 897,
+"g": "12 Music",
+"n": "Galaxy TV (Uganda) (720p)",
+"url": "https://stream.castr.com/6463248048d6cd3e143655b2/live_43351ad0f3b411ed81c78fcc31887c54/index.fmp4.m3u8",
+"ua": "",
+"ref": "https://player.castr.com/live_43351ad0f3b411ed81c78fcc31887c54",
+"geo": false
+},
+{
+"s": 899,
+"g": "12 Music",
+"n": "Radio Tele Kajou (480p)",
+"url": "https://59d39900ebfb8.streamlock.net/RadioTelekAJOU/RadioTelekAJOU/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 905,
+"g": "13 Entertainment",
+"n": "4seven (1080p)",
+"url": "http://94.130.33.171:8089/29/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 906,
+"g": "13 Entertainment",
+"n": "5Action (1080p)",
+"url": "http://94.130.33.171:8089/54/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 907,
+"g": "13 Entertainment",
+"n": "5STAR (1080p)",
+"url": "http://94.130.33.171:8089/31/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 908,
+"g": "13 Entertainment",
+"n": "5USA (1080p)",
+"url": "http://94.130.33.171:8089/32/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 929,
+"g": "13 Entertainment",
+"n": "BTV (Uganda) (480p)",
+"url": "https://streamfi-alphadgtl1.zettawiseroutes.com:8181/hls/stream.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 932,
+"g": "13 Entertainment",
+"n": "Challenge (1080p)",
+"url": "http://94.130.33.171:8089/56/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 934,
+"g": "13 Entertainment",
+"n": "Channel 200 (540p)",
+"url": "https://d1jlnqid3sfc6m.cloudfront.net/out/v1/3fc2254c865a457c8d7fbbce227a2aae/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 939,
+"g": "13 Entertainment",
+"n": "D3 TV (720p)",
+"url": "https://lbgo.bozztv.com/ssh101/ssh101/d3tvnet/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 946,
+"g": "13 Entertainment",
+"n": "El Rey",
+"url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=1544",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 961,
+"g": "13 Entertainment",
+"n": "Guinee TV1 (1080p)",
+"url": "https://playtv4k.live/live/gtv1/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 980,
+"g": "13 Entertainment",
+"n": "M6 International",
+"url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=936778",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 987,
+"g": "13 Entertainment",
+"n": "More4 (1080p)",
+"url": "http://94.130.33.171:8089/28/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 997,
+"g": "13 Entertainment",
+"n": "NW Magazine (576p)",
+"url": "https://hls.newworldtv.com/nw-magazine/video/live.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1009,
+"g": "13 Entertainment",
+"n": "Tal TV (1080p)",
+"url": "https://mediaserver1.castpin.com/hls/taltv/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1010,
+"g": "13 Entertainment",
+"n": "Talkin Live Classics TV (480p)",
+"url": "https://2-fss-1.streamhoster.com/pl_122/206338-3120682-1/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1022,
+"g": "13 Entertainment",
+"n": "U&Drama (1080p)",
+"url": "http://94.130.33.171:8089/61/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1031,
+"g": "13 Entertainment",
+"n": "Zee One (1080p)",
+"url": "https://4bc5d2b3.wurl.com/v1/asia_tv_limited_zeeworld_1/ohlscdn_us/V00000001/7200/HLS/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1037,
+"g": "13 Entertainment",
+"n": "TVCARiB (720p)",
+"url": "https://cdn.mycloudstream.io/hls/live/broadcast/s6nitpvn/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1038,
+"g": "13 Entertainment",
+"n": "Youtoo America KVVB-LD (1080p)",
+"url": "https://2-fss-2.streamhoster.com/pl_138/amlst:201950-1309230/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1039,
+"g": "13 Entertainment",
+"n": "9Gem (720p)",
+"url": "https://9now-livestreams.akamaized.net/hls/live/2008311/gem-syd/master.m3u8",
+"ua": "",
+"ref": "",
+"geo": true
+},
+{
+"s": 1045,
+"g": "13 Entertainment",
+"n": "Blaze (576p)",
+"url": "https://live-blaze-ssai.simplestreamcdn.com/v1/master/774d979dd66704abea7c5b62cb34c6815fda0d35/blaze-live-broadcast-scte/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": true
+},
+{
+"s": 1045,
+"g": "13 Entertainment",
+"n": "Blaze",
+"url": "https://live.blaze.tv/live7/blaze/bitrate1.isml/live.m3u8",
+"ua": "",
+"ref": "",
+"geo": true
+},
+{
+"s": 1049,
+"g": "14 African Movies & Series",
+"n": "Canal 2 Movies",
+"url": "https://uvotv-aniview.global.ssl.fastly.net/hls/live/2120430/canal2movies/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1051,
+"g": "14 African Movies & Series",
+"n": "My Movies French",
+"url": "https://uvotv-aniview.global.ssl.fastly.net/hls/live/2120430/mymoviesfrench/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1052,
+"g": "14 African Movies & Series",
+"n": "NCI (1080p)",
+"url": "https://cdnapisec.kaltura.com/p/5571652/sp/5571652/playManifest/entryId/1_no7nfr0h/deliveryProfileId/672/protocol/https/format/applehttp/a.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1052,
+"g": "14 African Movies & Series",
+"n": "NCI (1080p)",
+"url": "https://pixa.cdn.easybroadcast.fr/nci/nci.isml/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1053,
+"g": "14 African Movies & Series",
+"n": "RTI 1 (1080p)",
+"url": "https://video1.getstreamhosting.com:1936/8336/8336/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1053,
+"g": "14 African Movies & Series",
+"n": "RTI 1",
+"url": "https://www.enovativecdn.com/rticdn/smil:rti1.smil/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1053,
+"g": "14 African Movies & Series",
+"n": "RTI 1",
+"url": "https://uvotv-aniview.global.ssl.fastly.net/hls/live/2119033/rti/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1053,
+"g": "14 African Movies & Series",
+"n": "RTI 1 (720p)",
+"url": "http://69.64.57.208:8080/rti1/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1055,
+"g": "14 African Movies & Series",
+"n": "Afriwood Series (720p)",
+"url": "https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/afriwood-series/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1063,
+"g": "World | Canada",
+"n": "CBC News",
+"url": "https://cbcnewshd-f.akamaihd.net/i/cbcnews_1@8981/index_2500_av-p.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1064,
+"g": "World | Canada",
+"n": "CHCH",
+"url": "http://152.89.62.111:8080/nXyAiP3DNp/QgOuvocpGv/222841",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1065,
+"g": "World | Canada",
+"n": "CPAC (EN)",
+"url": "https://d7z3qjdsxbwoq.cloudfront.net/groupa/live/f9809cea-1e07-47cd-a94d-2ddd3e1351db/live.isml/.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1066,
+"g": "World | Canada",
+"n": "CPAC (FR)",
+"url": "https://bcsecurelivehls-i.akamaihd.net/hls/live/680604/1242843915001_3/master.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1067,
+"g": "World | Canada",
+"n": "CTV 2",
+"url": "http://stream.cammonitorplus.net/1731/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1068,
+"g": "World | Canada",
+"n": "CTV Toronto",
+"url": "http://stream.cammonitorplus.net/1712/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1074,
+"g": "World | Canada",
+"n": "Noovo",
+"url": "https://pe-ak-lp04a-9c9media.akamaized.net/live/NOOVO/p/dash/00000001/f481c583dbd06b6c/manifest.mpd",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1075,
+"g": "World | Canada",
+"n": "NTV",
+"url": "http://152.89.62.111:8080/nXyAiP3DNp/QgOuvocpGv/223012",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1077,
+"g": "World | Canada",
+"n": "T\u00e9l\u00e9 Qu\u00e9bec",
+"url": "https://bcovlive-a.akamaihd.net/575d86160eb143458d51f7ab187a4e68/us-east-1/6101674910001/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1079,
+"g": "World | Canada",
+"n": "CBC Toronto",
+"url": "https://cbcrclinear-tor.akamaized.net/hls/live/2042760/CBCRCLINEAR_TOR_6/master5.m3u8",
+"ua": "",
+"ref": "",
+"geo": true
+},
+{
+"s": 1081,
+"g": "World | Canada",
+"n": "TVA",
+"url": "https://tvalive-dai01.akamaized.net/Content/HLS/Live/channel(575b93c5-be31-ee34-6285-14620fd14048)/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": true
+},
+{
+"s": 1091,
+"g": "World | UK",
+"n": "BBC Radio 5 Sports Extra",
+"url": "https://lsn.lv/bbcradio.m3u8?station=bbc_radio_five_live_sports_extra&bitrate=320000",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1093,
+"g": "World | UK",
+"n": "BBC World Service",
+"url": "http://a.files.bbci.co.uk/media/live/manifesto/audio/simulcast/hls/nonuk/sbr_low/ak/bbc_world_service.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1095,
+"g": "World | UK",
+"n": "Channel 5 (SD)",
+"url": "http://193.46.58.239:8080/Channel5/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1096,
+"g": "World | UK",
+"n": "GB News",
+"url": "https://live-gbnews.simplestreamcdn.com/live5/gbnews/bitrate1.isml/manifest.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1096,
+"g": "World | UK",
+"n": "GB News (1080p)",
+"url": "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-gbnewsnz-samsungnz/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1101,
+"g": "World | UK",
+"n": "ITV 1",
+"url": "http://45.14.84.37/itv1/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1102,
+"g": "World | UK",
+"n": "ITV 2",
+"url": "http://45.14.84.37/itv2/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1103,
+"g": "World | UK",
+"n": "ITV 4",
+"url": "http://45.14.84.37/itv4/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1106,
+"g": "World | UK",
+"n": "QVC Beauty (SD)",
+"url": "https://qvcuk-live.akamaized.net/hls/live/2097112/qby/3/3.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1107,
+"g": "World | UK",
+"n": "QVC Extra (SD)",
+"url": "https://qvcuk-live.akamaized.net/hls/live/2097112/qex/3/3.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1108,
+"g": "World | UK",
+"n": "QVC Style (SD)",
+"url": "https://qvcuk-live.akamaized.net/hls/live/2097112/qst/3/3.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1109,
+"g": "World | UK",
+"n": "QVC UK (SD)",
+"url": "https://qvcuk-live.akamaized.net/hls/live/2097112/qvc/3/3.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1110,
+"g": "World | UK",
+"n": "Talking Pictures TV (SD)",
+"url": "http://92.114.85.72:8000/play/a0la",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1114,
+"g": "World | UK",
+"n": "Together TV (SD)",
+"url": "http://92.114.85.72:8000/play/a0j8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1116,
+"g": "World | UK",
+"n": "BBC Four",
+"url": "https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_four_hd/iptv_hd_abr_v1.m3u8",
+"ua": "",
+"ref": "",
+"geo": true
+},
+{
+"s": 1117,
+"g": "World | UK",
+"n": "BBC One",
+"url": "https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_yorks/iptv_hd_abr_v1.m3u8",
+"ua": "",
+"ref": "",
+"geo": true
+},
+{
+"s": 1118,
+"g": "World | UK",
+"n": "BBC Parliament (SD)",
+"url": "https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_parliament/pc_hd_abr_v2.m3u8",
+"ua": "",
+"ref": "",
+"geo": true
+},
+{
+"s": 1119,
+"g": "World | UK",
+"n": "BBC Scotland (SD)",
+"url": "https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_scotland_hd/pc_hd_abr_v2.m3u8",
+"ua": "",
+"ref": "",
+"geo": true
+},
+{
+"s": 1120,
+"g": "World | UK",
+"n": "BBC Three",
+"url": "https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_three_hd/iptv_hd_abr_v1.m3u8",
+"ua": "",
+"ref": "",
+"geo": true
+},
+{
+"s": 1121,
+"g": "World | UK",
+"n": "BBC Two",
+"url": "https://vs-hls-push-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_two_hd/iptv_hd_abr_v1.m3u8",
+"ua": "",
+"ref": "",
+"geo": true
+},
+{
+"s": 1122,
+"g": "World | UK",
+"n": "Sky News",
+"url": "https://linear021-gb-hls1-prd-ak.cdn.skycdp.com/Content/HLS_001_hd/Live/channel(skynews)/index_mob.m3u8",
+"ua": "",
+"ref": "",
+"geo": true
+},
+{
+"s": 1123,
+"g": "World | UK",
+"n": "STV",
+"url": "https://csm-e-stv-eb.tls1.yospace.com/csm/live/139900483.m3u8",
+"ua": "",
+"ref": "",
+"geo": true
+},
+{
+"s": 1124,
+"g": "World | USA",
+"n": "ABC News",
+"url": "https://abcnews-streams.akamaized.net/hls/live/2023560/abcnewshudson1/master.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1126,
+"g": "World | USA",
+"n": "Docurama",
+"url": "https://cinedigm.vo.llnwd.net/conssui/amagi_hls_data_xumo1234A-docuramaA/CDN/master.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1129,
+"g": "World | USA",
+"n": "NASA TV Media",
+"url": "https://ntv2.akamaized.net/hls/live/2013923/NASA-NTV2-HLS/master.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1134,
+"g": "16 News",
+"n": "CBC News Network",
+"url": "https://dai2.xumo.com/amagi_hls_data_xumo1212A-redboxcbcnews/CDN/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1138,
+"g": "16 News",
+"n": "Sky News Now (AU)",
+"url": "https://i.mjh.nz/sky-news-now.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1139,
+"g": "16 News",
+"n": "The Guardian",
+"url": "https://rakuten-guardian-1-ie.samsung.wurl.tv/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1140,
+"g": "16 News",
+"n": "Ticker News",
+"url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01486-tickernews-tickernewsweb-ono/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1141,
+"g": "19 Business",
+"n": "Ausbiz",
+"url": "https://d9quh89lh7dtw.cloudfront.net/public-output/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1144,
+"g": "20 Weather",
+"n": "KTCA-DT5",
+"url": "https://api.new.livestream.com/accounts/12638076/events/8488790/live.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1183,
+"g": "15 Series | UK",
+"n": "5Drama (1080p)",
+"url": "http://94.130.33.171:8089/33/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1293,
+"g": "15 Series | USA",
+"n": "Universal Comedy (1080p)",
+"url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/universalcomedy/playlist.m3u8",
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+"ref": "",
+"geo": false
+},
+{
+"s": 1294,
+"g": "15 Series | USA",
+"n": "Universal Crime (1080p)",
+"url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/universalcrime/playlist.m3u8",
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+"ref": "",
+"geo": false
+},
+{
+"s": 1305,
+"g": "15 Series | USA",
+"n": "Hallmark Mystery (720p)",
+"url": "http://41.205.93.154/HALLMARK/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": true
+},
+{
+"s": 1309,
+"g": "15 Series | USA",
+"n": "The Doctors (720p)",
+"url": "https://lukentvlive.vgcdn.net/v1/master/cef183924f24adfa3d5d7601c3a17769082c0c2b/Doctors/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": true
+},
+{
+"s": 1351,
+"g": "14 Movies | USA",
+"n": "FilmRise Movies",
+"url": "http://dai2.xumo.com/xumocdn/p=roku/amagi_hls_data_xumo1212A-filmrisefreemovies/CDN/playlist.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1352,
+"g": "14 Movies | USA",
+"n": "FilmRise Sci-Fi",
+"url": "http://dai2.xumo.com/xumocdn/p=roku/amagi_hls_data_xumo1212A-rokufilmrisesci-fi/CDN/master.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1360,
+"g": "14 Movies | USA",
+"n": "Magnificent Movies Network",
+"url": "https://mmn1.b-cdn.net/hls/MMN-HLS.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1392,
+"g": "14 Movies | USA",
+"n": "TVS Film Noir Network (720p)",
+"url": "https://rpn.bozztv.com/trn01/gusa-TVSFilmNoir/index.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1405,
+"g": "14 Movies | Other countries",
+"n": "CTB Perth Movies Channel (720p)",
+"url": "https://movies.ctbperth.net.au/hls/stream.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": 1406,
+"g": "14 Movies | Other countries",
+"n": "Film Detective",
+"url": "https://dai.google.com/linear/hls/event/OYH9J7rZSK2fabKXWAYcfA/master.m3u8",
+"ua": "",
+"ref": "",
+"geo": false
+},
+{
+"s": -1,
+"g": "15 Series | France",
 "n": "Alerte Cobra",
-"url": "https://jmp2.uk/plu-62f3e4bc08f5ec000744f552.m3u8",
-"t": "plu"
+"url": "https://jmp2.uk/stvp-FR3600007GW.m3u8",
+"ua": "Mozilla/5.0 (SMART-TV; LINUX; Tizen 9.0) AppleWebKit/537.36 (KHTML, like Gecko) Version/9.0 TV Safari/537.36",
+"ref": "",
+"geo": false
 },
 {
-"n": "Diane, femme flic",
-"url": "https://jmp2.uk/plu-6671b26836a2f90008d9333c.m3u8",
-"t": "plu"
+"s": -1,
+"g": "15 Series | France",
+"n": "BBC Series France",
+"url": "https://jmp2.uk/stvp-FR2900001UF.m3u8",
+"ua": "Mozilla/5.0 (SMART-TV; LINUX; Tizen 9.0) AppleWebKit/537.36 (KHTML, like Gecko) Version/9.0 TV Safari/537.36",
+"ref": "",
+"geo": false
 },
 {
-"n": "JAG",
-"url": "https://jmp2.uk/plu-65ccd26060eb870008db95fc.m3u8",
-"t": "plu"
+"s": -1,
+"g": "15 Series | France",
+"n": "Crime - Rakuten TV",
+"url": "https://jmp2.uk/stvp-FR2600009UG.m3u8",
+"ua": "Mozilla/5.0 (SMART-TV; LINUX; Tizen 9.0) AppleWebKit/537.36 (KHTML, like Gecko) Version/9.0 TV Safari/537.36",
+"ref": "",
+"geo": false
 },
 {
-"n": "Mission Impossible",
-"url": "https://jmp2.uk/plu-6671b21ffc3a46000857fe75.m3u8",
-"t": "plu"
-},
-{
-"n": "MacGyver",
-"url": "https://jmp2.uk/plu-6245ccd0c6cdb800074632e4.m3u8",
-"t": "plu"
-},
-{
-"n": "Dawson",
-"url": "https://jmp2.uk/plu-69aadc5551df9542f2521e1a.m3u8",
-"t": "plu"
-},
-{
-"n": "La Moderna",
-"url": "https://jmp2.uk/plu-691b334a1308fa77bb056b0e.m3u8",
-"t": "plu"
-},
-{
-"n": "Alerte \u00e0 Malibu",
-"url": "https://jmp2.uk/plu-60afaa535580be0007ac9ee4.m3u8",
-"t": "plu"
-},
-{
-"n": "Les Routes du Paradis",
-"url": "https://jmp2.uk/plu-65cce23bdc10a400080645ad.m3u8",
-"t": "plu"
-},
-{
-"n": "Z Nation",
-"url": "https://jmp2.uk/plu-66b227b446762a000846c208.m3u8",
-"t": "plu"
-},
-{
-"n": "Pluto TV S\u00e9ries Fantastiques",
-"url": "https://jmp2.uk/plu-625ec7a1c853fd00073b38fd.m3u8",
-"t": "plu"
-},
-{
-"n": "Pluto TV 90's Classics",
-"url": "https://jmp2.uk/plu-66b4990746762a00084c2f78.m3u8",
-"t": "plu"
-},
-{
-"n": "Pluto TV Girls Club",
-"url": "https://jmp2.uk/plu-69c2ad7500a8d7d87767d25f.m3u8",
-"t": "plu"
-},
-{
-"n": "Tout le monde d\u00e9teste Chris",
-"url": "https://jmp2.uk/plu-67b4b4a21a5ca760802d25fd.m3u8",
-"t": "plu"
-},
-{
-"n": "Cheers",
-"url": "https://jmp2.uk/plu-65cce14060eb870008dbd003.m3u8",
-"t": "plu"
-},
-{
+"s": -1,
+"g": "15 Series | France",
 "n": "Degrassi",
-"url": "https://jmp2.uk/plu-611e71322f5f180007001dde.m3u8",
-"t": "plu"
+"url": "https://jmp2.uk/stvp-FRBD19000115C.m3u8",
+"ua": "Mozilla/5.0 (SMART-TV; LINUX; Tizen 9.0) AppleWebKit/537.36 (KHTML, like Gecko) Version/9.0 TV Safari/537.36",
+"ref": "",
+"geo": false
 },
 {
-"n": "BBC Series",
-"url": "https://jmp2.uk/plu-60d35a74c63c3c0008df6a90.m3u8",
-"t": "plu"
+"s": -1,
+"g": "15 Series | France",
+"n": "Fr\u00e9quence Novelas",
+"url": "https://jmp2.uk/stvp-FRBC800001X0.m3u8",
+"ua": "Mozilla/5.0 (SMART-TV; LINUX; Tizen 9.0) AppleWebKit/537.36 (KHTML, like Gecko) Version/9.0 TV Safari/537.36",
+"ref": "",
+"geo": false
 },
 {
-"n": "Series by Pluto TV",
-"url": "https://jmp2.uk/plu-5f8ed2d1c34c2300073bf02c.m3u8",
-"t": "plu"
+"s": -1,
+"g": "11 Sports",
+"n": "FIFA+",
+"url": "https://jmp2.uk/stvp-GBBD1100008YW.m3u8",
+"ua": "Mozilla/5.0 (SMART-TV; LINUX; Tizen 9.0) AppleWebKit/537.36 (KHTML, like Gecko) Version/9.0 TV Safari/537.36",
+"ref": "",
+"geo": false
 },
 {
-"n": "Plus Belle la Vie 2",
-"url": "https://jmp2.uk/plu-662a6309307fa30008196b4e.m3u8",
-"t": "plu"
+"s": -1,
+"g": "11 Sports",
+"n": "FIFA+ Women",
+"url": "https://jmp2.uk/stvp-GB3800009F0.m3u8",
+"ua": "Mozilla/5.0 (SMART-TV; LINUX; Tizen 9.0) AppleWebKit/537.36 (KHTML, like Gecko) Version/9.0 TV Safari/537.36",
+"ref": "",
+"geo": false
 },
 {
-"n": "Nina",
-"url": "https://jmp2.uk/plu-692ec6d82329c10c5166f436.m3u8",
-"t": "plu"
+"s": -1,
+"g": "11 Sports",
+"n": "GFN Football",
+"url": "https://jmp2.uk/stvp-GB2200002CC.m3u8",
+"ua": "Mozilla/5.0 (SMART-TV; LINUX; Tizen 9.0) AppleWebKit/537.36 (KHTML, like Gecko) Version/9.0 TV Safari/537.36",
+"ref": "",
+"geo": false
 },
 {
-"n": "Un Si Grand Soleil",
-"url": "https://jmp2.uk/plu-6683cd0f63a5f20008fb84a3.m3u8",
-"t": "plu"
+"s": -1,
+"g": "16 News - US",
+"n": "ABC News Live",
+"url": "https://jmp2.uk/stvp-USBC39000171G.m3u8",
+"ua": "Mozilla/5.0 (SMART-TV; LINUX; Tizen 9.0) AppleWebKit/537.36 (KHTML, like Gecko) Version/9.0 TV Safari/537.36",
+"ref": "",
+"geo": false
 },
 {
-"n": "Cut",
-"url": "https://jmp2.uk/plu-691b351d427d68a118fdda13.m3u8",
-"t": "plu"
+"s": -1,
+"g": "16 News - US",
+"n": "AccuWeather NOW",
+"url": "https://jmp2.uk/stvp-US50000551O.m3u8",
+"ua": "Mozilla/5.0 (SMART-TV; LINUX; Tizen 9.0) AppleWebKit/537.36 (KHTML, like Gecko) Version/9.0 TV Safari/537.36",
+"ref": "",
+"geo": false
 },
 {
-"n": "Un Village Fran\u00e7ais",
-"url": "https://jmp2.uk/plu-6304f2e2eb10450007298023.m3u8",
-"t": "plu"
-},
-{
-"n": "Louis La Brocante",
-"url": "https://jmp2.uk/plu-5f8ed6d569d2d4000864a976.m3u8",
-"t": "plu"
-},
-{
-"n": "Un gars, une fille",
-"url": "https://jmp2.uk/plu-62f3ece7b09fd6000783bfb9.m3u8",
-"t": "plu"
-},
-{
-"n": "Soda",
-"url": "https://jmp2.uk/plu-6a6a02ff1b1c90d8bf955701.m3u8",
-"t": "plu"
-},
-{
-"n": "Nos ann\u00e9es pensions",
-"url": "https://jmp2.uk/plu-691b3505e70325a3b15b12f0.m3u8",
-"t": "plu"
-},
-{
-"n": "Les filles d'\u00e0 c\u00f4t\u00e9",
-"url": "https://jmp2.uk/plu-60549d97cd7b090007c73314.m3u8",
-"t": "plu"
-},
-{
-"n": "Les vacances de l'amour",
-"url": "https://jmp2.uk/plu-691b33ae8a64bd1811e923f2.m3u8",
-"t": "plu"
-},
-{
-"n": "Le miracle de l'amour",
-"url": "https://jmp2.uk/plu-60549c238c3f21000753d3e0.m3u8",
-"t": "plu"
-},
-{
-"n": "H\u00e9l\u00e8ne et les gar\u00e7ons",
-"url": "https://jmp2.uk/plu-604f8de01b479400078fb1e7.m3u8",
-"t": "plu"
-},
-{
-"n": "Les Ann\u00e9es fac",
-"url": "https://jmp2.uk/plu-60afae68a7fc50000737186d.m3u8",
-"t": "plu"
-},
-{
-"n": "Instant Saga",
-"url": "https://jmp2.uk/plu-60549e98061b5f000776866a.m3u8",
-"t": "plu"
-},
-{
-"n": "G\u00e9n\u00e9ration Sitcoms",
-"url": "https://jmp2.uk/plu-60afb203ec391c00070ea1bf.m3u8",
-"t": "plu"
-},
-{
-"n": "Pluto TV French Collection",
-"url": "https://jmp2.uk/plu-62f3e0522443200008c567d7.m3u8",
-"t": "plu"
-},
-{
-"n": "T\u00e9l\u00e9films de No\u00ebl by Pluto TV",
-"url": "https://jmp2.uk/plu-65251c3a9c7aeb00083741c9.m3u8",
-"t": "plu"
-},
-{
-"n": "Cin\u00e9 Action by Pluto TV",
-"url": "https://jmp2.uk/plu-5f8ed1ff5c39700007e2204a.m3u8",
-"t": "plu"
-},
-{
-"n": "Cin\u00e9 Sci-Fi by Pluto TV",
-"url": "https://jmp2.uk/plu-60c34592c911890007f29a73.m3u8",
-"t": "plu"
-},
-{
-"n": "Cin\u00e9 d'Asie by Pluto TV",
-"url": "https://jmp2.uk/plu-62f3e2d000418d00070f7dbc.m3u8",
-"t": "plu"
-},
-{
-"n": "Cin\u00e9 Thrillers by Pluto TV",
-"url": "https://jmp2.uk/plu-60c3472a51a2050008dad272.m3u8",
-"t": "plu"
-},
-{
-"n": "Cin\u00e9 Horreur by Pluto TV",
-"url": "https://jmp2.uk/plu-66e1978babec540008ce41ac.m3u8",
-"t": "plu"
-},
-{
-"n": "Cin\u00e9 666 by Pluto TV",
-"url": "https://jmp2.uk/plu-6823648580b2665220d9e69a.m3u8",
-"t": "plu"
-},
-{
-"n": "Cin\u00e9 Catastrophe by Pluto TV",
-"url": "https://jmp2.uk/plu-65a69ef53af63d000825e0ee.m3u8",
-"t": "plu"
-},
-{
-"n": "The Asylum",
-"url": "https://jmp2.uk/plu-5f8ece1a89d79800072510e6.m3u8",
-"t": "plu"
-},
-{
-"n": "Pluto TV Com\u00e9dies Cultes",
-"url": "https://jmp2.uk/plu-67b4b2d976a934282e92d71c.m3u8",
-"t": "plu"
-},
-{
-"n": "Cin\u00e9 Romance by Pluto TV",
-"url": "https://jmp2.uk/plu-60812fc8539963000707d1e1.m3u8",
-"t": "plu"
-},
-{
-"n": "Cin\u00e9 by Pluto TV",
-"url": "https://jmp2.uk/plu-5f8ed0f17564a300082b676a.m3u8",
-"t": "plu"
-},
-{
-"n": "Cin\u00e9 Western by Pluto TV",
-"url": "https://jmp2.uk/plu-65cca3e2ec452d0008af3a65.m3u8",
-"t": "plu"
-},
-{
-"n": "Cin\u00e9 R\u00e9tro by Pluto TV",
-"url": "https://jmp2.uk/plu-5f8ed168f72fcd0007e56269.m3u8",
-"t": "plu"
-},
-{
-"n": "Faites entrer l'accus\u00e9",
-"url": "https://jmp2.uk/plu-662a622b5e2370000800f392.m3u8",
-"t": "plu"
-},
-{
-"n": "True Crime by Pluto TV",
-"url": "https://jmp2.uk/plu-5f914f4b36d67d0007a91a04.m3u8",
-"t": "plu"
-},
-{
-"n": "Investigation by Pluto TV",
-"url": "https://jmp2.uk/plu-6683cd2fca74680008772545.m3u8",
-"t": "plu"
-},
-{
-"n": "Pluto TV Paranormal",
-"url": "https://jmp2.uk/plu-5f8ed9461b35690007a0bc3a.m3u8",
-"t": "plu"
-},
-{
-"n": "Most Haunted",
-"url": "https://jmp2.uk/plu-66d722d31878f200081c2c64.m3u8",
-"t": "plu"
-},
-{
-"n": "Si pr\u00e8s de chez vous",
-"url": "https://jmp2.uk/plu-697a34496f47f39d31ff8bde.m3u8",
-"t": "plu"
-},
-{
-"n": "Dossiers FBI",
-"url": "https://jmp2.uk/plu-5f8edad922b10b000753bc37.m3u8",
-"t": "plu"
-},
-{
-"n": "Les Nouveaux Detectives",
-"url": "https://jmp2.uk/plu-5f8edb6df1ebb800072edf10.m3u8",
-"t": "plu"
-},
-{
-"n": "Homicide",
-"url": "https://jmp2.uk/plu-63921a3d00c96100082a3cb4.m3u8",
-"t": "plu"
-},
-{
-"n": "100% Cinema",
-"url": "https://jmp2.uk/stvp-FR13000020W.m3u8",
-"t": "stvp"
-},
-{
-"n": "Shadowz",
-"url": "https://jmp2.uk/stvp-FR1800003VF.m3u8",
-"t": "stvp"
-},
-{
-"n": "Un si grand soleil",
-"url": "https://jmp2.uk/stvp-FR3600001R1.m3u8",
-"t": "stvp"
-},
-{
-"n": "Box Office Action",
-"url": "https://jmp2.uk/stvp-FR370000288.m3u8",
-"t": "stvp"
-},
-{
-"n": "Cin\u00e9 Nanar",
-"url": "https://jmp2.uk/stvp-FRBB39000020C.m3u8",
-"t": "stvp"
+"s": -1,
+"g": "16 News - US",
+"n": "BBC News (US)",
+"url": "https://jmp2.uk/stvp-US4000033L.m3u8",
+"ua": "Mozilla/5.0 (SMART-TV; LINUX; Tizen 9.0) AppleWebKit/537.36 (KHTML, like Gecko) Version/9.0 TV Safari/537.36",
+"ref": "",
+"geo": false
 }
 ]

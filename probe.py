@@ -1,30 +1,18 @@
-import base64,json,subprocess,os,time,urllib.request,urllib.error
+import json,time,urllib.request,urllib.error,re,ssl
 from concurrent.futures import ThreadPoolExecutor
-import checker
-os.makedirs('out',exist_ok=True); L=json.load(open('list.json')); UA='TiviMate/5.1.6 (Android 11)'
-for i,e in enumerate(L): e.update(i=i,ua='',ref='')
-def pic(e):
-    e['why']=checker.test(e); f=f"out/{e['i']}.jpg"
-    try: r=subprocess.run(['ffmpeg','-v','error','-nostdin','-y','-user_agent',UA,'-i',e['url'],'-map','0:v:0','-vf','scale=192:108','-frames:v','1','-q:v','8',f],capture_output=True,text=True,timeout=45); err=(r.stderr.strip().splitlines() or ['no frame'])[-1][:100]
-    except subprocess.TimeoutExpired: err='timed out'
-    if os.path.exists(f) and os.path.getsize(f): e['jpg']=base64.b64encode(open(f,'rb').read()).decode()
-    else: e['ff']=err
-    return e
-def slow(e):
-    t=time.time()
+L=json.load(open('list.json')); UA='TiviMate/5.1.6 (Android 11)'; C=ssl._create_unverified_context()
+class NR(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self,*a): return None
+def go(e,follow=True):
+    h={'User-Agent':e['ua'] or UA}
+    if e['ref']: h['Referer']=e['ref']
+    op=urllib.request.build_opener(urllib.request.HTTPSHandler(context=C),*([] if follow else [NR()]))
     try:
-        with urllib.request.urlopen(urllib.request.Request(e['url'],headers={'User-Agent':UA}),timeout=20) as r: d=r.read(300); e['why']='ok '+r.geturl()[:60]+' '+str(d[:7])
-    except urllib.error.HTTPError as x: e['why']=f'HTTP {x.code}'; e['hdr']={k:v for k,v in x.headers.items() if k.lower() in('retry-after','server','x-ratelimit-limit','x-ratelimit-remaining','ratelimit-limit','ratelimit-reset','cf-mitigated')}; e['body']=x.read(150).decode('utf-8','replace')
-    except Exception as x: e['why']=str(x)[:80]
-    e['at']=round(time.time()-T0,1); return e
-T0=time.time(); A=[e for e in L if 'jmp2.uk' not in e['url']]; B=[e for e in L if 'jmp2.uk' in e['url']]
-with ThreadPoolExecutor(13) as p:
-    F=p.map(pic,A)
-    n429=0
-    for e in B:
-        slow(e); print('RES '+json.dumps(e),flush=True)
-        if e['why']=='HTTP 429':
-            n429+=1
-            if n429>=4: break
-        time.sleep(1.5)
-    for e in F: print('RES '+json.dumps(e),flush=True)
+        with op.open(urllib.request.Request(e['url'],headers=h),timeout=20) as r: d=r.read(3000); e['st']=r.status; e['at']=r.geturl()[:110]
+    except urllib.error.HTTPError as x: d=x.read(3000); e['st']=x.code; e['at']=(x.headers.get('location') or x.geturl())[:150]; e['srv']=str(x.headers.get('server'))+' '+str(x.headers.get('x-cache'))+' '+str(x.headers.get('x-amz-cf-pop'))
+    except Exception as x: d=b''; e['st']=str(x)[:60]
+    t=re.sub(r'<(style|script).*?</\1>','',d.decode('utf-8','replace'),flags=re.S); e['body']=re.sub(r'\s+',' ',re.sub(r'<[^>]+>',' ',t)).strip()[:230]; return e
+S=[e for e in L if 'jmp2.uk' in e['url']]
+for e in S: go(e,False); print('RES '+json.dumps(e),flush=True); time.sleep(3)
+with ThreadPoolExecutor(25) as p:
+    for e in p.map(go,[e for e in L if 'jmp2.uk' not in e['url']]): print('RES '+json.dumps(e),flush=True)
