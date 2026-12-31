@@ -29,7 +29,7 @@ def language(group,e,langs,places):
     if e.get('fr') or group in PICKED: return False
     if re.search(r'\brsi la \d|en espa[nñ]ol|\bespa[nñ]ol\b',e['name'],re.I): return True
     if langs: 
-        if not SPEAK&set(langs): return True
+        if not SPEAK&set(langs) or group[:2]>'10' and langs[0] not in SPEAK: return True      # your country groups may mix in a local language
     elif OTHERTALK.search(e['name']): return True
     if places: return not HOME&set(places)
     return e['id'].partition('@')[0].rpartition('.')[2].upper() in NOTFROM
