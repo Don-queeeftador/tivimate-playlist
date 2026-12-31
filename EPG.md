@@ -1,6 +1,6 @@
-# TV guide, 2026-12-31 11:40 UTC
+# TV guide, 2026-12-31 12:04 UTC
 
-**945 of 1196 channels have a TV guide.** The rest have no schedule in any of the free guides checked, so they show a short channel description instead.
+**947 of 1197 channels have a TV guide.** The rest have no schedule in any of the free guides checked, so they show a short channel description instead.
 
 | Group | With guide | Without |
 |---|---|---|
@@ -12,12 +12,12 @@
 | 06 South Africa | 5 | 8 |
 | 07 Kenya | 3 | 5 |
 | 08 France | 100 | 27 |
-| 09 Belgium | 8 | 2 |
+| 09 Belgium | 9 | 2 |
 | 10 Switzerland | 10 | 0 |
 | 11 Sports | 93 | 13 |
 | 12 Music | 68 | 27 |
-| 12 Music - Trace and Caribbean | 10 | 23 |
-| 13 Entertainment | 123 | 33 |
+| 12 Music - Trace and Caribbean | 10 | 22 |
+| 13 Entertainment | 124 | 33 |
 | 14 African Movies & Series | 7 | 6 |
 | 14 Movies / Canada | 4 | 0 |
 | 14 Movies / France | 36 | 2 |
@@ -64,9 +64,9 @@
 
 **12 Music:** 30A Music (720p); ACE Country Radio KPVM-LD (480p); Afrobeat TV Entertainment (1080p); AnimationVideoPhoto WebTV (720p); BPX TV Radio (720p); California Music Channel (1080p); Celeb TV UK (1080p); CKNO-FM (616p); CMC-USA Country Music Channel (720p); DG:Radio (1080p); Harmony Gospel Music TV (1080p); HMI PROMZ NEWS (720p); iHypnosis TV (360p); LIVExLIVE (1080p); Stingray Everything '80s (1080p); Stingray Holiday Hits (1080p); Stingray TikTok Radio (1080p); The Country Network (1080p); The Indie Beat Television (720p); Tjil TV (720p); Today Radio (720p); TVS Music Network (720p); Video Mix TV (1080p); WVCU-LP (1080p); X 102.7 FM (720p); MCN6 Music Channel (1080p) [Not 24/7]; Star 101 FM (720p) [Not 24/7]
 
-**12 Music - Trace and Caribbean:** 98.1 Pearl FM (720p); Fame95 FM (614p); Hype Radio TV (1080p); Identite Tele Caraibes (548p); Madras FM TV (1080p); Radio Tele Hit (480p); RHT Guadeloupe (720p); Scorch TV (1080p); Smash Radio TT (720p); Tele Zoukla; Trace Afrikora (1080p); Trace Ayiti (1080p); Trace Christmas (1080p); Trace Ivoire (1080p); Trace Jama (1080p); Trace Kitoko (1080p); Trace Mboa (1080p); Trace Muzika (1080p); Trace Mziki (1080p); Trace Naija (1080p); Trace Ngoma (1080p); Trace Vanilla Islands (1080p); VAM TV (720p)
+**12 Music - Trace and Caribbean:** 98.1 Pearl FM (720p); Fame95 FM (614p); Hype Radio TV (1080p); Identite Tele Caraibes (548p); Madras FM TV (1080p); RHT Guadeloupe (720p); Scorch TV (1080p); Smash Radio TT (720p); Tele Zoukla; Trace Afrikora (1080p); Trace Ayiti (1080p); Trace Christmas (1080p); Trace Ivoire (1080p); Trace Jama (1080p); Trace Kitoko (1080p); Trace Mboa (1080p); Trace Muzika (1080p); Trace Mziki (1080p); Trace Naija (1080p); Trace Ngoma (1080p); Trace Vanilla Islands (1080p); VAM TV (720p)
 
-**13 Entertainment:** 30A Georgia Hollywood Review (720p); 30A Sidewalks (720p); 30A Television Channel (720p); Absolute Reality by WE TV (1080p); Adult Swim Daily Live Action (1080p); Adult Swim Dream Corp LLC (1080p); Adult Swim Off The Air (1080p); Adult Swim Tim and Eric (1080p); Chandel TV (720p); EVI TV (720p); FORT TV (480p); GlobalWorldTV (720p); Island Luck TV (720p); K-Content by CJ ENM (1080p); KMCT-TV 39.1; Merit Street (1080p); MHZ (720p); Property & Reno (1080p); RTNB Divertissement; Tele Boston (480p); TeleMIX (720p); TVS Flashback Network (360p); TVS Vintage Network (360p); WWON-TV Channel 48; Young Hollywood (720p); YTA TV (720p); Atlantic TV [Not 24/7]; MCN6 Main Channel (1080p) [Not 24/7]; Turismo HD (720p) [Not 24/7]; Adult Swim Channel 5 (1080p) [Geo-blocked]; Adult Swim Infomercials (1080p) [Geo-blocked]; Adult Swim Last Stream On The Left (1080p) [Geo-blocked]; Adult Swim Metalocalypse (1080p) [Geo-blocked]
+**13 Entertainment:** 30A Georgia Hollywood Review (720p); 30A Sidewalks (720p); 30A Television Channel (720p); Absolute Reality by WE TV (1080p); Adult Swim Daily Live Action (1080p); Adult Swim Dream Corp LLC (1080p); Adult Swim Off The Air (1080p); Adult Swim Tim and Eric (1080p); Chandel TV (720p); EVI TV (720p); FORT TV (480p); GlobalWorldTV (720p); Island Luck TV (720p); K-Content by CJ ENM (1080p); KMCT-TV 39.1; Merit Street (1080p); MHZ (720p); Property & Reno (1080p); RTNB Divertissement; Tele Boston (480p); TeleMIX (720p); TVS Flashback Network (360p); TVS Vintage Network (360p); WWON-TV Channel 48; Young Hollywood (1080p); YTA TV (720p); Atlantic TV [Not 24/7]; MCN6 Main Channel (1080p) [Not 24/7]; Turismo HD (720p) [Not 24/7]; Adult Swim Channel 5 (1080p) [Geo-blocked]; Adult Swim Infomercials (1080p) [Geo-blocked]; Adult Swim Last Stream On The Left (1080p) [Geo-blocked]; Adult Swim Metalocalypse (1080p) [Geo-blocked]
 
 **14 African Movies & Series:** Lollywood HD TV; RTI 2 (1080p); Afriwood Blockbuster (720p); Demand Africa; TidPix-Authentically African (1080p); True African (720p)
 
