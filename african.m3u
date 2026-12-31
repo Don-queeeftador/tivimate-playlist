@@ -2,6 +2,14 @@
 # The channels of the group "14 African Movies & Series": films and series made in Africa. French ones go first.
 # A channel can be here more than once: the extra links are backups, and the nightly test keeps the best one that works.
 # To take a channel out of the group, delete its lines. Links for the same channel in the other lists are used too.
+#EXTINF:-1 tvg-id="RTI1.ci" tvg-logo="https://i.imgur.com/TybQZQS.png" group-title="French",RTI 1 (1080p)
+https://cdnapisec.kaltura.com/p/6234172/sp/623417200/playManifest/entryId/1_l7esl2lg/protocol/https/format/applehttp/a.m3u8
+#EXTINF:-1 tvg-id="RTI2.ci" tvg-logo="https://i.imgur.com/73ueXrp.png" group-title="French",RTI 2 (1080p)
+https://cdnapisec.kaltura.com/p/6234172/sp/623417200/playManifest/entryId/1_i50dd97e/protocol/https/format/applehttp/a.m3u8
+#EXTINF:-1 tvg-id="AlloCine.cm" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Allo%20Cine.jpeg" group-title="French",Allo Cine (1080p)
+https://d1yl6bf4hrzbr0.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-5km3zs4zs9sp0/allo.m3u8
+#EXTINF:-1 tvg-id="LollywoodHDTV.cd" tvg-logo="https://i.imgur.com/fQhrsdr.png" group-title="French",Lollywood HD TV
+https://stream.berosat.live/hls/lollywood-hd/lollywood-hd.m3u8
 #EXTINF:-1 tvg-id="NCI.ci" tvg-logo="https://i.imgur.com/I3pv69r.png" group-title="French",NCI (1080p)
 https://cdnapisec.kaltura.com/p/5571652/sp/5571652/playManifest/entryId/1_no7nfr0h/deliveryProfileId/672/protocol/https/format/applehttp/a.m3u8
 #EXTINF:-1 tvg-id="NCI.ci" tvg-logo="https://i.imgur.com/I3pv69r.png" group-title="French",NCI (1080p)
@@ -10,14 +18,6 @@ https://pixa.cdn.easybroadcast.fr/nci/nci.isml/index.m3u8
 https://strhls.streamakaci.tv/str_lifetv_lifetv/str_lifetv_multi/playlist.m3u8
 #EXTINF:-1 tvg-id="LifeTV.ci" tvg-logo="https://i.imgur.com/iz9qHZk.png" group-title="French",Life TV (1080p)
 https://strhlslb01.streamakaci.tv/str_lifetv_lifetv/str_lifetv_multi/playlist.m3u8
-#EXTINF:-1 tvg-id="RTI1.ci" tvg-logo="https://i.imgur.com/TybQZQS.png" group-title="French",RTI 1
-https://www.enovativecdn.com/rticdn/smil:rti1.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="RTI1.ci" tvg-logo="https://i.imgur.com/TybQZQS.png" group-title="French",RTI 1
-https://uvotv-aniview.global.ssl.fastly.net/hls/live/2119033/rti/playlist.m3u8
-#EXTINF:-1 tvg-id="MyMovieFrench.cm" tvg-logo="https://i.imgur.com/S5r0BB9.png" group-title="French",My Movies French
-https://uvotv-aniview.global.ssl.fastly.net/hls/live/2120430/mymoviesfrench/playlist.m3u8
-#EXTINF:-1 tvg-id="Canal2Movies.cm" tvg-logo="https://i.imgur.com/WLqwk3t.png" group-title="French",Canal 2 Movies
-https://uvotv-aniview.global.ssl.fastly.net/hls/live/2120430/canal2movies/playlist.m3u8
 #EXTINF:-1 tvg-id="RTB.bf" tvg-logo="https://i.imgur.com/BFfLV0y.png" group-title="French",RTB (360p) [Not 24/7]
 https://edge12.vedge.infomaniak.com/livecast/ik:rtblive1_8/manifest.m3u8
 #EXTINF:-1 tvg-id="RTB.bf" tvg-logo="https://i.imgur.com/BFfLV0y.png" group-title="French",RTB [Not 24/7]

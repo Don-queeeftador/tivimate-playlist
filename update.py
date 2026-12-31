@@ -2,7 +2,7 @@
 import collections,datetime,os,random,re,sys,threading,time
 from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import urlparse
-import channels,checker,geolock,placeholder
+import channels,checker,placeholder
 OUT='TiviMate_Playlist.m3u'
 WORKERS=int(os.environ.get('WORKERS','120')); PER_HOST=int(os.environ.get('PER_HOST','6')); PAUSE=int(os.environ.get('PAUSE','120'))
 hosts=collections.defaultdict(lambda:threading.Semaphore(PER_HOST)); lock=threading.Lock()
@@ -71,28 +71,20 @@ def main():
         if c['why'] is None and o['why']: o.update(url=c['url'],ua=c['ua'],ref=c['ref'],why=None); fixed+=1
     print('stand-in picture: %d of %d links'%placeholder.all_or_none(every),flush=True)
     film=lambda g:g[:9] in('14 Movies','15 Series')
-    keep=set(); place={}; gone=[]; locks=0                          # one copy of each channel: the best one that works, in the first group that lists it
+    keep=set(); place={}; gone=[]                          # one copy of each channel: the best one that works, in the first group that lists it
     for s in sets:
         ok=[e for _,e in s if not e['why']]
-        if not ok:
-            g,e=min(s,key=lambda x:x[1]['ord']); L=[(x,y) for x,y in s if geolock.locked(y)]; at=None
-            if L: x,y=max(L,key=lambda z:channels.q(z[1]['name'])); at=geolock.group(g,y) or geolock.group(x,y)
-            if at: place.setdefault(at,[]).append(dict(y,name=e['name'],geo=False,pt=False,rank=0,at=None)); locks+=1       # refused only because the test runs in the US
-            else: gone.append((g,e))
-            continue
+        if not ok: g,e=min(s,key=lambda x:x[1]['ord']); gone.append((g,e)); continue
         b=min(ok,key=lambda e:(e['geo'] or e['pt'],channels.PAID.search(e['url']) is not None,-channels.q(e['name']),e['ord'])); f,first=min(s,key=lambda x:x[1]['ord']); at=next(g for g,e in s if e is b); f=at if film(f) and film(at) else f; keep.add(id(b)); place.setdefault(f,[]).append(b); b['at']=first['ord'] if first['rank']==0 else None
         if first['rank']==0: b['rank']=0
     good={}
     for g,E in place.items(): good[g]=sorted(E,key=lambda e:(e['geo'] or e['pt'],e['geo'],e['rank'],e['at'] or 0,channels.key(e['name'])))
-    for g,E in good.items():
-        if g.startswith(geolock.GROUP):
-            for e in E: e['geo']=False
-    n=sum(map(len,good.values()))-locks; prev=open(OUT,encoding='utf-8').read().count('#EXTINF') if os.path.exists(OUT) else 0
+    n=sum(map(len,good.values())); prev=open(OUT,encoding='utf-8').read().count('#EXTINF') if os.path.exists(OUT) else 0
     print(f'{len(every)} links are {total} different channels'); print(f'{n} of {total} channels work; {fixed} fixed with a new link; last list had {prev}')
     if n<max(int(os.environ.get('MIN_OK','500')),prev*0.25): sys.exit('Far fewer working channels than usual: likely a network problem here, so the old playlist stays.')
     open(OUT,'w',encoding='utf-8',newline='\n').write(channels.render(good))
-    R=[f'# Playlist check, {datetime.datetime.now(datetime.timezone.utc):%Y-%m-%d %H:%M} UTC','',f'**{n} of {total} channels work.** {locks} more play only in their own country, so they are listed without a test. {total-n-locks} were removed, {fixed} got a new link. Each channel is listed once; {len(every)-total} extra copies were left out.','','Left out by region: '+', '.join(f'{k} {v}' for k,v in channels.LEFT.most_common())+'. The list of regions is in `regions.py`.','','| Group | Work | Removed |','|---|---|---|']
-    R+=[f'| {g.replace("|","/")} | {len(good.get(g,[]))} | {sum(x==g for x,_ in gone)} |' for g in sorted({*groups,*good})]
+    R=[f'# Playlist check, {datetime.datetime.now(datetime.timezone.utc):%Y-%m-%d %H:%M} UTC','',f'**{n} of {total} channels work.** {total-n} were removed, {fixed} got a new link. Each channel is listed once; {len(every)-total} extra copies were left out.','','Left out by region: '+', '.join(f'{k} {v}' for k,v in channels.LEFT.most_common())+'. The list of regions is in `regions.py`.','','| Group | Work | Removed |','|---|---|---|']
+    R+=[f'| {g.replace("|","/")} | {len(good.get(g,[]))} | {sum(x==g for x,_ in gone)} |' for g in sorted(groups)]
     R+=['','## Why channels were removed','']+[f'- {w}: {c}' for w,c in collections.Counter(e['why'] for _,e in gone).most_common()]
     R+=['','## Removed channels','','They are tested again every day and return on their own if they come back.','']
     for g in sorted(groups):

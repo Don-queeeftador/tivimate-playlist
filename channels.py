@@ -1,7 +1,7 @@
 """Collects the channel lists, cleans and sorts them. Used by update.py."""
 import re,csv,glob,gzip,json,collections,unicodedata,os,subprocess,time,urllib.request
 from urllib.parse import quote
-import films,geolock,regions,usnews
+import films,regions,usnews,usonly
 S=os.environ.get('SRC_DIR','src')+'/'
 OFFICIAL={'PlutoTV':('plu','us gb ca fr'),'SamsungTVPlus':('stvp','us gb ca ie au nz fr be')}
 RAW='https://raw.githubusercontent.com/'
@@ -67,6 +67,7 @@ NOTSPORT=re.compile(r'poker|\bwpt\b|pocket\.watch|meateater|podcast|joe media|di
 ALSO={'Golazo Network':'CBS Sports Golazo Network','beIN Sports XTRA ñ':'beIN SPORTS XTRA en Espanol','FloHockey 24/7':'FloHockey','Rally.TV FAST+':'Rally TV','Strongman Champion League':'Strongman Champions League','Trace Sport Stars':'Trace Sports Stars','MLB Channel':'MLB','PFL MMA':'PFL','ViX Deportes 24/7':'ViX Deportes','FIFA +':'FIFA+'}
 MUSIC=re.compile(r'^(music|musique)',re.I)
 TRACE=re.compile(r'^trace\b',re.I); ISLANDS=re.compile(r'\.(mq|gp|gf|ht|tt|jm|sx|cw|lc|bb|dm|gd|bs)(@|$)',re.I); TOGETHER='12 Music - Trace and Caribbean'
+RTI='https://cdnapisec.kaltura.com/p/6234172/sp/623417200/playManifest/entryId/'
 AFRICAN='14 African Movies & Series'                       # films and series made in Africa; african.m3u has the channels
 PAID=re.compile(r'//channels\.trace\.plus/')            # Trace+ sells these, so a free link to the same channel wins
 KEPT=set('AFRICA_EN_hd AFRICA_FR_hd AYITI_hd CARIBBEAN_hd GOSPEL_FR_hd GOSPEL_ROA_hd JAMA_hd KITOKO_hd MBOA_hd MUZIKA_hd MZIKI_hd NAIJA_hd TERANGA_hd TOCA_hd TRACE_CHRISTMAS_hd TRACE_IVOIRE_hd URBAN_INTER_hd VANILLA_hd'.split())   # the ones already in the list; no others get added
@@ -149,6 +150,7 @@ def collect():
         if k=='fr':
             for e in parse(S+'free_france.m3u8'): add(g,e,0)   # main national channels stay on top
         for e in parse(S+f'ghp_{k}.m3u'): add(g,e)
+    add('01 Ivory Coast',dict(name='RTI La 3 (1080p)',id='RTILa3.ci',logo='https://i.imgur.com/HdNshgF.png',group='',ua='',ref='',url=RTI+'1_vobpak2o/protocol/https/format/applehttp/a.m3u8'))      # RTI's own free stream, from rtiplay.ci
     for k in('animation','kids'):                              # English-language only
         for e in parse(S+f'ghp_{k}.m3u'):
             if english(e): e['name']=re.sub(r' \((?:Germany|Sweden)\)','',e['name']); n=clean(e['name'])[0]; add('22 Anime' if ANIME.search(n) else '23 Animation' if k=='animation' and TOONS.search(n) else '24 Kids',e)
@@ -179,7 +181,7 @@ def collect():
             go=[e for e in groups[g] if usnews.name(e)]
             for e in go: r=re.search(r'\s*\(\d+[pi]\)',e['name']); e['name']=usnews.name(e)+(r[0] if r else ''); e['news']=1
             if g!=usnews.GROUP: groups[usnews.GROUP].extend(go); groups[g]=[e for e in groups[g] if e not in go]
-    for g,e in geolock.more(S,parse,films.flat):               # channels that only play in one country; repeats of the ones above drop out later
+    for g,e in usonly.more(S,parse,films.flat):                # free channels that only play in the US
         if e['url'] not in seen: add(g,e)
     kinds={k:{e['id'].partition('@')[0] for e in parse(S+f'ghp_{f}.m3u') if e['id']} for k,f in((films.FILM,'movies'),(films.SERIES,'series'))}
     for g in list(groups):                                     # film and series channels: one group per country
@@ -194,9 +196,9 @@ def collect():
             if to!=g: go.append((to,e))
         for to,e in go: groups.setdefault(to,[]).append(e)
         if go: out={id(e) for _,e in go}; groups[g]=[e for e in groups[g] if id(e) not in out]
-    for g in groups:
-        if g.startswith(geolock.GROUP):
-            for e in groups[g]: e['ord']+=9000000               # a channel that is also in another group stays there
+    for L in groups.values():
+        for e in L:
+            if e.get('late'): e['ord']+=9000000                # a channel that is already in another group stays there
     regions.load(S); LEFT.clear()
     for g in list(groups):
         stay=[]
@@ -261,5 +263,5 @@ def render(groups):
             if e['ref']: h.append('Referer='+e['ref'])
             if h: u+='|'+'&'.join(h)
             logo=quote(e['logo'].replace('"',''),safe=SAFE)
-            L+=[f'#EXTINF:-1 tvg-id="{e["id"].partition("@")[0]}" tvg-logo="{logo}" group-title="{g}",{n}',u]
+            L+=[f'#EXTINF:-1 tvg-id="{e.get("gid") or e["id"].partition("@")[0]}" tvg-logo="{logo}" group-title="{g}",{n}',u]
     return '\n'.join(L)+'\n'
