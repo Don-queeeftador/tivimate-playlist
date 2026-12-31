@@ -1,25 +1,22 @@
-import functools
+import functools,json,re,urllib.request
 print=functools.partial(print,flush=True)
-import json,re,urllib.request,uuid,time
-import checker
-W=json.load(open('tubi.json')); U={m:n for n,u in W for m in re.findall(r'[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f-]{22}',u)}; print('UU',len(W),len(U))
-def get(u):
-    with urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':checker.UA,'Accept-Language':'en-US'}),timeout=25) as r: return r.read().decode('utf-8','replace')
-t=get('https://tubitv.com/live'); ids=sorted(set(re.findall(r'(?<![\w.-])(\d{6}|4000\d{5})(?![\w.-])',t))); print('IDS',len(ids),ids[:5],ids[-5:])
-dev=str(uuid.uuid4()); R=[]
-for i in range(0,min(len(ids),900),60):
-    try: d=json.loads(get(f'https://epg-cdn.production-public.tubi.io/content/epg/programming?platform=web&device_id={dev}&limit_resolutions%5B%5D=h264_1080p&lookahead=1&content_id='+'%2C'.join(ids[i:i+60])))
-    except Exception as x: print('ERR',i,x); continue
-    if not R: print('KEYS',list(d),str(d.get('rows',d))[:1500])
-    R+=d.get('rows',[]); time.sleep(1)
-print('ROWS',len(R)); T=json.dumps(R); print('FOUND',sum(u in T for u in U))
-for r in R:
-    s=json.dumps(r); m=[n for u,n in U.items() if u in s]; print('CH',r.get('content_id'),'|',r.get('title'),'|',m,'|',len(r.get('programs',[])))
-
-import subprocess,base64
-P=open('pl.m3u',encoding='utf-8').read().split('\n')
-for n in('BBC Drama','Miramax Channel','Real Crime','Crime & Justice','Antiques Road Trip','MagellanTV TV Now','Real Disaster Channel','Property & Reno','WBTV Nikita','WBTV Mysterious Worlds','WBTV Crime scenes','WBTV Living With Evil','WBTV Sweet Escapes','Tastemade Travel'):
-    u=next((P[i+1] for i,l in enumerate(P) if l.rpartition('",')[2].startswith(n+' (')),None)
-    try: r=subprocess.run(['ffmpeg','-v','error','-user_agent',checker.UA,'-allowed_segment_extensions','ALL','-i',u.split('|')[0],'-frames:v','1','-vf','scale=256:144','-q:v','7','-f','mjpeg','-'],capture_output=True,timeout=40).stdout
-    except Exception as x: r=b''
-    print('RES '+json.dumps(dict(n=n,t=time.strftime('%H:%M:%S',time.gmtime()),pic=[base64.b64encode(r).decode()])))
+import epg,usonly,uuid
+from concurrent.futures import ThreadPoolExecutor
+u='https://epg-cdn.production-public.tubi.io/content/epg/programming?platform=web&device_id='+str(uuid.uuid4())+'&lookahead=2&content_id='+'%2C'.join(usonly.tubi())
+d=epg.grab(u); t=epg.text(d); J=json.loads(d)
+print('PRG',json.dumps(J['rows'][0]['programs'][0])[:900])
+print('XML',t.count('<channel'),t.count('<programme'),re.findall(r'<programme.*',t)[0][:400],re.findall(r'<programme.*',t)[-1][:200])
+now=epg.datetime.datetime.utcnow(); P=epg.programmes(t,set(usonly.tubi()),now-epg.datetime.timedelta(hours=3),now+epg.datetime.timedelta(hours=60)); print('PARSED',{k:(len(v),str(max(v))) for k,v in P.items()})
+for r in J['rows']: print('LOGO '+json.dumps([r['content_id'],r['title'],r.get('images',{}).get('thumbnail'),(r.get('description') or '')[:140]]))
+L={}
+for m in re.finditer(r'tvg-id="([^"]*)" tvg-logo="([^"]*)" group-title="[^"]*",(.*)',open('pl.m3u',encoding='utf-8').read()):
+    if m[1].startswith(('samsung.','roku.','info.','name.')) or m[1] in('PBS.us','MagellanTVNow.us','RTI1.ci','RTI2.ci','RTILa3.ci','AlloCine.cm','LollywoodHDTV.cd','AntiquesRoadTrip.us'): L[m[3]]=m[2]
+for r in J['rows']: L['T '+r['title']]=(r['images'].get('thumbnail') or [''])[0]
+def chk(x):
+    n,u=x
+    if not u: return n,'none'
+    try:
+        with urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'TiviMate/5.1.6 (Android 11)'}),timeout=25) as r: b=r.read(); return n,f'{r.status} {r.headers.get("content-type")} {len(b)}'
+    except Exception as z: return n,str(z)[:80]
+with ThreadPoolExecutor(10) as p: R=list(p.map(chk,L.items()))
+print('LOGOS ok',sum('200 image' in s for _,s in R),'of',len(R)); print('BAD',[x for x in R if '200 image' not in x[1]])
