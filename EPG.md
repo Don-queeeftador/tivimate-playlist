@@ -1,11 +1,11 @@
-# TV guide, 2026-12-31 16:54 UTC
+# TV guide, 2026-12-31 16:56 UTC
 
-**946 of 1198 channels have a TV guide.** The rest have no schedule in any of the free guides checked, so they show a short channel description instead.
+**947 of 1198 channels have a TV guide.** The rest have no schedule in any of the free guides checked, so they show a short channel description instead.
 
 | Group | With guide | Without |
 |---|---|---|
 | 01 Ivory Coast | 4 | 5 |
-| 02 Cameroon | 1 | 8 |
+| 02 Cameroon | 2 | 7 |
 | 03 Senegal | 0 | 8 |
 | 04 Ghana | 0 | 5 |
 | 05 Nigeria | 3 | 27 |
@@ -44,7 +44,7 @@
 
 **01 Ivory Coast:** Afroculture TV; Ivoire Channel (720p); RTI La 3 (1080p); RTVC (720p); BS TV (1080p) [Not 24/7]
 
-**02 Cameroon:** CAM 10 TV (720p); CRTV Sports and Entertainment SD (360p); Dream Channel (1080p); For You TV; Laura Dave Media TV (720p); PLEX TV (720p); Play TV (Cameroon) (720p) [Not 24/7]; Balafon TV [Geo-blocked]
+**02 Cameroon:** CAM 10 TV (720p); CRTV Sports and Entertainment SD (360p); Dream Channel (1080p); For You TV; Laura Dave Media TV (720p); PLEX TV (720p); Play TV (Cameroon) (720p) [Not 24/7]
 
 **03 Senegal:** Ahlou Sunnah TV; GMS TV (1080p); Louga TV (480p); A2i Music (720p) [Not 24/7]; A2i Religion (720p) [Not 24/7]; SenJeunes TV (480p) [Not 24/7]; Diaspora 24 [Geo-blocked]; Seneweb TV [Geo-blocked]
 
