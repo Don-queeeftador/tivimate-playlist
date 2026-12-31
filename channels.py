@@ -81,10 +81,10 @@ def official():
                 if kind and not c.get('license_url'):
                     yield kind,dict(name=ALSO.get(name,name),id='',logo=c.get('logo') or '',group='',ua=tv,ref='',url=f'https://jmp2.uk/{slug}-{i}.m3u8')
 drop=collections.Counter(); dropped=[]
-NOTWANTED={'ibmsoultv.gn','ibm soul tv'}                   # channels you had taken out, by id or name; they stay out of every group
+NOTWANTED={'ibmsoultv.gn','ibm soul tv','tracebrazuca.fr','tracetoca.fr','tracelatina.fr'}; NOTNAMED=re.compile(r'^trace (brazuca|brasil|toca|latina)\b',re.I)                   # channels you had taken out, by id or name; they stay out of every group
 def why(e):
     u=e['url']
-    if e['id'].partition('@')[0].casefold() in NOTWANTED or key(clean(e['name'])[0]) in NOTWANTED: return 'taken out on request'
+    if NOTNAMED.match(e['name']) or e['id'].partition('@')[0].casefold() in NOTWANTED or key(clean(e['name'])[0]) in NOTWANTED: return 'taken out on request'
     if not re.match(r'^(https?|rtmp|rtsp)://',u): return 'no usable stream link'
     if PAGE.match(u): return 'YouTube/Twitch/Dailymotion web page'
     if SHADY.search(u): return 'proxied re-stream'
