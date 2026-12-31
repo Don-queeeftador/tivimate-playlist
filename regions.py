@@ -19,6 +19,20 @@ WORLD={'Albania':'AL','Armenia':'AM','Azerbaijan':'AZ','Bosnia and Herzegovina':
  'Argentina':'AR','Brazil':'BR','Chile':'CL','Peru':'PE','Paraguay':'PY','Venezuela':'VE','Germany':'DE','Austria':'DE','China':'CN','Hong Kong':'HK','Indonesia':'ID','India':'IN','Japan':'JP','North Korea':'KP','South Korea':'KR','Kazakhstan':'KZ','Mongolia':'MN','Macau':'MO','Taiwan':'TW','Turkmenistan':'TM',
  'United Arab Emirates':'AE','Egypt':'EG','Israel':'IL','Iraq':'IQ','Iran':'IR','Lebanon':'LB','Qatar':'QA','Saudi Arabia':'SA','Turkey':'TR'}
 NAMED=[(re.compile(p,re.I),r) for p,r in ((r'latin ?america|\blat ?am\b|latinoam[eé]rica','South America'),(r'middle east|\barabia\b|\barabic\b','Middle East'),(r'\basia\b','Asia'),(r'\bCEE\b|\badria\b|\b(ukraine|poland|romania|hungary|russia|czechia|bulgaria)\b','Eastern Europe'),(r'\b(brazil|brasil|argentina|colombia|chile|peru|venezuela)\b','South America'))]
+KEEP_WORLD={'USA','UK','France','Switzerland','Canada'}      # the only countries that get a "World | ..." group; every other one is left out
+# Only channels in French or English. The Trace and African groups, picked by hand, are left as they are.
+SPEAK={'fra','eng'}; PICKED=('12 Music - Trace and Caribbean','14 African Movies & Series')
+NOTFROM=set('IT MX ES PT DK NO SE FI IS NL GR CY AT AD SM'.split()); HOME={'us','gb','ca','fr'}      # countries to leave out, and the Pluto TV countries to keep
+OTHERTALK=re.compile(r'espa[nñ]ol|deportes|noticias|\brtve\b|telemundo|univision|\bvix\b|combate|bar[cç]a 24|real madrid|\been\b|dfb play|peer tv|zona fox',re.I)      # for channels whose language isn't on file
+def language(group,e,langs,places):
+    """True for a channel that isn't in French or English. `places` are the countries whose Pluto TV carries it."""
+    if e.get('fr') or group in PICKED: return False
+    if re.search(r'\brsi la \d|en espa[nñ]ol|\bespa[nñ]ol\b|(flow|vevo|romance) latino|latin pop',e['name'],re.I): return True
+    if langs: 
+        if not SPEAK&set(langs) or group[:2]>'10' and langs[0] not in SPEAK: return True      # your country groups may mix in a local language
+    elif OTHERTALK.search(e['name']): return True
+    if places: return not HOME&set(places)
+    return e['id'].partition('@')[0].rpartition('.')[2].upper() in NOTFROM
 AREA={}; REGION={}
 def load(folder):
     for r in csv.DictReader(open(folder+'feeds.csv',encoding='utf-8')):
@@ -28,8 +42,9 @@ def load(folder):
 def left_out(group,e,langs):
     """The region a channel is left out for, or None to keep it."""
     if group.startswith('World | '):
-        c=WORLD.get(group[8:].split(' (')[0])
+        n=group[8:].split(' (')[0]; c=WORLD.get(n)
         if c: return WHERE[c]
+        if n not in KEEP_WORLD: return 'Other countries'
     if group=='17 News (Arabic)': return 'Middle East'
     for p,r in NAMED:
         if p.search(e['name']): return r
