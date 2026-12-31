@@ -27,7 +27,7 @@ OTHERTALK=re.compile(r'espa[nñ]ol|deportes|noticias|\brtve\b|telemundo|univisio
 def language(group,e,langs,places):
     """True for a channel that isn't in French or English. `places` are the countries whose Pluto TV carries it."""
     if e.get('fr') or group in PICKED: return False
-    if re.search(r'\brsi la \d|en espa[nñ]ol|\bespa[nñ]ol\b',e['name'],re.I): return True
+    if re.search(r'\brsi la \d|en espa[nñ]ol|\bespa[nñ]ol\b|(flow|vevo|romance) latino|latin pop',e['name'],re.I): return True
     if langs: 
         if not SPEAK&set(langs) or group[:2]>'10' and langs[0] not in SPEAK: return True      # your country groups may mix in a local language
     elif OTHERTALK.search(e['name']): return True
