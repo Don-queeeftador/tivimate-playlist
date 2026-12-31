@@ -1,6 +1,6 @@
-# TV guide, 2026-12-31 11:25 UTC
+# TV guide, 2026-12-31 11:29 UTC
 
-**953 of 1254 channels have a TV guide.** The rest have no schedule in any of the free guides checked, so they show a short channel description instead.
+**965 of 1254 channels have a TV guide.** The rest have no schedule in any of the free guides checked, so they show a short channel description instead.
 
 | Group | With guide | Without |
 |---|---|---|
@@ -17,7 +17,7 @@
 | 11 Sports | 90 | 15 |
 | 12 Music | 68 | 27 |
 | 12 Music - Trace and Caribbean | 10 | 23 |
-| 13 Entertainment | 100 | 30 |
+| 13 Entertainment | 101 | 29 |
 | 14 African Movies & Series | 5 | 4 |
 | 14 Movies / Canada | 4 | 0 |
 | 14 Movies / France | 36 | 2 |
@@ -35,16 +35,16 @@
 | 22 Anime | 8 | 0 |
 | 23 Animation | 15 | 7 |
 | 24 Kids | 57 | 7 |
-| 25 Geo-locked / Africa | 0 | 3 |
+| 25 Geo-locked / Africa | 1 | 2 |
 | 25 Geo-locked / Australia | 2 | 0 |
-| 25 Geo-locked / Belgium | 0 | 6 |
-| 25 Geo-locked / Canada | 5 | 6 |
-| 25 Geo-locked / France | 2 | 2 |
-| 25 Geo-locked / New Zealand | 0 | 1 |
+| 25 Geo-locked / Belgium | 2 | 4 |
+| 25 Geo-locked / Canada | 6 | 5 |
+| 25 Geo-locked / France | 3 | 1 |
+| 25 Geo-locked / New Zealand | 1 | 0 |
 | 25 Geo-locked / South Africa | 3 | 0 |
-| 25 Geo-locked / Switzerland | 2 | 3 |
-| 25 Geo-locked / UK | 22 | 2 |
-| 25 Geo-locked / USA | 63 | 34 |
+| 25 Geo-locked / Switzerland | 3 | 2 |
+| 25 Geo-locked / UK | 24 | 0 |
+| 25 Geo-locked / USA | 65 | 32 |
 | World / Canada | 8 | 1 |
 | World / UK | 19 | 8 |
 | World / USA | 4 | 1 |
@@ -75,7 +75,7 @@
 
 **12 Music - Trace and Caribbean:** 98.1 Pearl FM (720p); Fame95 FM (614p); Hype Radio TV (1080p); Identite Tele Caraibes (548p); Madras FM TV (1080p); Radio Tele Hit (480p); RHT Guadeloupe (720p); Scorch TV (1080p); Smash Radio TT (720p); Tele Zoukla; Trace Afrikora (1080p); Trace Ayiti (1080p); Trace Christmas (1080p); Trace Ivoire (1080p); Trace Jama (1080p); Trace Kitoko (1080p); Trace Mboa (1080p); Trace Muzika (1080p); Trace Mziki (1080p); Trace Naija (1080p); Trace Ngoma (1080p); Trace Vanilla Islands (1080p); VAM TV (720p)
 
-**13 Entertainment:** 30A Georgia Hollywood Review (720p); 30A Sidewalks (720p); 30A Television Channel (720p); Absolute Reality by WE TV (1080p); BTV (Uganda) (480p); Chandel TV (720p); EVI TV (720p); FORT TV (480p); GlobalWorldTV (720p); Island Luck TV (720p); K-Content by CJ ENM (1080p); KMCT-TV 39.1; Merit Street (1080p); MHZ (720p); RTNB Divertissement; Tele Boston (480p); TeleMIX (720p); TVS Flashback Network (360p); TVS Vintage Network (360p); WWON-TV Channel 48; Young Hollywood (720p); YTA TV (720p); Atlantic TV [Not 24/7]; MCN6 Main Channel (1080p) [Not 24/7]; Turismo HD (720p) [Not 24/7]; Adult Swim Channel 5 (1080p) [Geo-blocked]; Adult Swim Infomercials (1080p) [Geo-blocked]; Adult Swim Last Stream On The Left (1080p) [Geo-blocked]; Adult Swim Metalocalypse (1080p) [Geo-blocked]; Bondi Rescue (1080p) [Geo-blocked]
+**13 Entertainment:** 30A Georgia Hollywood Review (720p); 30A Sidewalks (720p); 30A Television Channel (720p); Absolute Reality by WE TV (1080p); Chandel TV (720p); EVI TV (720p); FORT TV (480p); GlobalWorldTV (720p); Island Luck TV (720p); K-Content by CJ ENM (1080p); KMCT-TV 39.1; Merit Street (1080p); MHZ (720p); RTNB Divertissement; Tele Boston (480p); TeleMIX (720p); TVS Flashback Network (360p); TVS Vintage Network (360p); WWON-TV Channel 48; Young Hollywood (720p); YTA TV (720p); Atlantic TV [Not 24/7]; MCN6 Main Channel (1080p) [Not 24/7]; Turismo HD (720p) [Not 24/7]; Adult Swim Channel 5 (1080p) [Geo-blocked]; Adult Swim Infomercials (1080p) [Geo-blocked]; Adult Swim Last Stream On The Left (1080p) [Geo-blocked]; Adult Swim Metalocalypse (1080p) [Geo-blocked]; Bondi Rescue (1080p) [Geo-blocked]
 
 **14 African Movies & Series:** Afriwood Blockbuster (720p); Demand Africa; TidPix-Authentically African (1080p); True African (720p)
 
@@ -103,21 +103,17 @@
 
 **24 Kids:** 3ABN Kids (720p); Christian Youth Channel CYC (1080p); Giggle Mug (576p); PBS Kids Alaska (1080p); pocket.watch (1080p); Skwad Play (1080p); TVOKids (720p)
 
-**25 Geo-locked | Africa:** Canal 2 Movies; My Movies French; RTI 1 (1080p)
+**25 Geo-locked | Africa:** Canal 2 Movies; My Movies French
 
-**25 Geo-locked | Belgium:** Canal Z (1080p); Canal Zoom; QU4TRE Liege Media (1080p); RTC Télé Liège; TVcom (1080p); Vedia (1080p)
+**25 Geo-locked | Belgium:** Canal Z (1080p); QU4TRE Liege Media (1080p); RTC Télé Liège; TVcom (1080p)
 
-**25 Geo-locked | Canada:** CBC Heartland (1080p); CBC Kids Channel (1080p); CBC Murdoch Mysteries (1080p); CBC News Explore (1080p); LCN; Ici Radio-Canada Télé (1080p)
+**25 Geo-locked | Canada:** CBC Heartland (1080p); CBC Kids Channel (1080p); CBC Murdoch Mysteries (1080p); CBC News Explore (1080p); Ici Radio-Canada Télé (1080p)
 
-**25 Geo-locked | France:** TiVi5 Monde; TV5Monde Pacifique (1080p)
+**25 Geo-locked | France:** TiVi5 Monde
 
-**25 Geo-locked | New Zealand:** Channel 200 (540p)
+**25 Geo-locked | Switzerland:** Couleur 3 (720p); RTS Info (1080p)
 
-**25 Geo-locked | Switzerland:** Couleur 3 (720p); Leman Bleu (1080p); RTS Info (1080p)
-
-**25 Geo-locked | UK:** BBC Red Button 1 (720p); BBC Scotland (SD)
-
-**25 Geo-locked | USA:** Adult Swim Daily Animated (1080p); Adult Swim Daily Live Action (1080p); Adult Swim Dream Corp LLC (1080p); Adult Swim Off The Air (1080p); Adult Swim Squidbillies (1080p); Adult Swim Tim and Eric (1080p); Adult Swim Toonami (1080p); BBC Top Gear (1080p); Entrepreneur TV (1080p); Lifetime Movie Favorites (720p); Miramax Channel (1080p); Property & Reno (1080p); Real Disaster Channel (1080p); The Young Turks (1080p); WBTV At the Movies (720p); WBTV Chasing Criminals (720p); WBTV Classic Cinema (720p); WBTV Crime scenes (720p); WBTV Family Unscripted (720p); WBTV Generation Drama (720p); WBTV Ghosts are Real (720p); WBTV HBO Boxing (1080p); WBTV How To (720p); WBTV In The Garage (720p); WBTV Living With Evil (720p); WBTV Love and Marriage (720p); WBTV Mysterious Worlds (720p); WBTV Nikita (720p); WBTV Paws and Claws (720p); WBTV Sweet Escapes (720p); WBTV The FBI (720p); WBTV Travel and Adventure (720p); WBTV Unique Lives (720p); WBTV Welcome Home (720p)
+**25 Geo-locked | USA:** Adult Swim Daily Animated (1080p); Adult Swim Daily Live Action (1080p); Adult Swim Dream Corp LLC (1080p); Adult Swim Off The Air (1080p); Adult Swim Squidbillies (1080p); Adult Swim Tim and Eric (1080p); Adult Swim Toonami (1080p); BBC Top Gear (1080p); Entrepreneur TV (1080p); Miramax Channel (1080p); Property & Reno (1080p); The Young Turks (1080p); WBTV At the Movies (720p); WBTV Chasing Criminals (720p); WBTV Classic Cinema (720p); WBTV Crime scenes (720p); WBTV Family Unscripted (720p); WBTV Generation Drama (720p); WBTV Ghosts are Real (720p); WBTV HBO Boxing (1080p); WBTV How To (720p); WBTV In The Garage (720p); WBTV Living With Evil (720p); WBTV Love and Marriage (720p); WBTV Mysterious Worlds (720p); WBTV Nikita (720p); WBTV Paws and Claws (720p); WBTV Sweet Escapes (720p); WBTV The FBI (720p); WBTV Travel and Adventure (720p); WBTV Unique Lives (720p); WBTV Welcome Home (720p)
 
 **World | Canada:** Toronto 360 TV
 
