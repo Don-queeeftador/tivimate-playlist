@@ -196,7 +196,7 @@ def collect():
     for g in list(groups):
         stay=[]
         for e in groups[g]:
-            why_not=regions.left_out(g,e,languages(e))
+            why_not='Not in French or English' if regions.language(g,e,languages(e),films.places(e,S)) else regions.left_out(g,e,languages(e))
             if why_not: LEFT[why_not]+=1
             else: e['name']=e['name'].replace(' (Germany)',''); stay.append(e)    # Pluto TV's UK, French and Spanish channels carry that label
         if stay: groups[g]=stay

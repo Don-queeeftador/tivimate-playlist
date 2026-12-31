@@ -57,12 +57,15 @@ def sources(S,parse):
 LAND={'us':'USA','uk':'UK','gb':'UK','ca':'Canada','fr':'France','es':'Spain','it':'Italy','mx':'Mexico','dk':'Denmark','no':'Norway','se':'Sweden'}
 OTHER='Other countries'; NORDIC={'Denmark','Norway','Sweden'}
 WHERE={}
-def country(e,S):
+def places(e,S):
+    """The countries whose Pluto TV carries this channel."""
     if not WHERE:
         for r,v in pluto(S).items():
             for i in v['channels']: WHERE.setdefault(i,[]).append(r)
         WHERE['']=[]
-    m=re.search(r'plu-([0-9a-f]{24})',e['url']); r=WHERE.get(m[1],[]) if m else []
+    m=re.search(r'plu-([0-9a-f]{24})',e['url']); return WHERE.get(m[1],[]) if m else []
+def country(e,S):
+    r=places(e,S)
     c=next((x for x in('us','gb','ca','fr','es','it','mx','dk','no','se') if x in r),None)
     if not c:
         m=re.search(r'stvp-([A-Z]{2})',e['url']); c=m and m[1].lower()
