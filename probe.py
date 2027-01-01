@@ -2,17 +2,17 @@ import json,re,gzip,html,io,base64,random,subprocess,datetime,os,threading,urlli
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image,ImageDraw,ImageFont
 import checker
-B='https://raw.githubusercontent.com/Don-queeeftador/tivimate-playlist/'
-get=lambda u:urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'x'}),timeout=60).read()
-L=get(B+'main/TiviMate_Playlist.m3u').decode().split('\n'); M=json.loads(get(B+'epg/mapping.json')); g=gzip.decompress(get(B+'epg/guide.xml.gz')).decode(); P={}
+subprocess.run('git init -q /tmp/m; cd /tmp/m; git fetch -q --depth 1 https://github.com/Don-queeeftador/tivimate-playlist.git main && git show FETCH_HEAD:TiviMate_Playlist.m3u > pl.m3u',shell=True,check=True)
+import shutil,sys; shutil.copy('/tmp/m/pl.m3u','TiviMate_Playlist.m3u'); r=subprocess.run([sys.executable,'epg.py'],capture_output=True,text=True); print('BUILD',r.stdout[-700:],r.stderr[-800:])
+L=open('TiviMate_Playlist.m3u',encoding='utf-8').read().split('\n'); M=json.load(open('mapping.json')); g=gzip.open('guide.xml.gz','rt',encoding='utf-8').read(); P={}
 for c,a,b,x in re.findall(r'<programme channel="([^"]*)" start="(\d+) \+0000" stop="(\d+) \+0000">(.*?)</programme>',g): P.setdefault(html.unescape(c),[]).append((a,b,html.unescape(' / '.join(re.findall(r'<(?:title|sub-title)>(.*?)</',x)))))
 R=[]
 for i in range(1,len(L)-1,2):
     t=re.search(r'tvg-id="([^"]*)"',L[i])[1]; u,_,o=L[i+1].partition('|'); gr=re.search(r'group-title="([^"]*)"',L[i])[1]
     R.append(dict(id=t,n=L[i].rpartition('",')[2].split(' (')[0],u=u,ua=(re.search(r'User-Agent=([^&]*)',o) or [0,''])[1],ref=(re.search(r'Referer=([^&]*)',o) or [0,''])[1],g=gr))
-dis=set(json.load(open('dis.json'))); skip=('16 News','12 Music','20 Weather','19 Business'); random.seed(7)
+dis={'UniversalCrime.us','BBCDrama.uk','MyTimeMovieNetworkEast.us','ACCDigitalNetwork.us','TheAsylum.us','HellsKitchen.us','Columbo.us'}; skip=('16 News','12 Music','20 Weather','19 Business'); random.seed(21)
 A=[r for r in R if r['id'] in M and (r['id'] in dis or r['id'].split('__')[0] in dis)]; rest=[r for r in R if r['id'] in M and r not in A and not r['g'].startswith(skip) and 'jmp2.uk' not in r['u'] and not r['id'].startswith('tubi.')]
-A+=random.sample(rest,147-len(A)); print('CHECKING',len(A),'of',len(rest)+len(A))
+A+=random.sample(rest,90-len(A)); print('CHECKING',len(A),'of',len(rest)+len(A))
 def shot(r):
     c=['timeout','-k','2','40','ffmpeg','-v','error','-user_agent',r['ua'] or checker.UA]+(['-headers',f"Referer: {r['ref']}\r\n"] if r['ref'] else [])+['-allowed_segment_extensions','ALL','-i',r['u'],'-frames:v','1','-vf','scale=256:144','-f','image2pipe','-c:v','png','-']
     try: r['pic']=Image.open(io.BytesIO(subprocess.run(c,capture_output=True,timeout=50,stdin=subprocess.DEVNULL).stdout)).convert('RGB')

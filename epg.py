@@ -63,7 +63,9 @@ def regional(name,tid):
 SHARED={('be','fr'),('ch','fr'),('fr','be'),('fr','ch'),('lu','fr'),('mc','fr'),('uk','ie'),('ie','uk'),('ca','us'),('au','nz'),('nz','au')}
 ALIAS={('us','adultswim'):'cartoonnetwork'}                  # listed under the channel it shares its number with
 # no schedule is better than a wrong one: these share a name with a different channel that has a guide
-NOGUIDE={'BTV.ug','TVC.ng','AMCEurope.uk','ClassicCinema.us','name.classiccinema.us','BBCDrama.uk','TrueCrimeNetwork.us','RetroTVEast.us'}
+NOGUIDE={'BTV.ug','TVC.ng','AMCEurope.uk','ClassicCinema.us','name.classiccinema.us','TrueCrimeNetwork.us','RetroTVEast.us','ToonGoggles.us','Outlaw.us'}
+# checked on screen: these run another channel's schedule than their name says
+FIXED={'BBCDrama.uk':('SamsungTVPlus/us','US3700005GP'),'MyTimeMovieNetworkEast.us':('SamsungTVPlus/au','AUBA480000286')}
 PREFER={'KartoonChannel.us':'epg_ripper_US'}                # checked on screen: this guide is the right one
 def links():
     """{link: (service, country)} from the service lists of iptv-org, for links that don't say it themselves."""
@@ -234,7 +236,7 @@ def main():
         for k,r in U.items():
             r['prefer']=PREFER.get(k); r['from']=match.origin(r['url']); w=own_id.get(r['url'].split('|')[0].split('?')[0]); r['from']=w if w and not (r['from'][0] and r['from'][1]) else r['from']
             r['num']=next((x for x in re.findall(r'(?<![A-Z0-9])[A-Z]{2}[A-Z0-9]{5,12}(?![A-Z0-9])',r['url']) if ('SamsungTVPlus',x) in direct),None)
-            v=direct.get(r['svc']) if r['svc'] else None; cand[k]=([(*v,'svc',files[v[0]][0],2)] if v else [])+find(r)
+            v=direct.get(r['svc']) if r['svc'] else FIXED.get(k); cand[k]=([(*v,'svc',files[v[0]][0],2)] if v else [])+find(r)
             for x in cand[k]: want[x[0]].add(x[1])
         grids={(f,i):match.grid(p) for f,w in want.items() for i,p in programmes(read(f),w,now-datetime.timedelta(hours=2),now+datetime.timedelta(hours=26)).items()}
         for k,r in U.items():
@@ -273,6 +275,7 @@ def main():
         for k,(site,p) in json.load(open('collected.json')).items():
             if k in ids and k not in ready and p: prog[k]=p; pick[k]=('site:'+site,k); found+=1
         print('added from collect.py:',found)
+    done=f'{now:%Y%m%d%H%M%S}'; prog={k:v for k,v in prog.items() if max(re.findall(r'stop="(\d{14})',' '.join(v)),default='')>done and k not in NOGUIDE}      # a schedule that has run out is no schedule
     have=sum(r['id'] in prog for r in R)
     try: info=describe([r for r in {r['id']:r for r in R}.values() if r['id'] not in prog],lo,hi)
     except Exception as x: info={}; print('no channel info:',type(x).__name__,x)
