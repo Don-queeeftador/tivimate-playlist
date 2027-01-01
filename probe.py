@@ -1,14 +1,29 @@
-import subprocess,json,re,gzip,sys,html
-r=subprocess.run([sys.executable,'-X','faulthandler','epg.py'],capture_output=True,text=True,timeout=900); print(r.stdout[-3000:]); print(r.stderr[-3500:])
-if r.returncode: sys.exit(1)
-g=gzip.open('guide.xml.gz','rt',encoding='utf-8').read(); M=json.load(open('mapping.json')); cap=json.load(open('cap.json')); P={}
-for c,a,b,x in re.findall(r'<programme channel="([^"]*)" start="(\d+) \+0000" stop="(\d+) \+0000">(.*?)</programme>',g):
-    if c in cap and a<=cap[c]<b: P[c]=re.sub(r'<[^>]+>','¦',re.sub(r'<desc>.*','',x))
-for c in cap: print('NEW '+json.dumps([c,M.get(c),html.unescape(P.get(c,''))[:110]],ensure_ascii=False))
-r=subprocess.run([sys.executable,'epg.py','--quick'],capture_output=True,text=True,timeout=900); print('QUICK',r.stdout[-900:],r.stderr[-1500:])
-M2=json.load(open('mapping.json')); print('QUICK same picks',sum(M.get(k)==v for k,v in M2.items()),'of',len(M2),M2.get('_full'))
-g=gzip.open('guide.xml.gz','rt',encoding='utf-8').read(); import datetime; n=datetime.datetime.utcnow(); E={}
-for c,a,b in re.findall(r'<programme channel="([^"]*)" start="(\d+) \+0000" stop="(\d+)',g):
-    if c in M2: E.setdefault(c,[0,'']); E[c][0]|=a<=n.strftime('%Y%m%d%H%M%S')<b; E[c][1]=max(E[c][1],b)
-print('NOTHING ON NOW',[(c,M2[c][0]) for c,v in E.items() if not v[0]][:40]); print('channels with guide',len(E))
-import base64; b=base64.b64encode(gzip.compress(json.dumps(M).encode(),9)).decode(); [print('MAPB',b[i:i+4000]) for i in range(0,len(b),4000)]
+import json,re,gzip,html,io,base64,random,subprocess,datetime,os,threading,urllib.request
+from concurrent.futures import ThreadPoolExecutor
+from PIL import Image,ImageDraw,ImageFont
+import checker
+B='https://raw.githubusercontent.com/Don-queeeftador/tivimate-playlist/'
+get=lambda u:urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'x'}),timeout=60).read()
+L=get(B+'main/TiviMate_Playlist.m3u').decode().split('\n'); M=json.loads(get(B+'epg/mapping.json')); g=gzip.decompress(get(B+'epg/guide.xml.gz')).decode(); P={}
+for c,a,b,x in re.findall(r'<programme channel="([^"]*)" start="(\d+) \+0000" stop="(\d+) \+0000">(.*?)</programme>',g): P.setdefault(html.unescape(c),[]).append((a,b,html.unescape(' / '.join(re.findall(r'<(?:title|sub-title)>(.*?)</',x)))))
+R=[]
+for i in range(1,len(L)-1,2):
+    t=re.search(r'tvg-id="([^"]*)"',L[i])[1]; u,_,o=L[i+1].partition('|'); gr=re.search(r'group-title="([^"]*)"',L[i])[1]
+    R.append(dict(id=t,n=L[i].rpartition('",')[2].split(' (')[0],u=u,ua=(re.search(r'User-Agent=([^&]*)',o) or [0,''])[1],ref=(re.search(r'Referer=([^&]*)',o) or [0,''])[1],g=gr))
+dis=set(json.load(open('dis.json'))); skip=('16 News','12 Music','20 Weather','19 Business'); random.seed(7)
+A=[r for r in R if r['id'] in M and (r['id'] in dis or r['id'].split('__')[0] in dis)]; rest=[r for r in R if r['id'] in M and r not in A and not r['g'].startswith(skip) and 'jmp2.uk' not in r['u'] and not r['id'].startswith('tubi.')]
+A+=random.sample(rest,147-len(A)); print('CHECKING',len(A),'of',len(rest)+len(A))
+def shot(r):
+    c=['timeout','-k','2','40','ffmpeg','-v','error','-user_agent',r['ua'] or checker.UA]+(['-headers',f"Referer: {r['ref']}\r\n"] if r['ref'] else [])+['-allowed_segment_extensions','ALL','-i',r['u'],'-frames:v','1','-vf','scale=256:144','-f','image2pipe','-c:v','png','-']
+    try: r['pic']=Image.open(io.BytesIO(subprocess.run(c,capture_output=True,timeout=50,stdin=subprocess.DEVNULL).stdout)).convert('RGB')
+    except Exception: r['pic']=None
+    t=datetime.datetime.utcnow().strftime('%Y%m%d%H%M%S'); r['now']=next((x for a,b,x in P.get(r['id'],[]) if a<=t<b),'(nothing)'); return r
+with ThreadPoolExecutor(24) as p: A=[r for r in p.map(shot,A) if r['pic']]
+f=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf',11); W=7
+for s in range(0,len(A),42):
+    Q=A[s:s+42]; im=Image.new('RGB',(W*260,(len(Q)+W-1)//W*188),'white'); d=ImageDraw.Draw(im)
+    for k,r in enumerate(Q):
+        x,y=k%W*260,k//W*188; im.paste(r['pic'],(x+2,y+2)); d.text((x+3,y+147),f"{s+k} {r['n'][:34]}",fill='blue',font=f); d.text((x+3,y+160),r['now'][:40],fill='black',font=f); d.text((x+3,y+172),r['now'][40:80],fill='black',font=f)
+    b=io.BytesIO(); im.save(b,'JPEG',quality=70); z=base64.b64encode(b.getvalue()).decode(); [print(f'SHEET{s//42}:{z[i:i+8000]}') for i in range(0,len(z),8000)]
+for k,r in enumerate(A): print('ROW',k,r['n'],'|',M[r['id']][0],'|',r['now'][:110])
+import sys; sys.stdout.flush(); os._exit(0)
