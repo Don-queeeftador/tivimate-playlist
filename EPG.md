@@ -1,6 +1,6 @@
-# TV guide, 2027-01-01 07:14 UTC
+# TV guide, 2027-01-01 07:17 UTC
 
-**905 of 1190 channels have a TV guide.** The rest have no schedule in any of the free guides checked, so they show a short channel description instead.
+**930 of 1190 channels have a TV guide.** The rest have no schedule in any of the free guides checked, so they show a short channel description instead.
 
 | Group | With guide | Without |
 |---|---|---|
@@ -14,18 +14,18 @@
 | 08 France | 100 | 27 |
 | 09 Belgium | 7 | 2 |
 | 10 Switzerland | 10 | 0 |
-| 11 Sports | 87 | 19 |
-| 12 Music | 64 | 31 |
-| 12 Music - Trace and Caribbean | 9 | 23 |
-| 13 Entertainment | 116 | 39 |
+| 11 Sports | 93 | 13 |
+| 12 Music | 67 | 28 |
+| 12 Music - Trace and Caribbean | 10 | 22 |
+| 13 Entertainment | 120 | 35 |
 | 14 African Movies & Series | 4 | 8 |
 | 14 Movies / Canada | 4 | 0 |
 | 14 Movies / France | 36 | 2 |
 | 14 Movies / Other countries | 2 | 0 |
 | 14 Movies / UK | 5 | 2 |
-| 14 Movies / USA | 66 | 13 |
+| 14 Movies / USA | 69 | 10 |
 | 15 Series / Canada | 18 | 0 |
-| 15 Series / France | 51 | 5 |
+| 15 Series / France | 52 | 4 |
 | 15 Series / UK | 20 | 1 |
 | 15 Series / USA | 139 | 6 |
 | 16 News | 2 | 3 |
@@ -34,10 +34,10 @@
 | 20 Weather | 1 | 1 |
 | 21 Documentaries | 14 | 0 |
 | 22 Anime | 9 | 1 |
-| 23 Animation | 15 | 10 |
-| 24 Kids | 49 | 13 |
+| 23 Animation | 16 | 9 |
+| 24 Kids | 54 | 8 |
 | World / Canada | 7 | 1 |
-| World / UK | 18 | 9 |
+| World / UK | 19 | 8 |
 | World / USA | 3 | 2 |
 
 ## Channels without a guide
@@ -60,13 +60,13 @@
 
 **09 Belgium:** BAM-TV (1080p); Fun Vision (1080p)
 
-**11 Sports:** 30A Golf Kingdom (720p); Fite (1080p); FloHockey (1080p); FloRacing (1080p); Lacrosse TV (720p); Mpira TV (1080p); Rally TV (1080p); Slopes TV (720p); Strongman UK (720p); The Cowboy Channel Canada (1080p); TVS Bowling Network (720p); TVS Boxing (360p); TVS Classic Sports (360p); TVS Sports Bureau (720p); TVS Turbo (360p); TVS Women Sports (720p); XFC TV (720p); TVS Sports (720p) [Not 24/7]; REV'N Action (720p) [Geo-blocked]
+**11 Sports:** 30A Golf Kingdom (720p); Fite (1080p); FloHockey (1080p); FloRacing (1080p); Lacrosse TV (720p); Mpira TV (1080p); Rally TV (1080p); Strongman UK (720p); The Cowboy Channel Canada (1080p); TVS Bowling Network (720p); TVS Sports Bureau (720p); TVS Sports (720p) [Not 24/7]; REV'N Action (720p) [Geo-blocked]
 
-**12 Music:** 30A Music (720p); ACE Country Radio KPVM-LD (480p); Afrobeat TV Entertainment (1080p); AnimationVideoPhoto WebTV (720p); BPX TV Radio (720p); California Music Channel (1080p); Celeb TV UK (1080p); CKNO-FM (616p); CMC-USA Country Music Channel (720p); DG:Radio (1080p); Harmony Gospel Music TV (1080p); HMI PROMZ NEWS (720p); iHypnosis TV (360p); LIVExLIVE (1080p); Movie Music by Stingray (1080p); Qwest TV (1080p); Stingray Everything '80s (1080p); Stingray Holiday Hits (1080p); Stingray Soul Storm (1080p); Stingray TikTok Radio (1080p); The Country Network (1080p); The Indie Beat Television (720p); Tjil TV (720p); Today Radio (720p); TVS Music Network (720p); Video Mix TV (1080p); WVCU-LP (1080p); X 102.7 FM (720p); MCN6 Music Channel (1080p) [Not 24/7]; Spirit TV (720p) [Not 24/7]; Star 101 FM (720p) [Not 24/7]
+**12 Music:** 30A Music (720p); ACE Country Radio KPVM-LD (480p); Afrobeat TV Entertainment (1080p); AnimationVideoPhoto WebTV (720p); BPX TV Radio (720p); California Music Channel (1080p); Celeb TV UK (1080p); CKNO-FM (616p); CMC-USA Country Music Channel (720p); DG:Radio (1080p); Harmony Gospel Music TV (1080p); HMI PROMZ NEWS (720p); iHypnosis TV (360p); LIVExLIVE (1080p); Movie Music by Stingray (1080p); Stingray Everything '80s (1080p); Stingray Holiday Hits (1080p); Stingray TikTok Radio (1080p); The Country Network (1080p); The Indie Beat Television (720p); Tjil TV (720p); Today Radio (720p); TVS Music Network (720p); Video Mix TV (1080p); WVCU-LP (1080p); X 102.7 FM (720p); MCN6 Music Channel (1080p) [Not 24/7]; Star 101 FM (720p) [Not 24/7]
 
-**12 Music - Trace and Caribbean:** 98.1 Pearl FM (720p); Fame95 FM (614p); Hype Radio TV (1080p); Identite Tele Caraibes (548p); Madras FM TV (1080p); RHT Guadeloupe (720p); Scorch TV (1080p); Smash Radio TT (720p); Tele Zoukla; Trace Afrikora (1080p); Trace Ayiti (1080p); Trace Christmas (1080p); Trace Ivoire (1080p); Trace Jama (1080p); Trace Kitoko (1080p); Trace Mboa (1080p); Trace Muzika (1080p); Trace Mziki (1080p); Trace Naija (1080p); Trace Ngoma (1080p); Trace Sport Stars (1080p); Trace Vanilla Islands (1080p); VAM TV (720p)
+**12 Music - Trace and Caribbean:** 98.1 Pearl FM (720p); Fame95 FM (614p); Hype Radio TV (1080p); Identite Tele Caraibes (548p); Madras FM TV (1080p); RHT Guadeloupe (720p); Scorch TV (1080p); Smash Radio TT (720p); Tele Zoukla; Trace Afrikora (1080p); Trace Ayiti (1080p); Trace Christmas (1080p); Trace Ivoire (1080p); Trace Jama (1080p); Trace Kitoko (1080p); Trace Mboa (1080p); Trace Muzika (1080p); Trace Mziki (1080p); Trace Naija (1080p); Trace Ngoma (1080p); Trace Vanilla Islands (1080p); VAM TV (720p)
 
-**13 Entertainment:** 30A Georgia Hollywood Review (720p); 30A Sidewalks (720p); 30A Television Channel (720p); Absolute Reality by WE TV (1080p); Adult Swim Daily Live Action (1080p); Adult Swim Dream Corp LLC (1080p); Adult Swim Off The Air (1080p); Adult Swim Tim and Eric (1080p); BTV (Uganda) (480p); Crime + Investigation (United States) (720p); EVI TV (720p); FORT TV (480p); Galxy TV (720p); GlobalWorldTV (720p); Island Luck TV (720p); K-Content by CJ ENM (1080p); KMCT-TV 39.1; Merit Street (1080p); MHZ (720p); Olelo 55 (720p); Outlaw WGGS-TV (720p); Property & Reno (1080p); RTNB Divertissement; Tele Boston (480p); TeleMIX (720p); TVS Flashback Network (360p); TVS Vintage Network (360p); WWON-TV Channel 48; Young Hollywood (1080p); YTA TV (720p); Atlantic TV [Not 24/7]; KC2 (720p) [Not 24/7]; MCN6 Main Channel (1080p) [Not 24/7]; Turismo HD (720p) [Not 24/7]; Adult Swim Channel 5 (1080p) [Geo-blocked]; Adult Swim Infomercials (1080p) [Geo-blocked]; Adult Swim Last Stream On The Left (1080p) [Geo-blocked]; Adult Swim Metalocalypse (1080p) [Geo-blocked]; LATV (1080p) [Geo-blocked]
+**13 Entertainment:** 30A Georgia Hollywood Review (720p); 30A Sidewalks (720p); 30A Television Channel (720p); Absolute Reality by WE TV (1080p); Adult Swim Daily Live Action (1080p); Adult Swim Dream Corp LLC (1080p); Adult Swim Off The Air (1080p); Adult Swim Tim and Eric (1080p); BTV (Uganda) (480p); EVI TV (720p); FORT TV (480p); GlobalWorldTV (720p); Island Luck TV (720p); K-Content by CJ ENM (1080p); KMCT-TV 39.1; Merit Street (1080p); MHZ (720p); Outlaw WGGS-TV (720p); Property & Reno (1080p); RTNB Divertissement; Tele Boston (480p); TeleMIX (720p); TVS Flashback Network (360p); TVS Vintage Network (360p); WWON-TV Channel 48; Young Hollywood (1080p); YTA TV (720p); Atlantic TV [Not 24/7]; KC2 (720p) [Not 24/7]; MCN6 Main Channel (1080p) [Not 24/7]; Turismo HD (720p) [Not 24/7]; Adult Swim Channel 5 (1080p) [Geo-blocked]; Adult Swim Infomercials (1080p) [Geo-blocked]; Adult Swim Last Stream On The Left (1080p) [Geo-blocked]; Adult Swim Metalocalypse (1080p) [Geo-blocked]
 
 **14 African Movies & Series:** Lollywood HD TV; RTI 2 (1080p); Life TV (1080p); Afriwood Blockbuster (720p); Demand Africa; TidPix-Authentically African (1080p); True African (720p); RTB (360p) [Not 24/7]
 
@@ -74,9 +74,9 @@
 
 **14 Movies | UK:** AMC Europe (1080p); wedotv Movies UK (1080p) [Geo-blocked]
 
-**14 Movies | USA:** 30A TV Classic Movies (720p); ABN Bible Movies Channel (720p); American Horrors (480p); ARTFLIX Movie Classics (720p); AXN Crime; FrightFlix (720p); NOST (720p); Sony Movies (United States) (720p); Star Action (720p); TVS Drive In Movie (360p); Watch it Scream! (720p); Whiplash Cinema (480p); Classic Cinema (240p) [Not 24/7]
+**14 Movies | USA:** 30A TV Classic Movies (720p); ABN Bible Movies Channel (720p); American Horrors (480p); ARTFLIX Movie Classics (720p); AXN Crime; NOST (720p); Sony Movies (United States) (720p); Star Action (720p); Whiplash Cinema (480p); Classic Cinema (240p) [Not 24/7]
 
-**15 Series | France:** 12 Monkeys; BBC Drama France; FilmRise Séries (720p); Les Détectives; Soap
+**15 Series | France:** 12 Monkeys; BBC Drama France; FilmRise Séries (720p); Les Détectives
 
 **15 Series | UK:** The Chat Show Channel (1080p)
 
@@ -90,13 +90,13 @@
 
 **22 Anime:** Adult Swim Toonami (1080p)
 
-**23 Animation:** Adult Swim Daily Animated (1080p); Adult Swim Squidbillies (1080p); Cartoon Cartoons (720p); Sonic TV (720p); Adult Swim Aqua Teen Hunger Force (1080p) [Geo-blocked]; Adult Swim Primal (1080p) [Not 24/7] [Geo-blocked]; Adult Swim Rick and Morty (1080p) [Geo-blocked]; Adult Swim Robot Chicken (1080p) [Geo-blocked]; Adult Swim Samurai Jack (1080p) [Geo-blocked]; Adult Swim The Venture Bros (1080p) [Geo-blocked]
+**23 Animation:** Adult Swim Daily Animated (1080p); Adult Swim Squidbillies (1080p); Cartoon Cartoons (720p); Adult Swim Aqua Teen Hunger Force (1080p) [Geo-blocked]; Adult Swim Primal (1080p) [Not 24/7] [Geo-blocked]; Adult Swim Rick and Morty (1080p) [Geo-blocked]; Adult Swim Robot Chicken (1080p) [Geo-blocked]; Adult Swim Samurai Jack (1080p) [Geo-blocked]; Adult Swim The Venture Bros (1080p) [Geo-blocked]
 
-**24 Kids:** 3ABN Kids (720p); Christian Youth Channel CYC (1080p); Disney Channel EMEA (576p); Giggle Mug (576p); Moonbug Kids (1080p); PBS Kids Alaska (1080p); pocket.watch (1080p); Skwad Play (1080p); ToonGoggles (720p); TVOKids (720p); TVS Hi Tops (720p); Watch it KID! (720p); Hasbro Legends (1080p) [Geo-blocked]
+**24 Kids:** 3ABN Kids (720p); Christian Youth Channel CYC (1080p); Giggle Mug (576p); PBS Kids Alaska (1080p); pocket.watch (1080p); Skwad Play (1080p); ToonGoggles (720p); TVOKids (720p)
 
 **World | Canada:** Toronto 360 TV
 
-**World | UK:** BBC Radio 1; BBC Radio 1Xtra; BBC Radio 2; BBC Radio 3; BBC Radio 4; BBC Radio 4 Extra; BBC Radio 5 Live; BBC Radio 6 Music; GemsTV (SD)
+**World | UK:** BBC Radio 1; BBC Radio 1Xtra; BBC Radio 2; BBC Radio 3; BBC Radio 4; BBC Radio 4 Extra; BBC Radio 5 Live; BBC Radio 6 Music
 
 **World | USA:** Music Channel; Retro TV
 
