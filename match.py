@@ -68,6 +68,7 @@ def choose(r,cands,G,now):
         if l in own and not (c and c not in own): n+=4
         if k=='nat' and not s and l in own: n+=4
         if fam(x)=='Roku' and s!='Roku': n-=1
+        if fam(x)=='PlutoTV' and s!='PlutoTV': n-=2                   # Pluto puts together its own versions
         if k=='zid': n-=3
         if r.get('prefer') and x[0].startswith(r['prefer']): n+=50
         return n

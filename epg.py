@@ -2,7 +2,9 @@
 Full run (nightly): national guides + streaming-service guides, matched by channel id or name.
 Channels still missing are looked up by collect.py in its own step, and a second --quick run adds what it found (collected.json).
 Channels no guide covers get a short description, clearly marked as having no schedule.
-Quick run (--quick, every few hours): refreshes only the streaming services, whose guides cover less time ahead."""
+Quick run (--quick): refreshes only the streaming services, whose guides cover less time ahead.
+Run with --auto (many times a day): a quick run, or a full one when the last full one is over 3 hours old, since TV guides get corrected during the day.
+Which guide belongs to which channel is decided in match.py."""
 import collections,csv,datetime,gzip,html,io,json,os,re,sys,time,unicodedata,urllib.request,uuid
 import match,usonly
 from concurrent.futures import ThreadPoolExecutor
@@ -81,15 +83,17 @@ def service(u):
     if m: return 'SamsungTVPlus',m[1]
 PREFIX={'pluto':'PlutoTV','samsung':'SamsungTVPlus','roku':'Roku','tubi':'Tubi'}      # an id like samsung.US300003S3 names the guide to use
 def playlist():
-    L=open(PL,encoding='utf-8').read().split('\n'); R=[]
+    L=open(PL,encoding='utf-8').read().split('\n'); R=[]; used={}
     for i in range(1,len(L)-1,2):
         a,u=L[i],L[i+1]; tid=re.search(r'tvg-id="([^"]*)"',a)[1]; tid=tid if re.fullmatch(r'[\w.\-+&]+',tid) else ''; g=re.search(r'group-title="([^"]*)"',a)[1]; n=a[a.rindex('",')+2:]
         gc=GROUPS.get(g) or WORLD.get(g.replace('World | ','')) or ('us' if g==AFRICAN and not tid else None); s=service(u); m=re.search(r'\.([a-z]{2})$',tid); cc=m[1] if m and not tid.startswith(('pluto.','samsung.','info.')) else None
         if s: tid={'PlutoTV':'pluto','SamsungTVPlus':'samsung'}[s[0]]+'.'+s[1]
         elif tid.partition('.')[0] in PREFIX: a,_,b=tid.partition('.'); s=(PREFIX[a],b); cc='us'
         elif not tid: tid='name.'+(nkey(n) or 'x')+'.'+(gc or 'xx')
+        base=tid.split('__')[0]; cc=cc or (re.search(r'\.([a-z]{2})$',base) or [0,None])[1] if '__' in tid else cc
+        if used.setdefault(tid,nkey(n))!=nkey(n): tid=f'{base}__{nkey(n)}'; used.setdefault(tid,nkey(n))       # two versions of a channel: each gets its own schedule
         cc=SAME.get(cc or gc,cc or gc)
-        R.append(dict(i=i,id=tid,name=n,group=g,url=u,cc=cc,gc=SAME.get(gc,gc),svc=s))
+        R.append(dict(i=i,id=tid,base=base,name=n,group=g,url=u,cc=cc,gc=SAME.get(gc,gc),svc=s))
     return L,R
 CH=re.compile(r'<channel\b[^>]*?\bid="([^"]*)"[^>]*>(.*?)</channel>',re.S); DN=re.compile(r'<display-name[^>]*>([^<]*)</display-name>')
 PR=re.compile(r'<programme\b([^>]*)>(.*?)</programme>',re.S)
@@ -135,7 +139,7 @@ def describe(rest,lo,hi):
     C={r['id'].casefold():r for r in rows('channels.csv')}; land={r['code']:r['name'] for r in rows('countries.csv')}; kind={r['id']:r['name'] for r in rows('categories.csv')}; the={'United Kingdom','United States','Netherlands','United Arab Emirates'}
     out={}; t=lo.replace(minute=0,second=0,microsecond=0); t-=datetime.timedelta(hours=t.hour%6); T=[t+datetime.timedelta(hours=6*n) for n in range(int((hi-t).total_seconds()//21600)+1)]
     for r in rest:
-        c=C.get(r['id'].casefold(),{}); ks=[kind[k].replace('Movies','Movie') for k in (c.get('categories') or '').split(';') if k in kind and k!='general']; g=re.sub(r'^\d+ ','',r['group'])
+        c=C.get(r['base'].casefold(),{}); ks=[kind[k].replace('Movies','Movie') for k in (c.get('categories') or '').split(';') if k in kind and k!='general']; g=re.sub(r'^\d+ ','',r['group'])
         if not ks and r['group'][:2]>='11' and r['group'][0].isdigit(): ks=[re.sub(r' \(.*','',g)]
         w=land.get(c.get('country','')) or land.get({'uk':'GB'}.get(r['gc'],(r['gc'] or '').upper())) or ''; w='' if r['group']==AFRICAN and r['id'].startswith('name.') else 'the '+w if w in the else w
         ti=f"{' / '.join(ks[:2]) or 'TV'} channel"+(f' from {w}' if w else ''); d=[usonly.about()[r['id']]] if usonly.about().get(r['id']) else []; d.append('No programme schedule is available for this channel.')
@@ -145,8 +149,12 @@ def describe(rest,lo,hi):
         x=f"<title>{html.escape(ti,quote=False)}</title><desc>{html.escape(' '.join(d),quote=False)}</desc>"
         out[r['id']]=[f'start="{a:%Y%m%d%H%M%S} +0000" stop="{a+datetime.timedelta(hours=6):%Y%m%d%H%M%S} +0000">{x}</programme>' for a in T]
     return out
+def recent():
+    """Was there a full run in the last 3 hours?"""
+    try: return time.time()-json.loads(grab(OLD+MAP)).get('_full',[0])[0]<3*3600
+    except Exception: return False
 def main():
-    quick='--quick' in sys.argv; t0=time.time(); now=datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None); lo,hi=now-datetime.timedelta(hours=3),now+datetime.timedelta(hours=60)
+    auto='--auto' in sys.argv; quick='--quick' in sys.argv or auto and recent(); t0=time.time(); now=datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None); lo,hi=now-datetime.timedelta(hours=3),now+datetime.timedelta(hours=60)
     L,R=playlist(); files={}; ids={}                                  # files: name -> (country, url, kind)
     for s,cs in SERVICES.items():
         for c in cs.split(): files[f'{s}/{c}']=({'all':'us','epg':'us'}.get(c,SAME.get(c,c)),f'{MJH}{s}/{c}.xml.gz','svc')
@@ -154,7 +162,7 @@ def main():
     last=lambda n:open(n,'rb').read() if quick and os.path.exists(n) else grab(OLD+n)     # the guide as it was before this run
     if quick:
         old=json.loads(last(MAP)); prev=text(last(OUT)); use={r['id'] for r in R}; pick={k:tuple(v) for k,v in old.items() if k in use}
-        files={f:v for f,v in files.items() if any(p[0]==f for p in pick.values())}
+        files={f:v for f,v in files.items() if any(f in (p[0],*p[2:3]) for p in pick.values())}
     else:
         need={c for r in R for c in [r['cc'],r['gc'],*NEAR.get(r['cc'],[])] if c}; names=sorted(set(re.findall(r'epg_ripper_[A-Za-z0-9_.\-]+?\.xml\.gz',grab(SHARE).decode())))
         for n in names:
@@ -196,24 +204,29 @@ def main():
         def find(r):
             """Every guide that might be this channel's."""
             if r['id'].startswith('info.') or r['id'] in NOGUIDE: return []
-            raw='' if r['id'].startswith(('name.','pluto.','samsung.','roku.','tubi.')) else r['id']; ks=[k for k in dict.fromkeys([ikey(raw) if raw else '',nkey(r['name'])]) if k]
+            raw='' if r['id'].startswith(('name.','pluto.','samsung.','roku.','tubi.')) else r['base']; ks=[k for k in dict.fromkeys([ikey(raw) if raw else '',nkey(r['name'])]) if k]
             own=[c for c in dict.fromkeys([r['cc'],r['gc']]) if c]; c=r['from'][1]; near=[x for x in dict.fromkeys([*([c] if c else []),*(x for y in own for x in NEAR.get(y,[]))]) if x not in own]; out={}
-            if not raw and not own and c: own=[c]
-            for cs,far in ((own,0),(near,1)):
+            if not raw and not own: own=[c or 'us']
+            if r['name'].lower().startswith('france 24 english'): own=['uk','us']
+            def scan(ks):
+                for cs,far in ((own,0),(near,1)):
+                    for c in cs:
+                        for f in by[c]:
+                            k=files[f][2]
+                            if far and k!='svc' and not any((y,c) in SHARED or y not in ('us','uk','ca','au','nz','fr','be','ch') for y in own): continue
+                            for i,ex in look(f,[x for x in ks if not far or len(x)>=5],6 if far else 4): out.setdefault((f,i),(f,i,k,c,ex))
+            def part():
+                cs,ks=regional(r['name'],r['base'])
                 for c in cs:
                     for f in by[c]:
-                        k=files[f][2]
-                        if far and k!='svc' and not any((y,c) in SHARED or y not in ('us','uk','ca','au','nz','fr','be','ch') for y in own): continue
-                        for i,ex in look(f,[x for x in ks if not far or len(x)>=5],6 if far else 4): out.setdefault((f,i),(f,i,k,c,ex))
+                        for i,ex in look(f,ks,4): out[f,i]=(f,i,files[f][2],c,ex)
+            if '__' in r['id']: scan(ks[-1:]); out or part()           # a second version: its own name counts for more than the shared id
+            if not out: scan(ks)
             if not out:
                 for c in own:
                     for f in by[c]:
                         for i,ex in look(f,[ALIAS[c,x] for x in ks if (c,x) in ALIAS],99): out[f,i]=(f,i,files[f][2],c,1)
-            if not out:
-                cs,ks=regional(r['name'],r['id'])
-                for c in cs:
-                    for f in by[c]:
-                        for i,ex in look(f,ks,4): out[f,i]=(f,i,files[f][2],c,ex)
+            if not out: part()
             if r.get('num'): f,i=direct['SamsungTVPlus',r['num']]; out[f,i]=(f,i,'svc',files[f][0],1)
             for f,i in byid.get(raw.casefold(),[]) if raw else []: out[f,i]=(f,i,'zid','',1)
             return list(out.values())
@@ -249,7 +262,7 @@ def main():
     ready=set(prog)-{k for k in prog if pick.get(k,('',))[0].startswith('site:')}
     if not quick:
         rest=[r for r in {r['id']:r for r in R}.values() if r['id'] not in prog]
-        json.dump([{k:r[k] for k in('id','name','group','cc','gc')} for r in rest],open('missing.json','w'))
+        json.dump([{k:r[k] for k in('id','base','name','group','cc','gc')} for r in rest if r['id'] not in NOGUIDE],open('missing.json','w'))
         try:                                                           # until tonight's lookup is done, keep what the last one found
             old=json.loads(last(MAP)); want={r['id'] for r in rest if old.get(r['id'],[''])[0].startswith('site:')}
             for i,p in (programmes(text(last(OUT)),want,lo,hi).items() if want else ()): k=html.unescape(i); prog[k]=[p[x] for x in sorted(p)]; pick[k]=tuple(old[k])
@@ -267,12 +280,12 @@ def main():
     X=['<?xml version="1.0" encoding="UTF-8"?>','<tv generator-info-name="tivimate-playlist">']
     X+=[f'<channel id="{html.escape(k)}"><display-name>{html.escape(name.get(k,k),quote=False)}</display-name></channel>' for k in sorted([*prog,*info])]
     X+=[f'<programme channel="{html.escape(k)}" {p}' for d in (prog,info) for k in sorted(d) for p in d[k]]+['</tv>']
-    open(OUT,'wb').write(gzip.compress('\n'.join(X).encode(),9,mtime=0)); json.dump({k:pick[k] for k in sorted(prog)},open(MAP,'w'))
+    open(OUT,'wb').write(gzip.compress('\n'.join(X).encode(),9,mtime=0)); json.dump({'_full':[old['_full'][0] if quick and '_full' in old else int(t0)],**{k:pick[k] for k in sorted(prog)}},open(MAP,'w'))
     for r in R: L[r['i']]=re.sub(r'tvg-id="[^"]*"',lambda m:f'tvg-id="{r["id"]}"',L[r['i']],count=1)
     s='\n'.join(L)
-    if s!=open(PL,encoding='utf-8').read(): open(PL,'w',encoding='utf-8',newline='\n').write(s)
+    if not auto and s!=open(PL,encoding='utf-8').read(): open(PL,'w',encoding='utf-8',newline='\n').write(s)
     print(f'{have} of {len(R)} channels have a guide, {len(X)} lines, {os.path.getsize(OUT)/1e6:.1f} MB, {time.time()-t0:.0f}s; failed: {failed}')
-    if not quick or found:
+    if not auto and (not quick or found):
         G=collections.Counter(r['group'] for r in R); H=collections.Counter(r['group'] for r in R if r['id'] in prog)
         M=[f'# TV guide, {now:%Y-%m-%d %H:%M} UTC','',f'**{have} of {len(R)} channels have a TV guide.** The rest have no schedule in any of the free guides checked, so they show a short channel description instead.','','| Group | With guide | Without |','|---|---|---|']+[f'| {g.replace("|","/")} | {H[g]} | {G[g]-H[g]} |' for g in sorted(G)]
         M+=['','## Channels without a guide','']
