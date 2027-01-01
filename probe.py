@@ -1,19 +1,8 @@
-import functools,json,re,urllib.request,subprocess,base64,time,collections,datetime
-print=functools.partial(print,flush=True)
-import checker
-from concurrent.futures import ThreadPoolExecutor
-def get(u,h={},t=30):
-    with urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':checker.UA,**h}),timeout=t) as r: return r.read().decode('utf-8','replace')
-
-import os,threading
-def go(e):
-    p='';t=''; u=e['ua'] or checker.UA
-    c=['timeout','-k','2','40','ffmpeg','-v','error','-user_agent',u]+(['-headers',f"Referer: {e['ref']}\r\n"] if e['ref'] else [])+['-allowed_segment_extensions','ALL','-i',e['url'],'-frames:v','1','-vf','scale=256:144','-q:v','8','-f','mjpeg','-']
-    try: r=subprocess.run(c,capture_output=True,timeout=50,stdin=subprocess.DEVNULL); p=base64.b64encode(r.stdout).decode(); t=datetime.datetime.utcnow().strftime('%Y%m%d%H%M%S')
-    except Exception as x: pass
-    print('RES '+json.dumps(dict(id=e['id'],t=t,tags='',pic=p)))
-L=json.load(open('list12.json')); slow=[e for e in L if 'jmp2.uk' in e['url']]
-threading.Timer(600,lambda:os._exit(0)).start()
-with ThreadPoolExecutor(20) as p: list(p.map(go,[e for e in L if 'jmp2.uk' not in e['url']]))
-for e in slow: go(e); time.sleep(4)
-print('DONE'); os._exit(0)
+import subprocess,json,re,gzip,sys,html
+r=subprocess.run([sys.executable,'-X','faulthandler','epg.py'],capture_output=True,text=True,timeout=900); print(r.stdout[-3000:]); print(r.stderr[-3500:])
+if r.returncode: sys.exit(1)
+g=gzip.open('guide.xml.gz','rt',encoding='utf-8').read(); M=json.load(open('mapping.json')); cap=json.load(open('cap.json')); P={}
+for c,a,b,x in re.findall(r'<programme channel="([^"]*)" start="(\d+) \+0000" stop="(\d+) \+0000">(.*?)</programme>',g):
+    if c in cap and a<=cap[c]<b: P[c]=re.sub(r'<[^>]+>','¦',re.sub(r'<desc>.*','',x))
+for c in cap: print('NEW '+json.dumps([c,M.get(c),html.unescape(P.get(c,''))[:110]],ensure_ascii=False))
+import base64; b=base64.b64encode(gzip.compress(json.dumps(M).encode(),9)).decode(); [print('MAPB',b[i:i+4000]) for i in range(0,len(b),4000)]
