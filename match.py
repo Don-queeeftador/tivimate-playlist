@@ -45,8 +45,8 @@ def same(A,B,now):
     # a channel that runs one show all day has that name in every guide, so it proves nothing: compare the episodes
     often=[{w for w,c in collections.Counter(y for s in S for y in set(s[j])).items() if c>.4*len(S)} for j in(0,1)] if len(S)>=8 else [set(),set()]; often=often[0]|often[1]
     for x,z in S:
-        x=[y for y in x if y not in often]; z=[y for y in z if y not in often]
-        n+=1; hit+=any(p==q or len(p)>6 and p in q or len(q)>6 and q in p for p in x for q in z)
+        n+=1; f=lambda y:y[-1] if y else ''                   # the episode if the guide gives one, else the title
+        p,q=f(x),f(z); hit+=any(a and a not in often and any(a==w or len(a)>6 and a in w for w in o) for a,o in((p,z),(q,x)))
     hi=min(A[-1][0],B[-1][0],now+datetime.timedelta(hours=12)); a=[x[0] for x in A if now-datetime.timedelta(hours=1)<=x[0]<=hi]; b=[x[0] for x in B if now-datetime.timedelta(hours=1)<=x[0]<=hi]
     odd=lambda t:t.minute%5 or t.second; m=[x for x in a if odd(x) and any(abs((x-y).total_seconds())<=75 for y in b)]; o=[x for x in a if odd(x)]
     return n>=3 and hit>=.6*n or len(m)>=4 and len(m)>=.7*max(len(o),1) and len(o)>=.5*len(a)
@@ -83,6 +83,7 @@ def write(P,Q,name,p):
     plain=p[0].split('/')[0] in('Plex','made'); q=grid(Q) if Q else []; o=[]
     for s in sorted(P):
         x=P[s]; a=re.search(r'<title>(.*?)</title>',x,re.S)[1]
+        if JUNK.search(html.unescape(a)) and name: a=html.escape(name,quote=False); x=re.sub(r'<title>.*?</title>(<sub-title>.*?</sub-title>)?',lambda _:f'<title>{a}</title>',x,count=1,flags=re.S)
         if plain:
             w=next((n for b,_,n,_ in q if abs((b-s).total_seconds())<=75),None); z=T(name); new=None
             if w and T(w) and T(w) not in T(a) and not JUNK.search(w): new=f'<title>{w}</title><sub-title>{a}</sub-title>'

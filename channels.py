@@ -44,6 +44,7 @@ def parse(p):
                 ua=o.get('http-user-agent') or a.get('http-user-agent',''),ref=o.get('http-referrer') or a.get('http-referrer',''),url=l)); ex=None
     return out
 PAGE=re.compile(r'^https?://(?!cdndirector)([\w.-]*\.)?(youtube\.com|youtu\.be|twitch\.tv|dailymotion\.com|ok\.ru|citizentv\.co\.ke|standardmedia\.co\.ke|lcp\.fr|publicsenat\.fr|vk\.com|smotrim\.ru/iframe|\S+\.html?$)(/|$)',re.I)
+TWIN={'bbcdrama.uk':'bbcdrama','bbcdrama':'bbcdrama','mytimemovienetworkeast.us':'mytime','mytimemovienetwork.uk':'mytime','rmclife.fr':'rmclife'}      # two names, one broadcast (compared on screen)
 SHADY=re.compile(r'rundle\.tv/proxy|\.cfd[/:]|\.cfd%2F|\bvavoo\.to|\bgeil\.to|vuvuu|212\.5\.144\.156:8080/jimjam',re.I)
 OLDPLUTO=re.compile(r'//(?:service-stitcher\.clusters|[\w.-]*service-channel-stitcher[\w.-]*\.prd)\.pluto\.tv/.*?/channel/([0-9a-f]{24})')   # these now only play a "Pluto TV is no longer available on this device" card
 ANIME=re.compile(r"\banime|animax|aniplus|naruto|one piece|yu-?gi-?oh|dragon ball|crunchyroll|hidive|retro ?crush|\bmangas?\b|japanim|detective conan|inazuma|shin-?chan|sailor moon|\bbleach\b|hunter x|gundam|captain tsubasa|digimon|beyblade|bakugan|pok[eé]mon|toonami",re.I)
@@ -239,6 +240,7 @@ def same(groups):
         m=re.match(r'(?:now|thats)(\d0s\d0s|\d0s|rock)$',k)
         if e.get('fr'): ks=[('fr',re.sub(r'[\W_]+','',films.flat(films.bare(e['fr']))))]
         elif TRACE.match(e['name']): ks.append(('trace',k))
+        if TWIN.get(b) or TWIN.get(k): ks.append(('twin',TWIN.get(b) or TWIN[k]))
         if m: ks.append(('decade',m[1]))                       # one company runs these under both names
         for x in ks:
             if x in first: up[top(i)]=top(first[x])

@@ -9,7 +9,7 @@ Free public TV channels in one list, tested every day. Channels that stop workin
 
 ## TV guide
 
-The playlist links to its own guide, so TiviMate can load it without extra setup. It is rebuilt every night and refreshed every six hours. `EPG.md` shows which channels have a schedule. If TiviMate asks for a guide link, use:
+The playlist links to its own guide, so TiviMate can load it without extra setup. It is refreshed many times a day. `EPG.md` shows which channels have a schedule. If TiviMate asks for a guide link, use:
 
 `https://raw.githubusercontent.com/Don-queeeftador/tivimate-playlist/epg/guide.xml.gz`
 
