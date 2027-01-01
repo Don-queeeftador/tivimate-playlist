@@ -18,3 +18,7 @@ Channels that no ready-made guide covers are looked up each night with [iptv-org
 Guide data: [i.mjh.nz](https://github.com/matthuisman/i.mjh.nz), epgshare01.online, epg.pw, broadcastatlas.com, epg.kanya.io. Channel details: [iptv-org/database](https://github.com/iptv-org/database).
 
 Channel links come from [iptv-org/iptv](https://github.com/iptv-org/iptv) and [Free-TV/IPTV](https://github.com/Free-TV/IPTV). Free sports and music channels also come straight from Pluto TV's and Samsung TV Plus's own channel lists, through [i.mjh.nz](https://github.com/matthuisman/i.mjh.nz).
+
+## How the TV guide stays right
+
+The guide is rebuilt many times a day (`guide.yml`). `match.py` decides which guide belongs to which channel: by a channel number in the link, by the service and country the link was made for, and by how many guides agree on what is on. Schedules that have run out are not used. Channels that share a name with a different channel are listed in `NOGUIDE` in `epg.py`.

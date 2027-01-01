@@ -1,23 +1,25 @@
 name: Refresh TV guide
 on:
+  # Pluto TV lists only about 14 hours ahead, and GitHub starts timed runs hours late or skips them,
+  # so there are many of them. Each takes under a minute.
   schedule:
-    - cron: '23 2,14,20 * * *'   # between the nightly full updates
+    - cron: '11,41 * * * *'
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['epg.py', 'publish.sh', '.github/workflows/guide.yml']
+    paths: ['epg.py', 'match.py', 'publish.sh', '.github/workflows/guide.yml']
 permissions:
   contents: write
-concurrency: playlist
+concurrency: guide
 jobs:
   guide:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main          # always the newest version, even if this run had to wait
       - name: Build TV guide
-        run: python3 epg.py ${{ github.event_name == 'schedule' && '--quick' || '' }}
+        run: python3 epg.py ${{ github.event_name == 'schedule' && '--auto' || '' }}
       - name: Publish
         run: bash publish.sh "TV guide update"

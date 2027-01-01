@@ -19,7 +19,7 @@ def options(rest):
             if c: byname[c,epg.nkey(html.unescape(m[2]))].append(v)
     out={}
     for r in rest:
-        o=list(byid.get(r['id'].casefold(),[])); ks=[k for k in dict.fromkeys([epg.nkey(r['name']),epg.ikey(r['id']) if not r['id'].startswith(('name.','pluto.','samsung.')) else '']) if len(k)>=3]
+        o=list(byid.get(r.get('base',r['id']).casefold(),[])); ks=[k for k in dict.fromkeys([epg.nkey(r['name']),epg.ikey(r['id']) if not r['id'].startswith(('name.','pluto.','samsung.')) else '']) if len(k)>=3]
         for c in dict.fromkeys([r['cc'],r['gc'],*SHARED.get(r['gc'] or r['cc'],[])]):
             for k in ks:
                 for a in [k,*(epg.loose(k) if len(k)>=4 else [])]: o+=byname.get((c,a),[]) if c else []

@@ -44,8 +44,8 @@ def parse(p):
                 ua=o.get('http-user-agent') or a.get('http-user-agent',''),ref=o.get('http-referrer') or a.get('http-referrer',''),url=l)); ex=None
     return out
 PAGE=re.compile(r'^https?://(?!cdndirector)([\w.-]*\.)?(youtube\.com|youtu\.be|twitch\.tv|dailymotion\.com|ok\.ru|citizentv\.co\.ke|standardmedia\.co\.ke|lcp\.fr|publicsenat\.fr|vk\.com|smotrim\.ru/iframe|\S+\.html?$)(/|$)',re.I)
-SHADY=re.compile(r'rundle\.tv/proxy|\.cfd[/:]|\.cfd%2F|\bvavoo\.to|\bgeil\.to|vuvuu',re.I)
-OLDPLUTO=re.compile(r'//service-stitcher\.clusters\.pluto\.tv/.*?/channel/([0-9a-f]{24})')   # these now only play a "Pluto TV is no longer available on this device" card
+SHADY=re.compile(r'rundle\.tv/proxy|\.cfd[/:]|\.cfd%2F|\bvavoo\.to|\bgeil\.to|vuvuu|212\.5\.144\.156:8080/jimjam',re.I)
+OLDPLUTO=re.compile(r'//(?:service-stitcher\.clusters|[\w.-]*service-channel-stitcher[\w.-]*\.prd)\.pluto\.tv/.*?/channel/([0-9a-f]{24})')   # these now only play a "Pluto TV is no longer available on this device" card
 ANIME=re.compile(r"\banime|animax|aniplus|naruto|one piece|yu-?gi-?oh|dragon ball|crunchyroll|hidive|retro ?crush|\bmangas?\b|japanim|detective conan|inazuma|shin-?chan|sailor moon|\bbleach\b|hunter x|gundam|captain tsubasa|digimon|beyblade|bakugan|pok[eé]mon|toonami",re.I)
 TOONS=re.compile(r'south park|adult swim|animat|cartoon|toon|avatar|sonic tv|mr bean animated|dreamworks',re.I)
 NOTKIDS=re.compile(r'tortues|mcn6|indie beat|pinball|placid|free stuff|god stands|knowledge network|abc entertains|starz',re.I)
@@ -82,7 +82,7 @@ def official():
                 if kind and not c.get('license_url'):
                     yield kind,dict(name=ALSO.get(name,name),id='',logo=c.get('logo') or '',group='',ua=tv,ref='',url=f'https://jmp2.uk/{slug}-{i}.m3u8')
 drop=collections.Counter(); dropped=[]
-NOTWANTED={'ibmsoultv.gn','ibm soul tv','tracebrazuca.fr','tracetoca.fr','tracelatina.fr'}; NOTNAMED=re.compile(r'^trace (brazuca|brasil|toca|latina)\b',re.I)                   # channels you had taken out, by id or name; they stay out of every group
+NOTWANTED={'ibmsoultv.gn','ibm soul tv','tracebrazuca.fr','tracetoca.fr','tracelatina.fr','allocine.cm'}; NOTNAMED=re.compile(r'^trace (brazuca|brasil|toca|latina)\b',re.I)                   # channels you had taken out, by id or name; they stay out of every group
 def why(e):
     u=e['url']
     if NOTNAMED.match(e['name']) or e['id'].partition('@')[0].casefold() in NOTWANTED or key(clean(e['name'])[0]) in NOTWANTED: return 'taken out on request'

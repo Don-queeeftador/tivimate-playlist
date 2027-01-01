@@ -10,9 +10,12 @@ if [ -f guide.xml.gz ] && [ -f mapping.json ]; then
   git push -q -f origin "$c:refs/heads/epg"
 fi
 # Put the results on top of the newest main, so a change made while the test was running is never lost or in conflict.
+# Only files this run changed: a guide refresh must never put an older playlist back.
+changed=$(git diff --name-only HEAD -- TiviMate_Playlist.m3u REPORT.md EPG.md)
+if [ -z "$changed" ]; then exit 0; fi
 for try in 1 2 3; do
   rm -rf /tmp/out; mkdir -p /tmp/out
-  for f in TiviMate_Playlist.m3u REPORT.md EPG.md; do if [ -f $f ]; then cp $f /tmp/out/; fi; done
+  cp $changed /tmp/out/ 2>/dev/null || true
   git fetch -q origin main
   git checkout -q -f -B main FETCH_HEAD
   cp /tmp/out/* .

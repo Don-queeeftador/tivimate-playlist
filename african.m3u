@@ -6,8 +6,6 @@
 https://cdnapisec.kaltura.com/p/6234172/sp/623417200/playManifest/entryId/1_l7esl2lg/protocol/https/format/applehttp/a.m3u8
 #EXTINF:-1 tvg-id="RTI2.ci" tvg-logo="https://i.imgur.com/73ueXrp.png" group-title="French",RTI 2 (1080p)
 https://cdnapisec.kaltura.com/p/6234172/sp/623417200/playManifest/entryId/1_i50dd97e/protocol/https/format/applehttp/a.m3u8
-#EXTINF:-1 tvg-id="AlloCine.cm" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Allo%20Cine.jpeg" group-title="French",Allo Cine (1080p)
-https://d1yl6bf4hrzbr0.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-5km3zs4zs9sp0/allo.m3u8
 #EXTINF:-1 tvg-id="LollywoodHDTV.cd" tvg-logo="https://i.imgur.com/fQhrsdr.png" group-title="French",Lollywood HD TV
 https://stream.berosat.live/hls/lollywood-hd/lollywood-hd.m3u8
 #EXTINF:-1 tvg-id="NCI.ci" tvg-logo="https://i.imgur.com/I3pv69r.png" group-title="French",NCI (1080p)
