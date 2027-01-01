@@ -1,22 +1,34 @@
-import functools,json,re,urllib.request
+import functools,json,re,urllib.request,subprocess,base64,time,collections,datetime
 print=functools.partial(print,flush=True)
-import epg,usonly,uuid
+import checker
 from concurrent.futures import ThreadPoolExecutor
-u='https://epg-cdn.production-public.tubi.io/content/epg/programming?platform=web&device_id='+str(uuid.uuid4())+'&lookahead=2&content_id='+'%2C'.join(usonly.tubi())
-d=epg.grab(u); t=epg.text(d); J=json.loads(d)
-print('PRG',json.dumps(J['rows'][0]['programs'][0])[:900])
-print('XML',t.count('<channel'),t.count('<programme'),re.findall(r'<programme.*',t)[0][:400],re.findall(r'<programme.*',t)[-1][:200])
-now=epg.datetime.datetime.utcnow(); P=epg.programmes(t,set(usonly.tubi()),now-epg.datetime.timedelta(hours=3),now+epg.datetime.timedelta(hours=60)); print('PARSED',{k:(len(v),str(max(v))) for k,v in P.items()})
-for r in J['rows']: print('LOGO '+json.dumps([r['content_id'],r['title'],r.get('images',{}).get('thumbnail'),(r.get('description') or '')[:140]]))
-L={}
-for m in re.finditer(r'tvg-id="([^"]*)" tvg-logo="([^"]*)" group-title="[^"]*",(.*)',open('pl.m3u',encoding='utf-8').read()):
-    if m[1].startswith(('samsung.','roku.','info.','name.')) or m[1] in('PBS.us','MagellanTVNow.us','RTI1.ci','RTI2.ci','RTILa3.ci','AlloCine.cm','LollywoodHDTV.cd','AntiquesRoadTrip.us'): L[m[3]]=m[2]
-for r in J['rows']: L['T '+r['title']]=(r['images'].get('thumbnail') or [''])[0]
-def chk(x):
-    n,u=x
-    if not u: return n,'none'
+def get(u,h={},t=30):
+    with urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':checker.UA,**h}),timeout=t) as r: return r.read().decode('utf-8','replace')
+now=datetime.datetime.utcnow().replace(minute=0,second=0,microsecond=0); f=lambda d:d.strftime('%Y-%m-%dT%H:%M:%S.000Z')
+for k,ids in json.load(open('pluto.json')).items():
+    for i in ids[:2]:
+        for h in(24,48):
+            try:
+                d=json.loads(get(f'https://api.pluto.tv/v2/channels/{i}?start={f(now)}&stop={f(now+datetime.timedelta(hours=h))}')); t=d.get('timelines') or []; print('PLU',k,i,h,d.get('name'),len(t),t[0]['start'] if t else '',t[-1]['stop'] if t else '')
+            except Exception as x: print('PLU',k,i,h,'ERR',str(x)[:100])
+def go(e):
+    h={'User-Agent':e['ua'] or checker.UA}
+    if e['ref']: h['Referer']=e['ref']
+    tags=''
     try:
-        with urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'TiviMate/5.1.6 (Android 11)'}),timeout=25) as r: b=r.read(); return n,f'{r.status} {r.headers.get("content-type")} {len(b)}'
-    except Exception as z: return n,str(z)[:80]
-with ThreadPoolExecutor(10) as p: R=list(p.map(chk,L.items()))
-print('LOGOS ok',sum('200 image' in s for _,s in R),'of',len(R)); print('BAD',[x for x in R if '200 image' not in x[1]])
+        m=get(e['url'],h,20)
+        v=[l for l in m.split('\n') if l and l[0]!='#']
+        if '#EXT-X-STREAM-INF' in m and v: m=get(urllib.request.urljoin(e['url'],v[0]) if hasattr(urllib.request,'urljoin') else __import__('urllib.parse',fromlist=['x']).urljoin(e['url'],v[0]),h,20)
+        tags='¦'.join(dict.fromkeys(re.sub(r'\d{4,}','#',l)[:170] for l in m.split('\n') if re.search(r'DATERANGE|TITLE|ASSET|X-PROGRAM-(?!DATE)|content-?id|EXTINF:[\d.]+,\S',l,re.I)))[:420]
+    except Exception as x: tags='ERR '+str(x)[:60]
+    p=''; t=''
+    try:
+        c=['ffmpeg','-v','error','-user_agent',h['User-Agent']]+(['-headers',f"Referer: {e['ref']}\r\n"] if e['ref'] else [])+['-allowed_segment_extensions','ALL','-i',e['url'],'-frames:v','1','-vf','scale=256:144','-q:v','8','-f','mjpeg','-']
+        r=subprocess.run(c,capture_output=True,timeout=45); p=base64.b64encode(r.stdout).decode(); t=datetime.datetime.utcnow().strftime('%Y%m%d%H%M%S')
+    except Exception: pass
+    return dict(id=e['id'],t=t,tags=tags,pic=p)
+L=json.load(open('list12.json'))
+slow=[e for e in L if 'jmp2.uk' in e['url']]; fast=[e for e in L if 'jmp2.uk' not in e['url']]
+with ThreadPoolExecutor(14) as p:
+    for e in p.map(go,fast): print('RES '+json.dumps(e,ensure_ascii=False))
+for e in slow: print('RES '+json.dumps(go(e),ensure_ascii=False)); time.sleep(6)
