@@ -62,6 +62,7 @@ SHARED={('be','fr'),('ch','fr'),('fr','be'),('fr','ch'),('lu','fr'),('mc','fr'),
 ALIAS={('us','adultswim'):'cartoonnetwork'}                  # listed under the channel it shares its number with
 # no schedule is better than a wrong one: these share a name with a different channel that has a guide
 NOGUIDE={'BTV.ug','TVC.ng','AMCEurope.uk','ClassicCinema.us','name.classiccinema.us','BBCDrama.uk','TrueCrimeNetwork.us','RetroTVEast.us'}
+PREFER={'KartoonChannel.us':'epg_ripper_US'}                # checked on screen: this guide is the right one
 def links():
     """{link: (service, country)} from the service lists of iptv-org, for links that don't say it themselves."""
     o={}
@@ -214,11 +215,11 @@ def main():
                     for f in by[c]:
                         for i,ex in look(f,ks,4): out[f,i]=(f,i,files[f][2],c,ex)
             if r.get('num'): f,i=direct['SamsungTVPlus',r['num']]; out[f,i]=(f,i,'svc',files[f][0],1)
-            for f,i in byid.get(raw.casefold(),[]) if raw else []: out[f,i]=(f,i,'zid',own[0] if own else '',1)
+            for f,i in byid.get(raw.casefold(),[]) if raw else []: out[f,i]=(f,i,'zid','',1)
             return list(out.values())
         pick={}; how=collections.Counter(); miss=[]; U={r['id']:r for r in reversed(R)}; cand={}; want=collections.defaultdict(set)
         for k,r in U.items():
-            r['from']=match.origin(r['url']); w=own_id.get(r['url'].split('|')[0].split('?')[0]); r['from']=w if w and not (r['from'][0] and r['from'][1]) else r['from']
+            r['prefer']=PREFER.get(k); r['from']=match.origin(r['url']); w=own_id.get(r['url'].split('|')[0].split('?')[0]); r['from']=w if w and not (r['from'][0] and r['from'][1]) else r['from']
             r['num']=next((x for x in re.findall(r'(?<![A-Z0-9])[A-Z]{2}[A-Z0-9]{5,12}(?![A-Z0-9])',r['url']) if ('SamsungTVPlus',x) in direct),None)
             v=direct.get(r['svc']) if r['svc'] else None; cand[k]=([(*v,'svc',files[v[0]][0],2)] if v else [])+find(r)
             for x in cand[k]: want[x[0]].add(x[1])
@@ -227,7 +228,7 @@ def main():
             x=next((x for x in cand[k] if x[4]==2 and match.alive(grids.get(x[:2],[]),now)),None); m=(x,None,99,1) if x else match.choose(r,cand[k],grids,now)
             if not m: miss.append(r); how['none']+=1; continue
             v,show,val,n=m; pick[k]=v[:2]+(show[:2] if show else ()); how['by number' if x or v[1]==r['num'] else f'{min(n,4)} guides agree' if n>1 else 'one guide']+=1; r['how']=(val,n)
-            if re.search(r'[_-]WEST\b',r['url'],re.I) and v[2]=='nat' and 'west' not in v[1].casefold(): pick[k]=v[:2]+('later','180')     # the West Coast feed runs 3 hours behind
+            if re.search(r'_WEST[/._]',r['url']) and v[2]=='nat' and 'west' not in v[1].casefold(): pick[k]=v[:2]+('later','180')     # the West Coast feed runs 3 hours behind
         open('/tmp/sources.tsv','w',encoding='utf-8').write('\n'.join(dump))
         print('matched ids',len(pick),dict(how),'sources',len(files),f'{time.time()-t0:.0f}s',flush=True)
     byfile=collections.defaultdict(lambda:collections.defaultdict(list)); title={r['id']:re.sub(r'\s*(\([^)]*\)|\[[^\]]*\])','',r['name']).strip() for r in R}

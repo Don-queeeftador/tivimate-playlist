@@ -38,15 +38,22 @@ def alive(G,now):
     return bool(F) and on(G,now) is not None and F[-1][1]>=now+datetime.timedelta(hours=3) and sum(bool(JUNK.search(html.unescape(x[2]))) for x in F[:12])*2<len(F[:12])
 def same(A,B,now):
     """Do two guides describe the same broadcast? By the names, or by programmes that start at the same odd minute."""
-    hit=n=0
+    hit=n=0; S=[]
     for k in range(0,36):
         t=now+datetime.timedelta(minutes=20*k); a,b=on(A,t),on(B,t)
-        if not a or not b: continue
-        n+=1; x=[y for y in map(T,a) if y]; z=[y for y in map(T,b) if y]; hit+=any(p==q or len(p)>6 and p in q or len(q)>6 and q in p for p in x for q in z)
+        if a and b: S.append(([y for y in map(T,a) if y],[y for y in map(T,b) if y]))
+    # a channel that runs one show all day has that name in every guide, so it proves nothing: compare the episodes
+    often=[{w for w,c in collections.Counter(y for s in S for y in set(s[j])).items() if c>.4*len(S)} for j in(0,1)] if len(S)>=8 else [set(),set()]; often=often[0]|often[1]
+    for x,z in S:
+        x=[y for y in x if y not in often]; z=[y for y in z if y not in often]
+        n+=1; hit+=any(p==q or len(p)>6 and p in q or len(q)>6 and q in p for p in x for q in z)
     hi=min(A[-1][0],B[-1][0],now+datetime.timedelta(hours=12)); a=[x[0] for x in A if now-datetime.timedelta(hours=1)<=x[0]<=hi]; b=[x[0] for x in B if now-datetime.timedelta(hours=1)<=x[0]<=hi]
     odd=lambda t:t.minute%5 or t.second; m=[x for x in a if odd(x) and any(abs((x-y).total_seconds())<=75 for y in b)]; o=[x for x in a if odd(x)]
     return n>=3 and hit>=.6*n or len(m)>=4 and len(m)>=.7*max(len(o),1) and len(o)>=.5*len(a)
-GOOD={'nat':5,'PlutoTV':5,'Tubi':5,'SamsungTVPlus':4,'svc':3,'zpw':3,'zid':2,'Roku':2,'Plex':1}       # how much a guide says: Plex gives only the episode's name, Roku only the show's
+GOOD={'nat':5,'PlutoTV':5,'Tubi':5,'SamsungTVPlus':4,'svc':3,'zpw':3,'zid':1,'made':1,'Roku':0,'Plex':1}       # how much a guide says: Plex gives only the episode's name, Roku only the show's
+def varied(G,now):
+    """How many of the coming programmes have a name of their own (a guide that says "LEGO Channel" all day scores near 0)."""
+    F=[T(x[2])+T(x[3]) for x in G if now<x[1] and x[0]<now+datetime.timedelta(hours=12)]; return len(set(F))/len(F) if F else 0
 def choose(r,cands,G,now):
     """cands: [(file, number, kind, country, exact name?)]; G: {(file, number): grid}. Gives (the schedule to use, the one that adds the show's name) or None."""
     s,c=r['from']; own=[x for x in dict.fromkeys([r['cc'],r['gc']]) if x]; L=[x for x in cands if alive(G.get(x[:2],[]),now)]
@@ -61,12 +68,14 @@ def choose(r,cands,G,now):
         if l in own and not (c and c not in own): n+=4
         if k=='nat' and not s and l in own: n+=4
         if fam(x)=='Roku' and s!='Roku': n-=1
+        if k=='zid': n-=3
+        if r.get('prefer') and x[0].startswith(r['prefer']): n+=50
         return n
     for x in L: E[x]=[y for y in L if y is x or same(G[x[:2]],G[y[:2]],now)]
     val=lambda x:max(base(y)-(0 if y is x else 1) for y in E[x])+2*min(3,len({fam(y) for y in E[x]}))
     b=max(L,key=lambda x:(val(x),base(x))); K=E[b]
-    near=[x for x in K if x[3]==b[3]] or K; g=lambda x:GOOD['nat'] if x[2]=='nat' else GOOD.get(fam(x),GOOD[x[2]])
-    u=max(near,key=lambda x:(g(x),base(x))); show=next((x for x in near if fam(x)=='Roku'),None) if fam(u) in('Plex','made') else None
+    near=[x for x in K if x[3]==b[3]] or K; g=lambda x:(GOOD['nat'] if x[2]=='nat' else GOOD.get(fam(x),GOOD[x[2]]))+5*varied(G[x[:2]],now)
+    u=max(near,key=lambda x:(g(x),base(x))); show=next((x for f in('Roku','SamsungTVPlus') for x in near if fam(x)==f and x is not u),None) if fam(u) in('Plex','made') else None
     return u,show,val(b),len({fam(y) for y in K})
 def write(P,Q,name,p):
     """The lines for the guide. Q adds the show's name when P only has the episode's; a bare "Episode 1" gets the channel's name."""
